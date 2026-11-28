@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-28T17:22:42.108Z",
+  "generatedAt": "2026-11-28T21:59:49.714Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -321,20 +321,6 @@
       "assignees": [
         "benvillalobos"
       ]
-    },
-    {
-      "number": 349741,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338194,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed logs. This matches the Fedora 45 signature-verification failure tracked in https://github.com/microsoft/vscode/issues/338194, including confirmation on VS Code 1.146.0. Your report adds failures across Python, C/C++, and GitLens, plus successful Python and C/C++ installations when verification was bypassed; these details belong in the shared investigation.",
-      "reviewedAt": "2026-11-23T10:07:27.462Z",
-      "contentHash": "d374076803eb3aa3569103d0bc3a17ee09701bcc5971d17f35c108ead26c07d5",
-      "verifiedAt": "2026-11-23T10:45:06.170Z",
-      "confidence": 0.93,
-      "assignees": []
     },
     {
       "number": 349633,

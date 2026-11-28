@@ -43,6 +43,7 @@ _Generated from `src/index-schema.ts` — index schema 2. Do not edit by hand; r
 | `infoRequestedAt` | string | on a needs-info row whose request still stands, and on an open keep-open row a maintainer asked on (ISO, or `unknown`) | When the repo's needs-info label was applied. On a keep-open row the review judged the report actionable, yet the label is on: an ask waiting on the reporter, or beside `infoAnsweredAt` one waiting on the maintainer. |
 | `infoAnsweredAt` | string | beside `infoRequestedAt`, when the reporter answered but the label is still on | The reporter's first reply after the ask — the issue now waits on the maintainer. |
 | `infoAnsweredBy` | string | beside `infoAnsweredAt` | Who answered. Values: `reporter`. |
+| `quietAskedAt` | string | beside `infoRequestedAt`, when that ask is the Quiet tab's Ask to retest (ISO) | The assignee asked the reporter to retest a bug the review could not confirm. The ask is rule-selected, not the review's own question. |
 | `autoAskedAt` | string | beside `infoRequestedAt`, when the needs-info bot posted the ask (ISO) | The bot asked, not a maintainer — never count the row as a maintainer's ask. Absent until the auto-ask lane runs. |
 | `infoRequestedBy` | string | on needs-info rows with a post-review request | Login that applied the label. |
 | `infoCommentUsed` | string | on needs-info rows with a post-review request | Whether the proposed question was posted. Values: `verbatim`, `embedded`, `edited`, `none`, `not-proposed`. |
