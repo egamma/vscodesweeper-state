@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-27T18:50:52.270Z",
+  "generatedAt": "2026-11-28T17:22:43.858Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -14,36 +14,6 @@
   },
   "candidates": [
     {
-      "number": 349590,
-      "comment": "Thanks for the report. Do you mean opening a local folder with File > Open Folder, uploading through VS Code in a browser, or transferring a folder to a remote workspace? Please provide the exact steps, what you expected, and what happens instead, including any error message or a screenshot. Please also confirm whether it still happens on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-21T16:03:40.329Z",
-      "verifiedAt": "2026-11-21T16:38:03.068Z",
-      "contentHash": "cf7a8e22e9e2564774d27b15d5a15930c6620d019c25cb5e0d68dba7fcb23b2b",
-      "itemCreatedAt": "2026-11-21T05:39:53Z",
-      "itemUpdatedAt": "2026-11-21T05:39:53Z",
-      "assignees": []
-    },
-    {
-      "number": 349607,
-      "comment": "Thanks for the report. Could you provide the steps that led to this error, including the chat mode and whether albatross (Preview) appeared in the model picker or was configured manually? Please also check whether it still fails with current VS Code and Copilot Chat versions and whether another model works in the same conversation. Issues labeled info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-21T16:02:50.818Z",
-      "verifiedAt": "2026-11-21T16:38:09.667Z",
-      "contentHash": "ea0cb135b953e8de37ec7b56e72ea2c792aec32763b374113187a52753e69473",
-      "itemCreatedAt": "2026-11-21T08:18:11Z",
-      "itemUpdatedAt": "2026-11-21T08:18:11Z",
-      "assignees": []
-    },
-    {
-      "number": 349614,
-      "comment": "Thanks for the report. Please describe what goes wrong, what you expected, and the exact steps to reproduce it. Include your VS Code and OS versions and whether it happens with all extensions disabled on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-21T16:02:42.412Z",
-      "verifiedAt": "2026-11-21T16:38:10.169Z",
-      "contentHash": "6a293626820ecd1356bc03b9db206d41a734e299c18cba57505aa07c73f08828",
-      "itemCreatedAt": "2026-11-21T12:13:19Z",
-      "itemUpdatedAt": "2026-11-21T12:13:19Z",
-      "assignees": []
-    },
-    {
       "number": 349626,
       "comment": "Thanks for the report. Please provide the actual VS Code version from Help > About, the agent/provider and model you used, and the specific prompt and tool operation that trigger the memory growth, including relevant workspace size or large files. Please also include your available RAM and swap, which process consumes the memory (from Help > Open Process Explorer or `code --status`, if available before the system becomes unresponsive), and any relevant crash or OOM logs with private information removed.\n\nPlease confirm whether this occurs on the latest build and whether disabling unrelated extensions changes it, keeping the agent you are testing available. Issues marked `info-needed` auto-close after 7 days without a reply.",
       "reviewedAt": "2026-11-22T16:07:08.899Z",
@@ -51,16 +21,6 @@
       "contentHash": "36fae55688c6bc6311058b3423d5401632295f615b6fdcad6bbf0e7cd04740fc",
       "itemCreatedAt": "2026-11-21T20:14:09Z",
       "itemUpdatedAt": "2026-11-21T20:14:09Z",
-      "assignees": []
-    },
-    {
-      "number": 349623,
-      "comment": "Thanks for the report. The screenshot shows unanswered messages, but we need a few details to investigate: which model and chat mode are selected, how long the request remains pending, and the steps that trigger it. Does it happen in a fresh chat immediately, or only after leaving a conversation idle? Does stopping the request and sending it again help?\n\nPlease include any relevant errors from the GitHub Copilot Chat output channel, removing sensitive information. These details will also help determine whether this matches https://github.com/microsoft/vscode/issues/348540. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-23T10:11:56.388Z",
-      "verifiedAt": "2026-11-23T10:44:38.738Z",
-      "contentHash": "2b3fa7767f5660189054e57625587020798910069c1fe3d82237e883abe931e0",
-      "itemCreatedAt": "2026-11-21T16:52:59Z",
-      "itemUpdatedAt": "2026-11-23T08:32:19Z",
       "assignees": []
     },
     {
@@ -211,6 +171,16 @@
       "contentHash": "521f3e63aafc17715d2557bf9debeae4fd704342e42b023c6d64d794dfc1648a",
       "itemCreatedAt": "2026-11-23T02:37:19Z",
       "itemUpdatedAt": "2026-11-24T22:25:14Z",
+      "assignees": []
+    },
+    {
+      "number": 350609,
+      "comment": "Thanks for the report. Could you share an example prompt, whether this happens in sidebar Chat or the Agents window, and the exact steps between selecting Interactive and seeing it switch back? A short recording or chat log showing the selected mode before and after would help distinguish the mode change from the repeated work. Please also include your chat.autoReply setting and confirm whether this happens on the latest build. Issues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-27T18:09:30.285Z",
+      "verifiedAt": "2026-11-27T18:42:32.904Z",
+      "contentHash": "10b8011f26ccab01350be4512acabaffecb88b908708ede3f17a123e7fa1d397",
+      "itemCreatedAt": "2026-11-27T00:04:49Z",
+      "itemUpdatedAt": "2026-11-27T00:12:53Z",
       "assignees": []
     },
     {
@@ -1611,6 +1581,46 @@
       "contentHash": "e96e134fc5d25455a312ab3e26f37da14cceb56ca3cebc086e295d617c4ae018",
       "itemCreatedAt": "2026-11-20T14:14:32Z",
       "itemUpdatedAt": "2026-11-20T14:14:32Z",
+      "assignees": []
+    },
+    {
+      "number": 349590,
+      "comment": "Thanks for the report. Do you mean opening a local folder with File > Open Folder, uploading through VS Code in a browser, or transferring a folder to a remote workspace? Please provide the exact steps, what you expected, and what happens instead, including any error message or a screenshot. Please also confirm whether it still happens on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-21T16:03:40.329Z",
+      "verifiedAt": "2026-11-21T16:38:03.068Z",
+      "contentHash": "cf7a8e22e9e2564774d27b15d5a15930c6620d019c25cb5e0d68dba7fcb23b2b",
+      "itemCreatedAt": "2026-11-21T05:39:53Z",
+      "itemUpdatedAt": "2026-11-21T05:39:53Z",
+      "assignees": []
+    },
+    {
+      "number": 349607,
+      "comment": "Thanks for the report. Could you provide the steps that led to this error, including the chat mode and whether albatross (Preview) appeared in the model picker or was configured manually? Please also check whether it still fails with current VS Code and Copilot Chat versions and whether another model works in the same conversation. Issues labeled info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-21T16:02:50.818Z",
+      "verifiedAt": "2026-11-21T16:38:09.667Z",
+      "contentHash": "ea0cb135b953e8de37ec7b56e72ea2c792aec32763b374113187a52753e69473",
+      "itemCreatedAt": "2026-11-21T08:18:11Z",
+      "itemUpdatedAt": "2026-11-21T08:18:11Z",
+      "assignees": []
+    },
+    {
+      "number": 349614,
+      "comment": "Thanks for the report. Please describe what goes wrong, what you expected, and the exact steps to reproduce it. Include your VS Code and OS versions and whether it happens with all extensions disabled on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-21T16:02:42.412Z",
+      "verifiedAt": "2026-11-21T16:38:10.169Z",
+      "contentHash": "6a293626820ecd1356bc03b9db206d41a734e299c18cba57505aa07c73f08828",
+      "itemCreatedAt": "2026-11-21T12:13:19Z",
+      "itemUpdatedAt": "2026-11-21T12:13:19Z",
+      "assignees": []
+    },
+    {
+      "number": 349623,
+      "comment": "Thanks for the report. The screenshot shows unanswered messages, but we need a few details to investigate: which model and chat mode are selected, how long the request remains pending, and the steps that trigger it. Does it happen in a fresh chat immediately, or only after leaving a conversation idle? Does stopping the request and sending it again help?\n\nPlease include any relevant errors from the GitHub Copilot Chat output channel, removing sensitive information. These details will also help determine whether this matches https://github.com/microsoft/vscode/issues/348540. Issues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-23T10:11:56.388Z",
+      "verifiedAt": "2026-11-23T10:44:38.738Z",
+      "contentHash": "2b3fa7767f5660189054e57625587020798910069c1fe3d82237e883abe931e0",
+      "itemCreatedAt": "2026-11-21T16:52:59Z",
+      "itemUpdatedAt": "2026-11-23T08:32:19Z",
       "assignees": []
     },
     {

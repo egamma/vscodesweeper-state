@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-27T18:50:50.781Z",
+  "generatedAt": "2026-11-28T17:22:42.108Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,20 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 350842,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348699,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The identical GPT-5.3-Codex endpoint error is already tracked in https://github.com/microsoft/vscode/issues/348699. This report additionally affects an Intel Mac with VS Code 1.100.2 and Copilot Chat 0.27.3, and changing models or restarting did not help.",
+      "reviewedAt": "2026-11-28T16:47:31.470Z",
+      "contentHash": "9282cdf127d001cee3edb2541521ca440343c6c379764abb8b746c4a18f69947",
+      "verifiedAt": "2026-11-28T17:17:54.250Z",
+      "confidence": 0.94,
+      "assignees": []
+    },
     {
       "number": 350660,
       "lane": "duplicate",
