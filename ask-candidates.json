@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-29T17:50:59.307Z",
+  "generatedAt": "2026-11-30T21:55:52.305Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -13,16 +13,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 349823,
-      "comment": "Thanks for the report. Could you share a short recording or exact steps showing how you open the earlier prompt for editing and submit it? Please include the chat mode and selected agent/model, whether a response is still running, and whether both the original and edited prompts remain visible afterward. Please also check whether this happens on the latest VS Code build.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-23T20:08:32.506Z",
-      "verifiedAt": "2026-11-23T20:46:47.618Z",
-      "contentHash": "2e8624b9bb02d4e4688669e69933661de6db4afa8bd041d192f02db4c517deab",
-      "itemCreatedAt": "2026-11-23T12:15:12Z",
-      "itemUpdatedAt": "2026-11-23T12:16:35Z",
-      "assignees": []
-    },
     {
       "number": 350036,
       "comment": "Thanks for testing. Which scenario and step in https://github.com/microsoft/vscode/issues/349740 failed? Please include the reproduction steps, expected and actual results, VS Code version, and local/remote operating systems and connection type. Issues marked `info-needed` automatically close after 7 days without a reply.",
@@ -94,36 +84,6 @@
       "assignees": []
     },
     {
-      "number": 349754,
-      "comment": "Thanks for the report. Could you share the prompt and steps that triggered the edits, the selected session provider and model, and whether you switched from Agent to Ask within the same conversation? Please include a sanitized Chat Debug transcript showing the file-writing tool calls, if available, and note any additional tools configured for Ask. Review any logs for sensitive content before sharing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-25T18:46:31.541Z",
-      "verifiedAt": "2026-11-25T19:21:56.659Z",
-      "contentHash": "04dbb2b9e4ed6196dfce8641d04cf0c68dcbf3e14477f3653c8f19151b8f44d8",
-      "itemCreatedAt": "2026-11-23T08:54:02Z",
-      "itemUpdatedAt": "2026-11-24T22:09:11Z",
-      "assignees": []
-    },
-    {
-      "number": 349883,
-      "comment": "Thanks for the report. Please share the steps or a sample prompt that triggers this, whether it happens in a fresh Gemini Carbon conversation or only a long-running one, and whether the turn eventually completes or ends with another error. Please also include the relevant GitHub Copilot Chat output around a failure, including any error and request ID, with sensitive content removed, and confirm whether it still happens on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-25T18:44:28.405Z",
-      "verifiedAt": "2026-11-25T19:22:01.093Z",
-      "contentHash": "8614b03031f502f6590601a4de7b15bcd159978c1eb0bd6b95944b8e8feecff5",
-      "itemCreatedAt": "2026-11-23T15:57:22Z",
-      "itemUpdatedAt": "2026-11-24T22:23:18Z",
-      "assignees": []
-    },
-    {
-      "number": 349728,
-      "comment": "Thanks for the report. What is failing to sync—VS Code settings/extensions, Git changes, or something else? Please share the steps that trigger the problem, what you expected, and the exact error or a screenshot. If this is Settings Sync, please include the relevant output from “Settings Sync: Show Log,” removing any sensitive information. Does it still happen on the latest VS Code version?\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-25T18:46:10.302Z",
-      "verifiedAt": "2026-11-25T19:21:45.499Z",
-      "contentHash": "521f3e63aafc17715d2557bf9debeae4fd704342e42b023c6d64d794dfc1648a",
-      "itemCreatedAt": "2026-11-23T02:37:19Z",
-      "itemUpdatedAt": "2026-11-24T22:25:14Z",
-      "assignees": []
-    },
-    {
       "number": 350609,
       "comment": "Thanks for the report. Could you share an example prompt, whether this happens in sidebar Chat or the Agents window, and the exact steps between selecting Interactive and seeing it switch back? A short recording or chat log showing the selected mode before and after would help distinguish the mode change from the repeated work. Please also include your chat.autoReply setting and confirm whether this happens on the latest build. Issues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-11-27T18:09:30.285Z",
@@ -132,6 +92,28 @@
       "itemCreatedAt": "2026-11-27T00:04:49Z",
       "itemUpdatedAt": "2026-11-27T00:12:53Z",
       "assignees": []
+    },
+    {
+      "number": 351062,
+      "comment": "Thanks for the report. Please retry the installation and paste the relevant log from `F1 > Open View... > Shared`, including the signature-verification result and any internal error code. Please also include the Russian Language Pack version, the full error details, and whether this happens when installing or updating it. Redact any personal information before posting.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:14:33.174Z",
+      "verifiedAt": "2026-11-30T21:47:47.186Z",
+      "contentHash": "9c172fa09cdf6a0fc7e67869e80b5b083b9c75db81f9ea4ff397dd7b0a8c169f",
+      "itemCreatedAt": "2026-11-29T20:32:38Z",
+      "itemUpdatedAt": "2026-11-29T20:32:38Z",
+      "assignees": []
+    },
+    {
+      "number": 351075,
+      "comment": "Thanks for the report. The attachment shows Windows with a WSL Ubuntu remote. Could you share which agent/session type you're using, the selected isolation mode, whether the repository has a GitHub remote, and the steps from creating the session to seeing the missing action? Please include a screenshot showing the title bar and Changes view after the agent finishes, with private details redacted.\n\nThese details will help distinguish unavailable session actions from a visibility bug. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:13:40.442Z",
+      "verifiedAt": "2026-11-30T21:47:59.365Z",
+      "contentHash": "cd437a1ce48e0334a39654150ddd4c3a52167dde79bf3a8c1545e6a0fd306086",
+      "itemCreatedAt": "2026-11-29T21:43:25Z",
+      "itemUpdatedAt": "2026-11-29T22:01:03Z",
+      "assignees": [
+        "lszomoru"
+      ]
     },
     {
       "number": 188507,
@@ -1572,6 +1554,16 @@
       "assignees": []
     },
     {
+      "number": 349823,
+      "comment": "Thanks for the report. Could you share a short recording or exact steps showing how you open the earlier prompt for editing and submit it? Please include the chat mode and selected agent/model, whether a response is still running, and whether both the original and edited prompts remain visible afterward. Please also check whether this happens on the latest VS Code build.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-23T20:08:32.506Z",
+      "verifiedAt": "2026-11-23T20:46:47.618Z",
+      "contentHash": "2e8624b9bb02d4e4688669e69933661de6db4afa8bd041d192f02db4c517deab",
+      "itemCreatedAt": "2026-11-23T12:15:12Z",
+      "itemUpdatedAt": "2026-11-23T12:16:35Z",
+      "assignees": []
+    },
+    {
       "number": 346942,
       "comment": "Thanks for the report. Please describe what happens and what you expected, provide steps to reproduce, and include your VS Code version, OS, and affected Copilot mode/model. Issues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-11-24T19:46:57.584Z",
@@ -1582,6 +1574,36 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 349754,
+      "comment": "Thanks for the report. Could you share the prompt and steps that triggered the edits, the selected session provider and model, and whether you switched from Agent to Ask within the same conversation? Please include a sanitized Chat Debug transcript showing the file-writing tool calls, if available, and note any additional tools configured for Ask. Review any logs for sensitive content before sharing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-25T18:46:31.541Z",
+      "verifiedAt": "2026-11-25T19:21:56.659Z",
+      "contentHash": "04dbb2b9e4ed6196dfce8641d04cf0c68dcbf3e14477f3653c8f19151b8f44d8",
+      "itemCreatedAt": "2026-11-23T08:54:02Z",
+      "itemUpdatedAt": "2026-11-24T22:09:11Z",
+      "assignees": []
+    },
+    {
+      "number": 349883,
+      "comment": "Thanks for the report. Please share the steps or a sample prompt that triggers this, whether it happens in a fresh Gemini Carbon conversation or only a long-running one, and whether the turn eventually completes or ends with another error. Please also include the relevant GitHub Copilot Chat output around a failure, including any error and request ID, with sensitive content removed, and confirm whether it still happens on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-25T18:44:28.405Z",
+      "verifiedAt": "2026-11-25T19:22:01.093Z",
+      "contentHash": "8614b03031f502f6590601a4de7b15bcd159978c1eb0bd6b95944b8e8feecff5",
+      "itemCreatedAt": "2026-11-23T15:57:22Z",
+      "itemUpdatedAt": "2026-11-24T22:23:18Z",
+      "assignees": []
+    },
+    {
+      "number": 349728,
+      "comment": "Thanks for the report. What is failing to sync—VS Code settings/extensions, Git changes, or something else? Please share the steps that trigger the problem, what you expected, and the exact error or a screenshot. If this is Settings Sync, please include the relevant output from “Settings Sync: Show Log,” removing any sensitive information. Does it still happen on the latest VS Code version?\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-25T18:46:10.302Z",
+      "verifiedAt": "2026-11-25T19:21:45.499Z",
+      "contentHash": "521f3e63aafc17715d2557bf9debeae4fd704342e42b023c6d64d794dfc1648a",
+      "itemCreatedAt": "2026-11-23T02:37:19Z",
+      "itemUpdatedAt": "2026-11-24T22:25:14Z",
+      "assignees": []
     }
   ]
 }

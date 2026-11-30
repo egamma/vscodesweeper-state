@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-29T17:50:57.848Z",
+  "generatedAt": "2026-11-30T21:55:50.789Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,87 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 351289,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343638,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This is the same error-classification loss tracked in https://github.com/microsoft/vscode/issues/343638, including context-window errors being converted to 502 and retried five times. Your VS Code 1.148.0 macOS arm64 case, where a third-party LanguageModelChatProvider throws a plain Error, adds a useful acceptance case: preserve the overflow classification without suppressing retries for genuinely transient failures.",
+      "reviewedAt": "2026-11-30T21:02:00.583Z",
+      "contentHash": "e10d6fb1856e3864e428e8f4e26f9117242f4dfcbe231cf91de6158a73a3ed5d",
+      "verifiedAt": "2026-11-30T21:48:25.489Z",
+      "confidence": 0.97,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
+      "number": 351285,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 346743,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed wire trace. This identifies the event-ordering race behind the missing background-subagent shell approvals tracked in https://github.com/microsoft/vscode/issues/346743. The important additional evidence here is that, on Windows, a delayed tool.execution_start emits a second chat/toolCallReady and removes inputNeeded without any user confirmation, leaving all seven subagents blocked.",
+      "reviewedAt": "2026-11-30T21:02:14.522Z",
+      "contentHash": "58bdc87b54eecb3da422d1df621ec4f59555fe2edd835e6ebde35edc5d7d66ee",
+      "verifiedAt": "2026-11-30T21:48:26.148Z",
+      "confidence": 0.94,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 351112,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 331178,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/331178, which tracks the same extension-resource proxy returning 403 during browser extension installation. Your macOS reproduction with vscodevim.vim and confirmation that valid connection tokens do not help add useful evidence to that issue.",
+      "reviewedAt": "2026-11-30T21:11:55.525Z",
+      "contentHash": "6cde387beb1fbe8761aac2509bc9a16e1541ef30591b992583814ac518d1e0d2",
+      "verifiedAt": "2026-11-30T21:48:07.930Z",
+      "confidence": 0.97,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 351100,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348376,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/issues/348376 already tracks moving Files into the Primary Side Bar and rearranging the Agents window sidebars. This report adds useful context about keeping project navigation visible while reviewing agent changes, diffs, and browser content.",
+      "reviewedAt": "2026-11-30T21:12:38.269Z",
+      "contentHash": "ad13dd4ad06615859b89ced1f5df5ccf03e233fa3256487480ae3a0167710749",
+      "verifiedAt": "2026-11-30T21:47:54.776Z",
+      "confidence": 0.96,
+      "assignees": [
+        "lszomoru",
+        "sandy081"
+      ]
+    },
+    {
+      "number": 351068,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343761,
+        "kind": "peer"
+      },
+      "comment": "Thanks for flagging this. The repository's MIT license is already present in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the report at https://github.com/microsoft/vscode/issues/343761.",
+      "reviewedAt": "2026-11-30T21:13:07.558Z",
+      "contentHash": "955a6e35c6284a265105050e7cf6ec31b51200b877792637d196257ee635dfd4",
+      "verifiedAt": "2026-11-30T21:47:52.966Z",
+      "confidence": 0.98,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
     {
       "number": 351015,
       "lane": "duplicate",
@@ -427,18 +508,20 @@
       "assignees": []
     },
     {
-      "number": 349381,
+      "number": 349075,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 348324,
+        "canonical": 333134,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed report and tool comparison. Both failures are tracked in https://github.com/microsoft/vscode/issues/348324. This adds reproduction on 1.148.0-insider with Qwen3.8-27B: insert, edit, and delete all fail, notebook creation fails too, and reading, execution, and package operations succeed. Please retain that comparison when consolidating the reports.",
-      "reviewedAt": "2026-11-23T10:13:23.229Z",
-      "contentHash": "a2712857bcafc149e6f38dea00d826f5e9349529ef2e490dff7e99296cfdb3e8",
-      "verifiedAt": "2026-11-23T10:44:27.202Z",
-      "confidence": 0.93,
-      "assignees": []
+      "comment": "Thanks for the report. The inability to disable Copilot built-in tools is tracked in https://github.com/microsoft/vscode/issues/333134, including preventing disabled tools from being invoked. This report adds the requirement to exclude all write-capable tools for an organizational read-only workflow comparable to Local harness Ask mode.",
+      "reviewedAt": "2026-11-30T21:17:17.318Z",
+      "contentHash": "657bf1f43f4a2fa3562e48279827ca9042f322e3ffec6fd1e05c9b3d0ce7b8d3",
+      "verifiedAt": "2026-11-30T21:47:30.462Z",
+      "confidence": 0.95,
+      "assignees": [
+        "roblourens"
+      ]
     },
     {
       "number": 349039,
@@ -631,23 +714,6 @@
       "confidence": 0.95,
       "assignees": [
         "vritant24"
-      ]
-    },
-    {
-      "number": 345186,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "8078df0ea8d838f116f401a1ecb26042d68290d4",
-        "fixedRelease": "1.145.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/8078df0ea8d838f116f401a1ecb26042d68290d4"
-      },
-      "comment": "Thanks for the detailed report. https://github.com/microsoft/vscode/commit/8078df0ea8d838f116f401a1ecb26042d68290d4 preserves the runtime's MCP result metadata through live completion and restored history, then includes it as `_meta` in the result delivered to the app. This addresses the mapping omission described here; it requires a Copilot runtime that supplies `mcpResultMeta`. The fix shipped in 1.145.0.",
-      "reviewedAt": "2026-11-07T15:00:29.172Z",
-      "contentHash": "ab2ebac49262ac30a3ce4633cdba3bb3ee28fa5ab57b269d21c371f8bf8bae6b",
-      "verifiedAt": "2026-11-07T15:13:07.536Z",
-      "confidence": 0.87,
-      "assignees": [
-        "DonJayamanne"
       ]
     },
     {
