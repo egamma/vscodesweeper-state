@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-30T21:55:52.305Z",
+  "generatedAt": "2026-12-02T06:23:17.036Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -13,76 +13,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 350036,
-      "comment": "Thanks for testing. Which scenario and step in https://github.com/microsoft/vscode/issues/349740 failed? Please include the reproduction steps, expected and actual results, VS Code version, and local/remote operating systems and connection type. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:37:29.758Z",
-      "verifiedAt": "2026-11-24T20:18:19.591Z",
-      "contentHash": "87b4d0cd6aeb366b5c2a596a97f21a1b4cbce49e0447b0dfae3df3ebbe140deb",
-      "itemCreatedAt": "2026-11-24T00:51:52Z",
-      "itemUpdatedAt": "2026-11-24T00:51:52Z",
-      "assignees": []
-    },
-    {
-      "number": 350069,
-      "comment": "Thanks for the report. What exact action triggers this error—sending a chat message, applying an edit, or something else—and which model and mode are selected? Please try the latest VS Code and Copilot versions, then share the steps and the GitHub Copilot/Copilot Chat Output entries around the failure, including any error reason or status code, with credentials and private content removed. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:36:13.668Z",
-      "verifiedAt": "2026-11-24T20:18:22.207Z",
-      "contentHash": "edf85b5ba89cf497075730ffed00f52b151d4a6b507e5ed7138192ad1c6aa68b",
-      "itemCreatedAt": "2026-11-24T06:38:32Z",
-      "itemUpdatedAt": "2026-11-24T06:38:32Z",
-      "assignees": []
-    },
-    {
-      "number": 350070,
-      "comment": "Thanks for the report and screenshots. Explorer shows Outline and Timeline, but the Folders view appears to be missing. Please try **View: Reset View Locations** from the Command Palette; this resets customized view placement. Does the file tree return?\n\nIf not, please provide the exact steps from opening a new window to the missing tree, whether it also happens with a small local folder in a Temporary Profile, and any errors shown in **Developer: Toggle Developer Tools** → Console. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:36:42.989Z",
-      "verifiedAt": "2026-11-24T20:18:27.826Z",
-      "contentHash": "0fe6e10fd0c49c73253299067d2b132c323facecc75fdc18325a8f2986ba49bb",
-      "itemCreatedAt": "2026-11-24T06:41:58Z",
-      "itemUpdatedAt": "2026-11-24T06:42:51Z",
-      "assignees": []
-    },
-    {
-      "number": 350102,
-      "comment": "Thanks for the report. Which language and feature are affected, and which extension is version 0.35.3? Please provide the exact error message or a screenshot, steps to reproduce, and what you expected to happen, and check whether it still occurs in the latest VS Code version. Issues labeled info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-29T17:46:31.591Z",
-      "verifiedAt": "2026-11-29T17:47:51.673Z",
-      "contentHash": "3a3453fe04c9b167a107f5256617b327e736260882bfdc31cf003fe65c86253c",
-      "itemCreatedAt": "2026-11-24T09:45:58Z",
-      "itemUpdatedAt": "2026-11-24T10:12:20Z",
-      "assignees": []
-    },
-    {
-      "number": 350196,
-      "comment": "Thanks for the report. Which agent/session type and model are you using, and how are you checking what reaches the model? Please share one minimal instruction file, its exact location relative to the open workspace or home directory, the steps used to start the session, and a sanitized request excerpt showing the omission. Does this happen in a new session created after saving the file?\n\nhttps://github.com/microsoft/vscode/issues/339832 describes a similar problem specifically in Copilot agent-host sessions on macOS; identifying the session type will help determine whether these are the same issue. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:32:09.466Z",
-      "verifiedAt": "2026-11-24T20:18:52.014Z",
-      "contentHash": "23a425a9c11d9f96119213c8577bd1b375b362d5b15f91fb59db4372867b3bdf",
-      "itemCreatedAt": "2026-11-24T16:19:04Z",
-      "itemUpdatedAt": "2026-11-24T16:24:13Z",
-      "assignees": []
-    },
-    {
-      "number": 350218,
-      "comment": "Thanks for the report. Does the entire application quit, does a window show a crash message, or does only the SSH connection disconnect? Please share any error text or exit code, the actions leading up to a crash, and a macOS crash report or VS Code logs from that time, with sensitive details removed. Does it also happen in a local window without an SSH connection?\n\nPlease also check whether it persists on the latest available build. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:31:08.214Z",
-      "verifiedAt": "2026-11-24T20:18:51.554Z",
-      "contentHash": "dba2b73bcdaef284dea2f442375f3269e5f7cec779940f5a0ffddcf8f053ebdb",
-      "itemCreatedAt": "2026-11-24T17:35:54Z",
-      "itemUpdatedAt": "2026-11-24T17:35:54Z",
-      "assignees": []
-    },
-    {
-      "number": 350221,
-      "comment": "Thanks for the report. Please provide your VS Code and OS versions, which feature or agent makes the connection, the exact command or steps that fail, and the full error output. Please also show where local-network access is reported as allowed; if this is an agent session, include its /sandbox output with sensitive information removed. A similar Agents Window report is tracked at https://github.com/microsoft/vscode/issues/349281, but we need these details to establish whether it is the same problem.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:31:13.071Z",
-      "verifiedAt": "2026-11-24T20:18:57.337Z",
-      "contentHash": "5a58d9af2b54387515b56dffb97ea559a70bb125c619678c7b5b7155596bb1e5",
-      "itemCreatedAt": "2026-11-24T18:27:50Z",
-      "itemUpdatedAt": "2026-11-24T18:27:50Z",
-      "assignees": []
-    },
     {
       "number": 350609,
       "comment": "Thanks for the report. Could you share an example prompt, whether this happens in sidebar Chat or the Agents window, and the exact steps between selecting Interactive and seeing it switch back? A short recording or chat log showing the selected mode before and after would help distinguish the mode change from the repeated work. Please also include your chat.autoReply setting and confirm whether this happens on the latest build. Issues marked info-needed automatically close after 7 days without a reply.",
@@ -114,6 +44,26 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 351113,
+      "comment": "Thanks for the report. Please paste the Shared log from `F1 > Open View... > Shared` immediately after the failed installation, including the signature verification result and error. Please also include the Dev Containers version you tried to install and whether this happened during installation or an update. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:11:56.947Z",
+      "verifiedAt": "2026-11-30T21:48:02.578Z",
+      "contentHash": "38aa2123b2129cd3aaa1e64dabd72ced9029b378418c404df4105f61877a773d",
+      "itemCreatedAt": "2026-11-30T05:02:35Z",
+      "itemUpdatedAt": "2026-11-30T05:02:35Z",
+      "assignees": []
+    },
+    {
+      "number": 351292,
+      "comment": "Thanks for the report. Are you trying to sign in to GitHub, sync VS Code settings, or push/pull repository changes? Please share the exact steps, the command or button you use, and what happens, including any error message or screenshot with personal information removed. Please also say whether it still happens on the latest VS Code version.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:01:49.652Z",
+      "verifiedAt": "2026-11-30T21:48:32.621Z",
+      "contentHash": "9059e3e2f86f4a4a73e2681a2c851e85d127a033d73d123c9221da8165fd575b",
+      "itemCreatedAt": "2026-11-30T19:16:38Z",
+      "itemUpdatedAt": "2026-11-30T19:25:19Z",
+      "assignees": []
     },
     {
       "number": 188507,
@@ -1564,6 +1514,46 @@
       "assignees": []
     },
     {
+      "number": 350036,
+      "comment": "Thanks for testing. Which scenario and step in https://github.com/microsoft/vscode/issues/349740 failed? Please include the reproduction steps, expected and actual results, VS Code version, and local/remote operating systems and connection type. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-24T19:37:29.758Z",
+      "verifiedAt": "2026-11-24T20:18:19.591Z",
+      "contentHash": "87b4d0cd6aeb366b5c2a596a97f21a1b4cbce49e0447b0dfae3df3ebbe140deb",
+      "itemCreatedAt": "2026-11-24T00:51:52Z",
+      "itemUpdatedAt": "2026-11-24T00:51:52Z",
+      "assignees": []
+    },
+    {
+      "number": 350069,
+      "comment": "Thanks for the report. What exact action triggers this error—sending a chat message, applying an edit, or something else—and which model and mode are selected? Please try the latest VS Code and Copilot versions, then share the steps and the GitHub Copilot/Copilot Chat Output entries around the failure, including any error reason or status code, with credentials and private content removed. Issues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-24T19:36:13.668Z",
+      "verifiedAt": "2026-11-24T20:18:22.207Z",
+      "contentHash": "edf85b5ba89cf497075730ffed00f52b151d4a6b507e5ed7138192ad1c6aa68b",
+      "itemCreatedAt": "2026-11-24T06:38:32Z",
+      "itemUpdatedAt": "2026-11-24T06:38:32Z",
+      "assignees": []
+    },
+    {
+      "number": 350070,
+      "comment": "Thanks for the report and screenshots. Explorer shows Outline and Timeline, but the Folders view appears to be missing. Please try **View: Reset View Locations** from the Command Palette; this resets customized view placement. Does the file tree return?\n\nIf not, please provide the exact steps from opening a new window to the missing tree, whether it also happens with a small local folder in a Temporary Profile, and any errors shown in **Developer: Toggle Developer Tools** → Console. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-24T19:36:42.989Z",
+      "verifiedAt": "2026-11-24T20:18:27.826Z",
+      "contentHash": "0fe6e10fd0c49c73253299067d2b132c323facecc75fdc18325a8f2986ba49bb",
+      "itemCreatedAt": "2026-11-24T06:41:58Z",
+      "itemUpdatedAt": "2026-11-24T06:42:51Z",
+      "assignees": []
+    },
+    {
+      "number": 350102,
+      "comment": "Thanks for the report. Which language and feature are affected, and which extension is version 0.35.3? Please provide the exact error message or a screenshot, steps to reproduce, and what you expected to happen, and check whether it still occurs in the latest VS Code version. Issues labeled info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-29T17:46:31.591Z",
+      "verifiedAt": "2026-11-29T17:47:51.673Z",
+      "contentHash": "3a3453fe04c9b167a107f5256617b327e736260882bfdc31cf003fe65c86253c",
+      "itemCreatedAt": "2026-11-24T09:45:58Z",
+      "itemUpdatedAt": "2026-11-24T10:12:20Z",
+      "assignees": []
+    },
+    {
       "number": 346942,
       "comment": "Thanks for the report. Please describe what happens and what you expected, provide steps to reproduce, and include your VS Code version, OS, and affected Copilot mode/model. Issues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-11-24T19:46:57.584Z",
@@ -1574,6 +1564,36 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 350196,
+      "comment": "Thanks for the report. Which agent/session type and model are you using, and how are you checking what reaches the model? Please share one minimal instruction file, its exact location relative to the open workspace or home directory, the steps used to start the session, and a sanitized request excerpt showing the omission. Does this happen in a new session created after saving the file?\n\nhttps://github.com/microsoft/vscode/issues/339832 describes a similar problem specifically in Copilot agent-host sessions on macOS; identifying the session type will help determine whether these are the same issue. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-24T19:32:09.466Z",
+      "verifiedAt": "2026-11-24T20:18:52.014Z",
+      "contentHash": "23a425a9c11d9f96119213c8577bd1b375b362d5b15f91fb59db4372867b3bdf",
+      "itemCreatedAt": "2026-11-24T16:19:04Z",
+      "itemUpdatedAt": "2026-11-24T16:24:13Z",
+      "assignees": []
+    },
+    {
+      "number": 350218,
+      "comment": "Thanks for the report. Does the entire application quit, does a window show a crash message, or does only the SSH connection disconnect? Please share any error text or exit code, the actions leading up to a crash, and a macOS crash report or VS Code logs from that time, with sensitive details removed. Does it also happen in a local window without an SSH connection?\n\nPlease also check whether it persists on the latest available build. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-24T19:31:08.214Z",
+      "verifiedAt": "2026-11-24T20:18:51.554Z",
+      "contentHash": "dba2b73bcdaef284dea2f442375f3269e5f7cec779940f5a0ffddcf8f053ebdb",
+      "itemCreatedAt": "2026-11-24T17:35:54Z",
+      "itemUpdatedAt": "2026-11-24T17:35:54Z",
+      "assignees": []
+    },
+    {
+      "number": 350221,
+      "comment": "Thanks for the report. Please provide your VS Code and OS versions, which feature or agent makes the connection, the exact command or steps that fail, and the full error output. Please also show where local-network access is reported as allowed; if this is an agent session, include its /sandbox output with sensitive information removed. A similar Agents Window report is tracked at https://github.com/microsoft/vscode/issues/349281, but we need these details to establish whether it is the same problem.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-24T19:31:13.071Z",
+      "verifiedAt": "2026-11-24T20:18:57.337Z",
+      "contentHash": "5a58d9af2b54387515b56dffb97ea559a70bb125c619678c7b5b7155596bb1e5",
+      "itemCreatedAt": "2026-11-24T18:27:50Z",
+      "itemUpdatedAt": "2026-11-24T18:27:50Z",
+      "assignees": []
     },
     {
       "number": 349754,

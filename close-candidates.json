@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-11-30T21:55:50.789Z",
+  "generatedAt": "2026-12-02T06:23:15.665Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,132 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 351532,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already contains an MIT license in LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; any remaining license-detection issue can be tracked there.",
+      "reviewedAt": "2026-12-02T05:39:00.896Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-02T06:18:20.563Z",
+      "confidence": 0.98,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351511,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 280617,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. https://github.com/microsoft/vscode/issues/280617 already tracks actionable approval widgets in session hovers, including the stacked sessions layout. Consolidating this regression there preserves the editor-hosted sessions workflow and the requirement to retain the widget-ownership protections introduced by https://github.com/microsoft/vscode/pull/348431.",
+      "reviewedAt": "2026-12-02T05:39:42.974Z",
+      "contentHash": "5ce5b91b72a95055cac5243a1e4801c171113f0b7874a3e0f9b65c5cbf4a1de4",
+      "verifiedAt": "2026-12-02T06:18:23.003Z",
+      "confidence": 0.94,
+      "assignees": []
+    },
+    {
+      "number": 351495,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 351494,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This repeats your earlier report at https://github.com/microsoft/vscode/issues/351494, including the same environment details and attachment. Please add the requested Shared log to that thread so diagnosis stays together.",
+      "reviewedAt": "2026-12-02T05:41:19.207Z",
+      "contentHash": "5c3c9865135241d49db5afacdbf3947a36fd7e8eef55ee9ce2ae4e0582d3e086",
+      "verifiedAt": "2026-12-02T06:18:16.123Z",
+      "confidence": 0.97,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 351483,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already includes its MIT license in LICENSE.txt, linked from README.md. This repeats the report tracked in https://github.com/microsoft/vscode/issues/338433; any license-detection follow-up can stay there.",
+      "reviewedAt": "2026-12-02T05:41:56.293Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-02T06:18:09.384Z",
+      "confidence": 0.98,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351461,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 212109,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This is tracked in https://github.com/microsoft/vscode/issues/212109, which covers terminal links breaking on parentheses and square brackets in Next.js paths. Your report adds the macOS/Windows case where clicking layout.tsx opens file search instead of the file.",
+      "reviewedAt": "2026-12-02T05:42:51.296Z",
+      "contentHash": "54dbfe0b9239806e114e2cb49ac4164cdfae2c49c09f7ca67b3a0961fd3330c4",
+      "verifiedAt": "2026-12-02T06:18:17.557Z",
+      "confidence": 0.96,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 351451,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already includes an MIT license in LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; any issue with the policy checker recognizing that file can be tracked there.",
+      "reviewedAt": "2026-12-02T05:44:06.563Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-02T06:18:02.775Z",
+      "confidence": 0.98,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351430,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343214,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/343214: notebook reads work, but cell edits and insertions fail with \"Invalid input, no stream\" in Copilot agent sessions. This report adds confirmation on VS Code 1.146.0 with Linux and Remote-SSH, including after a window reload; consolidating those details with the existing issue.",
+      "reviewedAt": "2026-12-02T05:44:19.109Z",
+      "contentHash": "2611489cfb831b2685550e604cae208e4dfda612bc90ee478e35bba649092f83",
+      "verifiedAt": "2026-12-02T06:18:11.302Z",
+      "confidence": 0.96,
+      "assignees": [
+        "DonJayamanne"
+      ]
+    },
+    {
+      "number": 351403,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349485,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed heap analysis. This matches the remote Agents filesystem-search traversal tracked in https://github.com/microsoft/vscode/issues/349485. This report adds important evidence: background Git discovery retains over a million entries, and telemetry search also accumulates far beyond its 20,000-result limit after Git discovery is disabled. Those findings belong with the shared traversal fix, rather than a Git-only investigation.",
+      "reviewedAt": "2026-12-02T05:45:28.376Z",
+      "contentHash": "1298eaff9e9543e837a99940caa6e111c46fed9338d20b584ba9bc79910be6f4",
+      "verifiedAt": "2026-12-02T06:18:03.018Z",
+      "confidence": 0.91,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
     {
       "number": 351289,
       "lane": "duplicate",
@@ -274,11 +400,11 @@
         "canonical": 205244,
         "kind": "peer"
       },
-      "comment": "Thanks for the clear reproduction and diagnosis. This is already tracked in https://github.com/microsoft/vscode/issues/205244: Git Timeline follows renames when listing commits, but comparisons use the current filename. Your Windows 1.147.0 directory-move example and observation that historical paths are already available add useful detail, including the need for different paths on the two sides of the rename commit.",
-      "reviewedAt": "2026-11-25T18:36:40.558Z",
-      "contentHash": "a6be7ab5eaf8fba51a1723d5f8d6b6e9009267ab3629d855a4bb0becbf9bf9cb",
-      "verifiedAt": "2026-11-25T19:22:15.946Z",
-      "confidence": 0.97,
+      "comment": "Thanks for the detailed reproduction and diagnosis. This is the same Git Timeline rename-history defect tracked in https://github.com/microsoft/vscode/issues/205244. Your Windows 1.147.0 example confirms the wrong path/ref pairing and highlights that the rename commit itself needs different paths on the two sides; those details are useful for the fix there.",
+      "reviewedAt": "2026-12-02T05:48:44.655Z",
+      "contentHash": "14bf0c765007bbf6c68b849f112a37b4850a60c3d576c68b47f28a2a72a0d681",
+      "verifiedAt": "2026-12-02T06:17:46.428Z",
+      "confidence": 0.98,
       "assignees": [
         "lszomoru"
       ]
@@ -491,20 +617,6 @@
       "contentHash": "5c175001ef01fb801b362f122247a5b54fb5c6e979b1878ee9e6120485af1004",
       "verifiedAt": "2026-11-20T17:23:11.822Z",
       "confidence": 0.95,
-      "assignees": []
-    },
-    {
-      "number": 349409,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 332085,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. Remote Copilot BYOK support is tracked in https://github.com/microsoft/vscode/issues/332085, including SSH and other remote scenarios. Consolidating this report there also preserves the tunnel scenario and your request for an easier, explained switch to the Local harness; current switching guidance is at https://github.com/microsoft/vscode/issues/332085#issuecomment-6002604036.",
-      "reviewedAt": "2026-11-20T16:57:51.972Z",
-      "contentHash": "0b47a7e101d920679a3eba8a47e18d4af30e1a091f21d0b8ef112a5913b05192",
-      "verifiedAt": "2026-11-20T17:23:17.348Z",
-      "confidence": 0.96,
       "assignees": []
     },
     {
