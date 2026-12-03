@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-02T06:23:15.665Z",
+  "generatedAt": "2026-12-03T08:27:53.284Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 351732,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 303492,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed request. Finding and revealing a session's Copilot state folder is already tracked in https://github.com/microsoft/vscode/issues/303492. Consolidating there, with this report's SDK-ID mapping details, companion Copy Path action, active-session entry points, and disabling behavior for unavailable folders retained as requirements to consider.",
+      "reviewedAt": "2026-12-03T08:05:22.876Z",
+      "contentHash": "5f8d7720df29da624174ec0ca9aae8e994346bc81d887b95f8dc86b5d83d8719",
+      "verifiedAt": "2026-12-03T08:19:24.451Z",
+      "confidence": 0.9,
+      "assignees": [
+        "sandy081"
+      ]
+    },
     {
       "number": 351532,
       "lane": "duplicate",
@@ -28,36 +44,6 @@
       "confidence": 0.98,
       "assignees": [
         "lszomoru"
-      ]
-    },
-    {
-      "number": 351511,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 280617,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed reproduction. https://github.com/microsoft/vscode/issues/280617 already tracks actionable approval widgets in session hovers, including the stacked sessions layout. Consolidating this regression there preserves the editor-hosted sessions workflow and the requirement to retain the widget-ownership protections introduced by https://github.com/microsoft/vscode/pull/348431.",
-      "reviewedAt": "2026-12-02T05:39:42.974Z",
-      "contentHash": "5ce5b91b72a95055cac5243a1e4801c171113f0b7874a3e0f9b65c5cbf4a1de4",
-      "verifiedAt": "2026-12-02T06:18:23.003Z",
-      "confidence": 0.94,
-      "assignees": []
-    },
-    {
-      "number": 351495,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 351494,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This repeats your earlier report at https://github.com/microsoft/vscode/issues/351494, including the same environment details and attachment. Please add the requested Shared log to that thread so diagnosis stays together.",
-      "reviewedAt": "2026-12-02T05:41:19.207Z",
-      "contentHash": "5c3c9865135241d49db5afacdbf3947a36fd7e8eef55ee9ce2ae4e0582d3e086",
-      "verifiedAt": "2026-12-02T06:18:16.123Z",
-      "confidence": 0.97,
-      "assignees": [
-        "sandy081"
       ]
     },
     {
@@ -282,20 +268,6 @@
       "assignees": [
         "sandy081"
       ]
-    },
-    {
-      "number": 350842,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348699,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The identical GPT-5.3-Codex endpoint error is already tracked in https://github.com/microsoft/vscode/issues/348699. This report additionally affects an Intel Mac with VS Code 1.100.2 and Copilot Chat 0.27.3, and changing models or restarting did not help.",
-      "reviewedAt": "2026-11-28T16:47:31.470Z",
-      "contentHash": "9282cdf127d001cee3edb2541521ca440343c6c379764abb8b746c4a18f69947",
-      "verifiedAt": "2026-11-28T17:17:54.250Z",
-      "confidence": 0.94,
-      "assignees": []
     },
     {
       "number": 350660,
@@ -732,6 +704,21 @@
       ]
     },
     {
+      "number": 348135,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "d53200b67b0f74c8e6129e4a30cbbfb8bf4ec480",
+        "fixedRelease": "1.147.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/d53200b67b0f74c8e6129e4a30cbbfb8bf4ec480"
+      },
+      "comment": "Thanks for the detailed report. This quadratic reassembly was fixed in https://github.com/microsoft/vscode/commit/d53200b67b0f74c8e6129e4a30cbbfb8bf4ec480: channel fragments are now collected and joined once, rather than repeatedly copying the accumulated snapshot. This resolves the reported channel bottleneck; other contributors to total restoration time remain separate. The fix shipped in 1.147.0.",
+      "reviewedAt": "2026-11-13T16:06:19.655Z",
+      "contentHash": "847bbe1a809dbd581ea1cfc8a72da4f684856fa6dae3efe75f963265670d1fe1",
+      "verifiedAt": "2026-11-13T16:39:40.669Z",
+      "confidence": 0.96,
+      "assignees": []
+    },
+    {
       "number": 347855,
       "lane": "duplicate",
       "evidence": {
@@ -826,6 +813,23 @@
       "confidence": 0.95,
       "assignees": [
         "vritant24"
+      ]
+    },
+    {
+      "number": 345826,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "ad2fe8671cf752f3cbb0e10ce01765b8b48cf6b7",
+        "fixedRelease": "1.147.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/ad2fe8671cf752f3cbb0e10ce01765b8b48cf6b7"
+      },
+      "comment": "Thanks for the report. This was addressed in https://github.com/microsoft/vscode/commit/ad2fe8671cf752f3cbb0e10ce01765b8b48cf6b7, merged through https://github.com/microsoft/vscode/pull/347882: repeated streaming renders and scrolling now coalesce sticky-progress placement before paint instead of measuring layout synchronously on every update. The fix shipped in 1.147.0.",
+      "reviewedAt": "2026-11-13T16:42:12.310Z",
+      "contentHash": "bb2c76544ab9d15f17b884e92fdc46a9336564936741e031657ebc09a32a1043",
+      "verifiedAt": "2026-11-13T16:43:44.108Z",
+      "confidence": 0.94,
+      "assignees": [
+        "bryanchen-d"
       ]
     },
     {
