@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-03T08:27:53.284Z",
+  "generatedAt": "2026-12-03T10:52:18.066Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -28,6 +28,100 @@
       "confidence": 0.9,
       "assignees": [
         "sandy081"
+      ]
+    },
+    {
+      "number": 351647,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349281,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the Windows Agents Window localhost-access failure tracked in https://github.com/microsoft/vscode/issues/349281. Your report adds MariaDB at 127.0.0.1:33960 failing with error 10013 on Windows build 26300 despite local-network access being allowed.",
+      "reviewedAt": "2026-12-03T10:08:52.730Z",
+      "contentHash": "5e0fa56509116de56638f98b49efc7220ae6742ead69e1372cac5b56e1799c26",
+      "verifiedAt": "2026-12-03T10:43:56.896Z",
+      "confidence": 0.91,
+      "assignees": []
+    },
+    {
+      "number": 351628,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349867,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. Copilot Agent Host Keep/Undo parity with Local sessions is already tracked in https://github.com/microsoft/vscode/issues/349867. This adds Linux 1.148.0 Agents Window evidence: clicking a changed file does nothing, the diff button opens a read-only diff, and both Allow All and Assisted permissions are affected despite the working-set setting being enabled.",
+      "reviewedAt": "2026-12-03T10:10:37.473Z",
+      "contentHash": "770730e731e3204aadcf22a387285ad3e4e003436acfaa669b9a11f4d79f5765",
+      "verifiedAt": "2026-12-03T10:43:55.373Z",
+      "confidence": 0.92,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351625,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 351495,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This repeats your earlier report at https://github.com/microsoft/vscode/issues/351495 for the same extension and Linux setup. Please add the requested Shared log there so diagnosis stays in one place.",
+      "reviewedAt": "2026-12-03T10:10:17.783Z",
+      "contentHash": "ab5c4da0a8d7484e23d535c223834a18006077a0b173b43bc7a0f04525dbceae",
+      "verifiedAt": "2026-12-03T10:43:52.845Z",
+      "confidence": 0.97,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 351586,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343761,
+        "kind": "peer"
+      },
+      "comment": "Thanks for flagging this. The repository already includes the MIT license in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the report at https://github.com/microsoft/vscode/issues/343761.",
+      "reviewedAt": "2026-12-03T10:10:46.341Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-03T10:43:48.949Z",
+      "confidence": 0.99,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351569,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 298746,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This is covered by https://github.com/microsoft/vscode/issues/298746, which tracks native deletion for models without apply_patch, workspace-scoped approvals, and Changes/Keep/Undo integration. Your Windows 11 / VS Code 1.148.0 comparison adds Copilot-harness evidence; the cross-model delegation limitation remains separately tracked in https://github.com/microsoft/copilot-sdk/issues/2925.",
+      "reviewedAt": "2026-12-03T10:11:53.805Z",
+      "contentHash": "c30d081731d4eaaad3b1d2dd619959125759eaa1c93bd9e2c47135fdcce041f2",
+      "verifiedAt": "2026-12-03T10:43:45.312Z",
+      "confidence": 0.96,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 351566,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 333948,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. Opening another folder in a second window and seeing the first window's same live terminal session is already tracked in https://github.com/microsoft/vscode/issues/333948. This report adds an occurrence on VS Code 1.148.0 with WSL Ubuntu and Remote–WSL 1.104.7, including matching terminal titles and live output regardless of the running command.",
+      "reviewedAt": "2026-12-03T10:47:44.504Z",
+      "contentHash": "af2f27fb3af0bb1e3f9d5a21343c15ae9f5d291209bea5652083aa0d76fdc79d",
+      "verifiedAt": "2026-12-03T10:49:06.870Z",
+      "confidence": 0.9,
+      "assignees": [
+        "anthonykim1"
       ]
     },
     {
