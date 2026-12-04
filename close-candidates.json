@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-03T10:52:18.066Z",
+  "generatedAt": "2026-12-04T17:40:17.045Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,116 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 351993,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 3429,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Background colors for syntax scopes are already tracked in https://github.com/microsoft/vscode/issues/3429, so let's consolidate the discussion there.",
+      "reviewedAt": "2026-12-04T16:48:32.534Z",
+      "contentHash": "ca952d080f1f4c869bfc4f1a56820d8d5ed5c0ae11bde5226d9a3002a323b8e4",
+      "verifiedAt": "2026-12-04T17:30:52.133Z",
+      "confidence": 0.97,
+      "assignees": [
+        "mrleemurray"
+      ]
+    },
+    {
+      "number": 351927,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 334029,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. This is tracked in https://github.com/microsoft/vscode/issues/334029, which covers Copilot's Agent Host shell not honoring VS Code terminal profiles. Your Windows Git Bash comparison between Local and Copilot, and the unsuccessful `terminal.integrated.automationProfile.windows` override, provide useful additional detail for that work.",
+      "reviewedAt": "2026-12-04T16:51:28.086Z",
+      "contentHash": "8f51c27777fe71edadba91acde9d15bcacda9a4e5e83ac95bfe52e13832d42fc",
+      "verifiedAt": "2026-12-04T17:30:35.022Z",
+      "confidence": 0.94,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 351910,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 227281,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. SHA-256 commits appearing in separate graph lanes are already tracked in https://github.com/microsoft/vscode/issues/227281. This report adds macOS 26.7.3 / VS Code 1.149.0 evidence and notes that the extra lanes accumulate across pushes.",
+      "reviewedAt": "2026-12-04T16:52:03.243Z",
+      "contentHash": "480f206fed9c0ff966eaba99a8ba652e52defb9c459c2331d05e6a31def0ebe6",
+      "verifiedAt": "2026-12-04T17:30:32.651Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351907,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 346896,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the Fedora 45 x64 verifier crash documented in https://github.com/microsoft/vscode/issues/346896#issuecomment-7402433252: both show SIGABRT with matching native stack offsets on VS Code 1.149.0. This report adds reproduction while installing or updating indent-rainbow 8.4.0; the failure is in VS Code's bundled verifier, not evidence of an indent-rainbow defect.",
+      "reviewedAt": "2026-12-04T16:52:25.319Z",
+      "contentHash": "9d0a5347b8283e42d0db8620e925acd0e91ffff32aebef054346df1a3cf04eb8",
+      "verifiedAt": "2026-12-04T17:30:26.260Z",
+      "confidence": 0.94,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 351836,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253136,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. This request failure is tracked in https://github.com/microsoft/vscode/issues/253136. Your report adds a `400 model_not_supported` response on Windows with VS Code 1.105.0 and Copilot Chat 0.32.5; please include whether it persists after updating and which model is selected when adding details there.",
+      "reviewedAt": "2026-12-04T16:54:35.643Z",
+      "contentHash": "d2823e223405409ef5616a511ed9aab3c6c51a14a303d3cd012c06c3ded7fa4c",
+      "verifiedAt": "2026-12-04T17:30:22.421Z",
+      "confidence": 0.87,
+      "assignees": []
+    },
+    {
+      "number": 351806,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 351800,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/issues/351800 already tracks making queued prompts easy to delete or edit. This adds the specific case of exposing deletion in the menu while a queued message is being edited.",
+      "reviewedAt": "2026-12-04T16:54:57.421Z",
+      "contentHash": "cf669b78284fad538e2ca607fc8c9b078fe78f9a3c50acf62952c01ea0014fbd",
+      "verifiedAt": "2026-12-04T17:30:12.280Z",
+      "confidence": 0.94,
+      "assignees": [
+        "justschen"
+      ]
+    },
+    {
+      "number": 351783,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349375,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. This is covered by https://github.com/microsoft/vscode/issues/349375, which tracks agent-host sessions retaining the previous model or Auto/Fusion despite the picker showing a new selection, including across reloads. This report adds a useful sequence on Windows 1.149.0: switch Fusion to Opus 5.5 Medium/200K, reload, then the first message uses Fusion/GPT-6 Luna and the following message uses Opus; compaction occurred around the same time.",
+      "reviewedAt": "2026-12-04T16:55:48.860Z",
+      "contentHash": "15c89b0112679e97266afe0342009411f7142cad4886b787900f34f9c9f8851a",
+      "verifiedAt": "2026-12-04T17:30:15.444Z",
+      "confidence": 0.9,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
     {
       "number": 351732,
       "lane": "duplicate",
@@ -396,6 +506,22 @@
       ]
     },
     {
+      "number": 350614,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343575,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed workflow. This is covered by https://github.com/microsoft/vscode/issues/343575, including alternating manual and agent commands in the same visible terminal with shared shell context. This report adds the Windows/WSL/Docker embedded-development case with ARM GCC, Make, flashing, and hardware debugging; the requested terminal option would coexist with background execution.",
+      "reviewedAt": "2026-12-04T16:59:08.741Z",
+      "contentHash": "2b66d2d52be1a08d4854b08f707191d46080e8ffbeea1157d5bb435c2061ef30",
+      "verifiedAt": "2026-12-04T17:30:00.087Z",
+      "confidence": 0.94,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
       "number": 350581,
       "lane": "duplicate",
       "evidence": {
@@ -407,22 +533,6 @@
       "contentHash": "431eb0070e2b27adc92656e4495c9b648ec2dd237e8e0fec5d162a10302e5e40",
       "verifiedAt": "2026-11-26T18:58:49.015Z",
       "confidence": 0.91,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 350571,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 227281,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report and clear reproduction. This is already tracked in https://github.com/microsoft/vscode/issues/227281, including the disconnected graph and truncation to the last 40 hash characters. Your five-empty-commit reproduction on Linux with VS Code 1.148.0 provides a useful current example of the same problem.",
-      "reviewedAt": "2026-11-27T18:11:55.581Z",
-      "contentHash": "f8a562a2199df0da3db26776b2eb86dc421d07ab418bc5c4ddab5c877fe30356",
-      "verifiedAt": "2026-11-27T18:42:36.199Z",
-      "confidence": 0.97,
       "assignees": [
         "lszomoru"
       ]
