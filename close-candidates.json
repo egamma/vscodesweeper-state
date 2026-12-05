@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-04T17:40:17.045Z",
+  "generatedAt": "2026-12-05T17:57:26.005Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 352070,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 334073,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the answer-visibility problem tracked in https://github.com/microsoft/vscode/issues/334073, where a later Task completed summary hides the substantive answer. This report adds VS Code 1.149.0 on Ubuntu 24 with Gemini Neon, occurrences across window types and the mobile app, and text that appears before becoming hidden.",
+      "reviewedAt": "2026-12-05T17:20:47.637Z",
+      "contentHash": "7301eab757abadccee91b8f0976af7f931c00029598362e41782a2a69c6b2ff9",
+      "verifiedAt": "2026-12-05T17:52:03.975Z",
+      "confidence": 0.94,
+      "assignees": [
+        "justschen"
+      ]
+    },
     {
       "number": 351993,
       "lane": "duplicate",
@@ -47,22 +63,6 @@
       ]
     },
     {
-      "number": 351910,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 227281,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. SHA-256 commits appearing in separate graph lanes are already tracked in https://github.com/microsoft/vscode/issues/227281. This report adds macOS 26.7.3 / VS Code 1.149.0 evidence and notes that the extra lanes accumulate across pushes.",
-      "reviewedAt": "2026-12-04T16:52:03.243Z",
-      "contentHash": "480f206fed9c0ff966eaba99a8ba652e52defb9c459c2331d05e6a31def0ebe6",
-      "verifiedAt": "2026-12-04T17:30:32.651Z",
-      "confidence": 0.94,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 351907,
       "lane": "duplicate",
       "evidence": {
@@ -77,20 +77,6 @@
       "assignees": [
         "sandy081"
       ]
-    },
-    {
-      "number": 351836,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 253136,
-        "kind": "meta"
-      },
-      "comment": "Thanks for the report. This request failure is tracked in https://github.com/microsoft/vscode/issues/253136. Your report adds a `400 model_not_supported` response on Windows with VS Code 1.105.0 and Copilot Chat 0.32.5; please include whether it persists after updating and which model is selected when adding details there.",
-      "reviewedAt": "2026-12-04T16:54:35.643Z",
-      "contentHash": "d2823e223405409ef5616a511ed9aab3c6c51a14a303d3cd012c06c3ded7fa4c",
-      "verifiedAt": "2026-12-04T17:30:22.421Z",
-      "confidence": 0.87,
-      "assignees": []
     },
     {
       "number": 351806,
@@ -168,22 +154,6 @@
       "confidence": 0.92,
       "assignees": [
         "lszomoru"
-      ]
-    },
-    {
-      "number": 351625,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 351495,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This repeats your earlier report at https://github.com/microsoft/vscode/issues/351495 for the same extension and Linux setup. Please add the requested Shared log there so diagnosis stays in one place.",
-      "reviewedAt": "2026-12-03T10:10:17.783Z",
-      "contentHash": "ab5c4da0a8d7484e23d535c223834a18006077a0b173b43bc7a0f04525dbceae",
-      "verifiedAt": "2026-12-03T10:43:52.845Z",
-      "confidence": 0.97,
-      "assignees": [
-        "sandy081"
       ]
     },
     {
@@ -740,6 +710,22 @@
       ]
     },
     {
+      "number": 349644,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 332073,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This is already tracked in https://github.com/microsoft/vscode/issues/332073, including background shell notifications and notification results prematurely completing queued user requests. Consolidating there preserves your Windows 1.146.0 notification test and the macOS 1.149.0 overlap timeline; the latter used a manually updated SDK. The fix candidate https://github.com/microsoft/vscode/pull/336753 remains open, so this is not being marked resolved.",
+      "reviewedAt": "2026-12-05T17:27:02.889Z",
+      "contentHash": "ad92a888042d5077ba0ec167c548cecee9e6bfc6336b8e13d5eec7c478f40a70",
+      "verifiedAt": "2026-12-05T17:51:50.549Z",
+      "confidence": 0.96,
+      "assignees": [
+        "TylerLeonhardt"
+      ]
+    },
+    {
       "number": 349633,
       "lane": "duplicate",
       "evidence": {
@@ -834,11 +820,11 @@
         "canonical": 343575,
         "kind": "peer"
       },
-      "comment": "Thanks for the additional context. https://github.com/microsoft/vscode/issues/343575 already tracks the missing shared integrated-terminal workflow, including prepared shell state and `run_in_terminal` / `send_to_terminal` access. This report adds Windows 11 / VS Code 1.145.2 and Copilot Fusion observations; the embeddings 403 and PowerShell ConstrainedLanguage errors remain unconfirmed as causes of the terminal-access gap.",
-      "reviewedAt": "2026-11-29T17:18:19.641Z",
-      "contentHash": "fdd7c2af5232d96a8a1cbf3ed93eca3082abcc4cd9bdc0d8a5b1c73a613d11cd",
-      "verifiedAt": "2026-11-29T17:44:20.985Z",
-      "confidence": 0.96,
+      "comment": "Thanks for the additional context. The shared integrated-terminal workflow is already tracked in https://github.com/microsoft/vscode/issues/343575. This report adds Windows 11 / VS Code 1.145.2 observations and a need for user-supervised SSH authentication; the embeddings 403 and PowerShell restriction remain unconfirmed as related causes.",
+      "reviewedAt": "2026-12-05T17:26:53.275Z",
+      "contentHash": "c775ae511a4ab690af8777604346e16335667f86e820d129b8f248ac9c0c4d3e",
+      "verifiedAt": "2026-12-05T17:51:48.950Z",
+      "confidence": 0.94,
       "assignees": [
         "anthonykim1"
       ]

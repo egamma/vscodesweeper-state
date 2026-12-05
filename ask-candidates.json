@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-04T17:40:18.339Z",
+  "generatedAt": "2026-12-05T17:57:27.456Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -1364,16 +1364,6 @@
       "assignees": [
         "lszomoru"
       ]
-    },
-    {
-      "number": 349071,
-      "comment": "Thanks for the report. Please provide the title and description in English, including which feature you used, what happened, and what you expected.",
-      "reviewedAt": "2026-11-18T17:09:10.075Z",
-      "verifiedAt": "2026-11-18T17:46:17.388Z",
-      "contentHash": "a182f30c8f3ac82bd4c98e7a0d38530eec7f89b1761654c055fe4354e03305df",
-      "itemCreatedAt": "2026-11-18T13:56:13Z",
-      "itemUpdatedAt": "2026-11-18T13:56:13Z",
-      "assignees": []
     },
     {
       "number": 348997,
