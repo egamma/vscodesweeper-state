@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-05T17:57:27.456Z",
+  "generatedAt": "2026-12-06T17:33:07.773Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,

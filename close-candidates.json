@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-05T17:57:26.005Z",
+  "generatedAt": "2026-12-06T17:33:06.368Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,48 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 352239,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 350518,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same custom-title-bar dragging failure and native-title-bar workaround are tracked in https://github.com/microsoft/vscode/issues/350518. This adds an affected VS Code 1.149.0 / Electron 43.8.13 environment on Apple M5, with edge resizing and Accessibility API positioning still working and no third-party window managers. The earlier reporter recovered after rebooting macOS, but the cause remains unresolved.",
+      "reviewedAt": "2026-12-06T17:00:37.799Z",
+      "contentHash": "7dc8bdee13820a5be1e01d5ce904a1647f080f144dc34bc18871c92f8ef8855e",
+      "verifiedAt": "2026-12-06T17:26:57.614Z",
+      "confidence": 0.93,
+      "assignees": []
+    },
+    {
+      "number": 352222,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository's MIT license is already present in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the automated report tracked in https://github.com/microsoft/vscode/issues/338433.",
+      "reviewedAt": "2026-12-06T17:01:32.740Z",
+      "contentHash": "7ee8ae912250d76553b837b27e660e8d50a3a81cbb9f94487c8ae850dd9053ab",
+      "verifiedAt": "2026-12-06T17:26:41.721Z",
+      "confidence": 0.99,
+      "assignees": []
+    },
+    {
+      "number": 352215,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 351967,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed diagnosis. The same delayed Git modal and Windows-to-Linux repository-path failure are tracked in https://github.com/microsoft/vscode/issues/351967, including a Remote-SSH reproduction. Your report adds the differing base/upstream-ref prerequisite and the observation that telemetry off does not prevent collection; those details should be retained, particularly because the other thread reports a different telemetry workaround.",
+      "reviewedAt": "2026-12-06T17:02:20.558Z",
+      "contentHash": "67b0541ba77790c68839415a3512c113b197f1bb4b313608a03bcf8977901ac6",
+      "verifiedAt": "2026-12-06T17:26:42.482Z",
+      "confidence": 0.97,
+      "assignees": []
+    },
     {
       "number": 352070,
       "lane": "duplicate",
@@ -954,22 +996,6 @@
       "confidence": 0.94,
       "assignees": [
         "Giuspepe"
-      ]
-    },
-    {
-      "number": 346876,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 248992,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed reproduction and analysis. This is the same workspace-root filtering bug tracked in https://github.com/microsoft/vscode/issues/248992. Your macOS reproduction adds useful detail: the root disappears on expansion, returns after reload, and partially reappears when a file is opened.",
-      "reviewedAt": "2026-11-17T17:56:56.308Z",
-      "contentHash": "02325b7220301fd892652874fad53853938b08ef4a5819b7a8f333733043ac95",
-      "verifiedAt": "2026-11-17T18:09:43.101Z",
-      "confidence": 0.97,
-      "assignees": [
-        "lramos15"
       ]
     },
     {
