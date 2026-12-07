@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-06T17:33:06.368Z",
+  "generatedAt": "2026-12-07T22:27:36.421Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,116 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 352439,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352070,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/352070, where we're discussing full answers being hidden while only the Task Completed summary remains. Your Windows 11, Fusion, Allow All Permissions details and screenshots provide additional examples of the same behavior.\n\nAs a workaround, try setting `chat.agent.collapseCompletedResponses` to `false`.",
+      "reviewedAt": "2026-12-07T21:38:33.567Z",
+      "contentHash": "412e616ca569975d04f0ce35dcf1e8804cfe6f7a2c1c1e07ac2656ddea097896",
+      "verifiedAt": "2026-12-07T22:21:00.170Z",
+      "confidence": 0.94,
+      "assignees": []
+    },
+    {
+      "number": 352390,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 340377,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/340377 already tracks accidental Delete-triggered removal of chat turns, missing confirmation, and discoverable recovery. This adds a Windows 1.149.0 report after possible transcript focus while scrolling or selecting text, with the missing content initially visible in debug history but not restored after restarting.",
+      "reviewedAt": "2026-12-07T21:41:17.583Z",
+      "contentHash": "62bf552ef2d537a6e18dc902a44eb8a80397678a3989f8a9cb3450c1030e2bcb",
+      "verifiedAt": "2026-12-07T22:20:52.802Z",
+      "confidence": 0.96,
+      "assignees": [
+        "justschen"
+      ]
+    },
+    {
+      "number": 352310,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348434,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the session.auto_mode_resolved journal-loading failure tracked in https://github.com/microsoft/vscode/issues/348434. This adds an occurrence on Windows x64 with VS Code 1.116.0 and Chat Extension 0.44.0, rejecting the event at line 5.",
+      "reviewedAt": "2026-12-07T21:44:44.108Z",
+      "contentHash": "0226d75f7a391ca6f7e97b06e1a9f9bb411769a3a9ddeb335fb4aa7f83227f01",
+      "verifiedAt": "2026-12-07T22:20:37.566Z",
+      "confidence": 0.94,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 352303,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 273696,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. This is covered by https://github.com/microsoft/vscode/issues/273696, which already requests RTL chat rendering, mixed-language/code handling, and preferred-direction controls. Consolidating there, with this report adding explicit coverage of the standalone Agents Window and an Auto/LTR/RTL setting that avoids CSS injection and update-reset workarounds.",
+      "reviewedAt": "2026-12-07T21:47:09.881Z",
+      "contentHash": "fcbc282cd50bfed26d007641b5ebaad58a3c4da0be86c38a5c35faf935275145",
+      "verifiedAt": "2026-12-07T22:20:35.913Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 352302,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 320433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches the signed-in offline BYOK failure tracked in https://github.com/microsoft/vscode/issues/320433. Your ERR_CONNECTION_RESET trigger, attached logs, and session-resume error add useful evidence: signing out restores the models, while a failed token request prevents their registration.",
+      "reviewedAt": "2026-12-07T21:47:07.725Z",
+      "contentHash": "5416d2c00b3f720c492b6af44d9ee638d0f3f4495973fac2511e782e697d323a",
+      "verifiedAt": "2026-12-07T22:20:35.373Z",
+      "confidence": 0.94,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
+      "number": 352270,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 266950,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. We're tracking persistent model restrictions in https://github.com/microsoft/vscode/issues/266950, including the distinction between hiding models and preventing Auto or subagents from selecting them. This report also makes explicit that the same allowlist should apply to new conversations and background tasks.",
+      "reviewedAt": "2026-12-07T21:47:48.019Z",
+      "contentHash": "13e4ee1285e8fbc84f16596aa74e5265f60a323b6cd7feadee0c6d96faa1dd42",
+      "verifiedAt": "2026-12-07T22:20:39.347Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lramos15"
+      ]
+    },
+    {
+      "number": 352252,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already includes the MIT license in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; consolidating the license-detection reports there.",
+      "reviewedAt": "2026-12-07T21:47:57.294Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-07T22:20:29.263Z",
+      "confidence": 0.99,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
     {
       "number": 352239,
       "lane": "duplicate",
@@ -49,27 +159,13 @@
         "canonical": 351967,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed diagnosis. The same delayed Git modal and Windows-to-Linux repository-path failure are tracked in https://github.com/microsoft/vscode/issues/351967, including a Remote-SSH reproduction. Your report adds the differing base/upstream-ref prerequisite and the observation that telemetry off does not prevent collection; those details should be retained, particularly because the other thread reports a different telemetry workaround.",
-      "reviewedAt": "2026-12-06T17:02:20.558Z",
-      "contentHash": "67b0541ba77790c68839415a3512c113b197f1bb4b313608a03bcf8977901ac6",
-      "verifiedAt": "2026-12-06T17:26:42.482Z",
+      "comment": "Thanks for the detailed diagnosis. This is the same startup Git error tracked in https://github.com/microsoft/vscode/issues/351967. This report additionally identifies the distinct base/upstream-ref prerequisite and clarifies that the startup snapshot is scheduled independently of the reporting telemetry check, so lowering telemetry should not be treated as a reliable workaround.",
+      "reviewedAt": "2026-12-07T21:49:14.580Z",
+      "contentHash": "573f137a6851db10d6037945d43b4054dcf21c224e30bca58ae61f52d7933425",
+      "verifiedAt": "2026-12-07T22:20:22.521Z",
       "confidence": 0.97,
-      "assignees": []
-    },
-    {
-      "number": 352070,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 334073,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the answer-visibility problem tracked in https://github.com/microsoft/vscode/issues/334073, where a later Task completed summary hides the substantive answer. This report adds VS Code 1.149.0 on Ubuntu 24 with Gemini Neon, occurrences across window types and the mobile app, and text that appears before becoming hidden.",
-      "reviewedAt": "2026-12-05T17:20:47.637Z",
-      "contentHash": "7301eab757abadccee91b8f0976af7f931c00029598362e41782a2a69c6b2ff9",
-      "verifiedAt": "2026-12-05T17:52:03.975Z",
-      "confidence": 0.94,
       "assignees": [
-        "justschen"
+        "dmitrivMS"
       ]
     },
     {

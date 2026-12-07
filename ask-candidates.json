@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-06T17:33:07.773Z",
+  "generatedAt": "2026-12-07T22:27:37.774Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -13,38 +13,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 351062,
-      "comment": "Thanks for the report. Please retry the installation and paste the relevant log from `F1 > Open View... > Shared`, including the signature-verification result and any internal error code. Please also include the Russian Language Pack version, the full error details, and whether this happens when installing or updating it. Redact any personal information before posting.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-30T21:14:33.174Z",
-      "verifiedAt": "2026-11-30T21:47:47.186Z",
-      "contentHash": "9c172fa09cdf6a0fc7e67869e80b5b083b9c75db81f9ea4ff397dd7b0a8c169f",
-      "itemCreatedAt": "2026-11-29T20:32:38Z",
-      "itemUpdatedAt": "2026-11-29T20:32:38Z",
-      "assignees": []
-    },
-    {
-      "number": 351075,
-      "comment": "Thanks for the report. The attachment shows Windows with a WSL Ubuntu remote. Could you share which agent/session type you're using, the selected isolation mode, whether the repository has a GitHub remote, and the steps from creating the session to seeing the missing action? Please include a screenshot showing the title bar and Changes view after the agent finishes, with private details redacted.\n\nThese details will help distinguish unavailable session actions from a visibility bug. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-30T21:13:40.442Z",
-      "verifiedAt": "2026-11-30T21:47:59.365Z",
-      "contentHash": "cd437a1ce48e0334a39654150ddd4c3a52167dde79bf3a8c1545e6a0fd306086",
-      "itemCreatedAt": "2026-11-29T21:43:25Z",
-      "itemUpdatedAt": "2026-11-29T22:01:03Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 351113,
-      "comment": "Thanks for the report. Please paste the Shared log from `F1 > Open View... > Shared` immediately after the failed installation, including the signature verification result and error. Please also include the Dev Containers version you tried to install and whether this happened during installation or an update. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-30T21:11:56.947Z",
-      "verifiedAt": "2026-11-30T21:48:02.578Z",
-      "contentHash": "38aa2123b2129cd3aaa1e64dabd72ced9029b378418c404df4105f61877a773d",
-      "itemCreatedAt": "2026-11-30T05:02:35Z",
-      "itemUpdatedAt": "2026-11-30T05:02:35Z",
-      "assignees": []
-    },
     {
       "number": 351459,
       "comment": "Thanks for the report. How did you identify claude-fable-5 as the model serving the response—response details, session logs, or the assistant's own statement? Please share the steps or actions immediately before the switch, the session's agent/provider, and a screenshot of the picker alongside response details or relevant redacted request diagnostics. Please also say whether compaction or subagent activity occurred and whether you can reproduce this on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
@@ -66,6 +34,36 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 352218,
+      "comment": "Thanks for the report. Please paste the startup information copied to your clipboard and attach the three profile files listed in the issue body. Include your VS Code version, OS, JDK and Java extension versions, the exact status message, and steps or a small sample project that reproduces the stall; relevant Java extension logs would also help.\n\nIssues labeled info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-06T17:01:57.124Z",
+      "verifiedAt": "2026-12-06T17:26:41.848Z",
+      "contentHash": "a9a3cb7c2909ef41b0e256eaab3550d65a4363131df3eeafb378641988fffb7e",
+      "itemCreatedAt": "2026-12-06T03:39:46Z",
+      "itemUpdatedAt": "2026-12-06T03:48:08Z",
+      "assignees": []
+    },
+    {
+      "number": 352229,
+      "comment": "Thanks for the report. Could you share a screenshot of the remaining button and its tooltip, the exact steps after clicking it, and whether VS Code restarts? Please also include the version and commit from About before and after the update, and any update error shown. The supplied Insiders build is dated April 23, 2026; these details will help distinguish an update awaiting completion from a stuck indicator.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-06T17:01:25.347Z",
+      "verifiedAt": "2026-12-06T17:26:54.757Z",
+      "contentHash": "02e1ef06e8339a0dc6404bc7c4f7f5c2637832149a410d0a3078fc45f64c19ca",
+      "itemCreatedAt": "2026-12-06T09:15:54Z",
+      "itemUpdatedAt": "2026-12-06T10:23:51Z",
+      "assignees": []
+    },
+    {
+      "number": 352234,
+      "comment": "Thanks for the report. Please share your VS Code and macOS versions, what workspace or activity triggers the drain, and whether it also happens while VS Code is idle. Please also capture Developer: Open Process Explorer while the problem is occurring and check whether it persists after restarting with extensions disabled (`code --disable-extensions`). These details will help identify which process needs investigation.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-06T17:00:50.906Z",
+      "verifiedAt": "2026-12-06T17:26:49.915Z",
+      "contentHash": "23fe42f22cb3c61912474d0980c56b3dd78391e0b43a14ebd05e56d3001914ab",
+      "itemCreatedAt": "2026-12-06T11:15:31Z",
+      "itemUpdatedAt": "2026-12-06T13:56:51Z",
+      "assignees": []
     },
     {
       "number": 188507,
@@ -1615,6 +1613,38 @@
       "contentHash": "521f3e63aafc17715d2557bf9debeae4fd704342e42b023c6d64d794dfc1648a",
       "itemCreatedAt": "2026-11-23T02:37:19Z",
       "itemUpdatedAt": "2026-11-24T22:25:14Z",
+      "assignees": []
+    },
+    {
+      "number": 351062,
+      "comment": "Thanks for the report. Please retry the installation and paste the relevant log from `F1 > Open View... > Shared`, including the signature-verification result and any internal error code. Please also include the Russian Language Pack version, the full error details, and whether this happens when installing or updating it. Redact any personal information before posting.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:14:33.174Z",
+      "verifiedAt": "2026-11-30T21:47:47.186Z",
+      "contentHash": "9c172fa09cdf6a0fc7e67869e80b5b083b9c75db81f9ea4ff397dd7b0a8c169f",
+      "itemCreatedAt": "2026-11-29T20:32:38Z",
+      "itemUpdatedAt": "2026-11-29T20:32:38Z",
+      "assignees": []
+    },
+    {
+      "number": 351075,
+      "comment": "Thanks for the report. The attachment shows Windows with a WSL Ubuntu remote. Could you share which agent/session type you're using, the selected isolation mode, whether the repository has a GitHub remote, and the steps from creating the session to seeing the missing action? Please include a screenshot showing the title bar and Changes view after the agent finishes, with private details redacted.\n\nThese details will help distinguish unavailable session actions from a visibility bug. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:13:40.442Z",
+      "verifiedAt": "2026-11-30T21:47:59.365Z",
+      "contentHash": "cd437a1ce48e0334a39654150ddd4c3a52167dde79bf3a8c1545e6a0fd306086",
+      "itemCreatedAt": "2026-11-29T21:43:25Z",
+      "itemUpdatedAt": "2026-11-29T22:01:03Z",
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 351113,
+      "comment": "Thanks for the report. Please paste the Shared log from `F1 > Open View... > Shared` immediately after the failed installation, including the signature verification result and error. Please also include the Dev Containers version you tried to install and whether this happened during installation or an update. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-11-30T21:11:56.947Z",
+      "verifiedAt": "2026-11-30T21:48:02.578Z",
+      "contentHash": "38aa2123b2129cd3aaa1e64dabd72ced9029b378418c404df4105f61877a773d",
+      "itemCreatedAt": "2026-11-30T05:02:35Z",
+      "itemUpdatedAt": "2026-11-30T05:02:35Z",
       "assignees": []
     }
   ]
