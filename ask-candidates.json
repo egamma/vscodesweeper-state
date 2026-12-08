@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-07T22:27:37.774Z",
+  "generatedAt": "2026-12-08T20:56:49.145Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -14,16 +14,6 @@
   },
   "candidates": [
     {
-      "number": 351459,
-      "comment": "Thanks for the report. How did you identify claude-fable-5 as the model serving the response—response details, session logs, or the assistant's own statement? Please share the steps or actions immediately before the switch, the session's agent/provider, and a screenshot of the picker alongside response details or relevant redacted request diagnostics. Please also say whether compaction or subagent activity occurred and whether you can reproduce this on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-02T05:42:55.469Z",
-      "verifiedAt": "2026-12-02T06:18:13.094Z",
-      "contentHash": "8f642cd6cb0e63a9b76947e2ea24f444ed76c1a93869ce29306615aa6d98be27",
-      "itemCreatedAt": "2026-12-01T16:42:45Z",
-      "itemUpdatedAt": "2026-12-01T16:42:45Z",
-      "assignees": []
-    },
-    {
       "number": 351618,
       "comment": "Thanks for the report. Could you share the session type/provider shown in the Agents Window and a short recording or exact prompt sequence showing when Opus changes to Haiku, including whether this happens on send, completion, reopening, or starting another chat?\n\nFor the edit-review issue, please include your `chat.editing.autoAcceptDelay` value and show whether the changed files appear in the session's changes list and offer Keep/Undo when opened. Agent edits can reach disk before review, so that distinction will help identify what is failing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-03T10:10:49.674Z",
@@ -34,16 +24,6 @@
       "assignees": [
         "lszomoru"
       ]
-    },
-    {
-      "number": 352218,
-      "comment": "Thanks for the report. Please paste the startup information copied to your clipboard and attach the three profile files listed in the issue body. Include your VS Code version, OS, JDK and Java extension versions, the exact status message, and steps or a small sample project that reproduces the stall; relevant Java extension logs would also help.\n\nIssues labeled info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-06T17:01:57.124Z",
-      "verifiedAt": "2026-12-06T17:26:41.848Z",
-      "contentHash": "a9a3cb7c2909ef41b0e256eaab3550d65a4363131df3eeafb378641988fffb7e",
-      "itemCreatedAt": "2026-12-06T03:39:46Z",
-      "itemUpdatedAt": "2026-12-06T03:48:08Z",
-      "assignees": []
     },
     {
       "number": 352229,
@@ -64,6 +44,18 @@
       "itemCreatedAt": "2026-12-06T11:15:31Z",
       "itemUpdatedAt": "2026-12-06T13:56:51Z",
       "assignees": []
+    },
+    {
+      "number": 352369,
+      "comment": "Thanks for the report. Could you share the agent/provider and whether the missing edits were made through a file-editing tool or a terminal command, plus a minimal Markdown example and the sequence of edits that produces the mismatch? Please also specify whether the session uses a local folder or a worktree. The screenshots and restart observations are helpful, but we still need the triggering sequence to reproduce this. Issues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-07T21:43:30.037Z",
+      "verifiedAt": "2026-12-07T22:20:46.287Z",
+      "contentHash": "54564a8dcb29735876bf06a91b5112fafa26cc085d1fbed345061bcbc598268d",
+      "itemCreatedAt": "2026-12-07T14:10:21Z",
+      "itemUpdatedAt": "2026-12-07T14:54:14Z",
+      "assignees": [
+        "lszomoru"
+      ]
     },
     {
       "number": 188507,
@@ -1645,6 +1637,16 @@
       "contentHash": "38aa2123b2129cd3aaa1e64dabd72ced9029b378418c404df4105f61877a773d",
       "itemCreatedAt": "2026-11-30T05:02:35Z",
       "itemUpdatedAt": "2026-11-30T05:02:35Z",
+      "assignees": []
+    },
+    {
+      "number": 351459,
+      "comment": "Thanks for the report. How did you identify claude-fable-5 as the model serving the response—response details, session logs, or the assistant's own statement? Please share the steps or actions immediately before the switch, the session's agent/provider, and a screenshot of the picker alongside response details or relevant redacted request diagnostics. Please also say whether compaction or subagent activity occurred and whether you can reproduce this on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-02T05:42:55.469Z",
+      "verifiedAt": "2026-12-02T06:18:13.094Z",
+      "contentHash": "8f642cd6cb0e63a9b76947e2ea24f444ed76c1a93869ce29306615aa6d98be27",
+      "itemCreatedAt": "2026-12-01T16:42:45Z",
+      "itemUpdatedAt": "2026-12-01T16:42:45Z",
       "assignees": []
     }
   ]

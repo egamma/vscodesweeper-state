@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-07T22:27:36.421Z",
+  "generatedAt": "2026-12-08T20:56:47.831Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,114 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 352643,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 332595,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed investigation. This is the session-list/default-chat title divergence tracked in https://github.com/microsoft/vscode/issues/332595. Your macOS 1.149 Agent Host reproduction adds the explicit list-rename trigger and persisted-state evidence showing the session title changes while the default-chat title stays stale.",
+      "reviewedAt": "2026-12-08T20:12:49.431Z",
+      "contentHash": "32a6b87734f72a36d125a9cccdfb038a3bf72327754c982ca92c8f7544a305b4",
+      "verifiedAt": "2026-12-08T20:50:02.848Z",
+      "confidence": 0.94,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 352640,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already contains an MIT license in LICENSE.txt. This repeats the same licensing-check concern tracked in https://github.com/microsoft/vscode/issues/338433; consolidating there.",
+      "reviewedAt": "2026-12-08T20:12:27.769Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-08T20:50:01.238Z",
+      "confidence": 0.98,
+      "assignees": []
+    },
+    {
+      "number": 352595,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 265277,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the stale-preview behavior tracked in https://github.com/microsoft/vscode/issues/265277, including previews staying outdated after reopening. This report adds confirmation on VS Code 1.149.0 with Windows and Remote-SSH, which is useful context for that investigation.",
+      "reviewedAt": "2026-12-08T20:52:14.160Z",
+      "contentHash": "017f3556e8f79ea2cfeedb110879f04ada0748ee16653e15cb71dcb10053ead6",
+      "verifiedAt": "2026-12-08T20:53:49.697Z",
+      "confidence": 0.94,
+      "assignees": [
+        "hediet"
+      ]
+    },
+    {
+      "number": 352582,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348434,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the session-loading failure tracked in https://github.com/microsoft/vscode/issues/348434: the journal reader rejects `session.auto_mode_resolved`. This report additionally confirms linux-x64 with VS Code 1.113.0 and Chat Extension 0.42.3, alongside the Windows report there.",
+      "reviewedAt": "2026-12-08T20:14:04.605Z",
+      "contentHash": "0c7da58a9ca2b65763c871ed9db6f7994d9b291f239c24b919e70c5cbfd8e7c3",
+      "verifiedAt": "2026-12-08T20:49:56.023Z",
+      "confidence": 0.96,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 352565,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349508,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The setting bypass is already tracked in https://github.com/microsoft/vscode/issues/349508. This adds a Windows 1.149.0 reproduction using Atlassian searchJiraIssuesUsingJql/editJiraIssue in agent-host Chat sessions, plus a separate suggestion for collapsed-by-default cards; both are useful context to retain there.",
+      "reviewedAt": "2026-12-08T20:15:54.689Z",
+      "contentHash": "c48fcc1b059e3e6a05fee3f781dcdae7a1d3f99f8f5854cbd654e712a9c1bbc7",
+      "verifiedAt": "2026-12-08T20:49:53.173Z",
+      "confidence": 0.96,
+      "assignees": [
+        "connor4312"
+      ]
+    },
+    {
+      "number": 352555,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349163,
+        "kind": "peer"
+      },
+      "comment": "Thanks for tracing this. https://github.com/microsoft/vscode/issues/349163 tracks the same regression, and your comment there already preserves the 1.149 stable/macOS confirmation and source diagnosis. The width-only commands and multi-group fallback described here belong to that same resizing defect.",
+      "reviewedAt": "2026-12-08T20:15:48.982Z",
+      "contentHash": "33678c5d162806c6f113a5e0a8efbe1015f3cd87ed84b927692296aa033b49f0",
+      "verifiedAt": "2026-12-08T20:49:47.183Z",
+      "confidence": 0.99,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 352549,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253136,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. We're tracking this failed-request scenario in https://github.com/microsoft/vscode/issues/253136. This report adds an HTTP 400 `model_not_supported` response on Windows with VS Code 1.102.3 and Copilot Chat 0.29.1. The tracking issue includes troubleshooting steps; if the failure persists, please share the selected model and relevant Copilot Chat output logs there, removing sensitive information.",
+      "reviewedAt": "2026-12-08T20:15:54.982Z",
+      "contentHash": "385766f85d95249d2895e0f003a9afea35a2f122fbac1ffbff6bee5d9a6ba403",
+      "verifiedAt": "2026-12-08T20:49:40.089Z",
+      "confidence": 0.97,
+      "assignees": []
+    },
     {
       "number": 352439,
       "lane": "duplicate",
@@ -99,11 +207,11 @@
         "canonical": 266950,
         "kind": "peer"
       },
-      "comment": "Thanks for the request. We're tracking persistent model restrictions in https://github.com/microsoft/vscode/issues/266950, including the distinction between hiding models and preventing Auto or subagents from selecting them. This report also makes explicit that the same allowlist should apply to new conversations and background tasks.",
-      "reviewedAt": "2026-12-07T21:47:48.019Z",
-      "contentHash": "13e4ee1285e8fbc84f16596aa74e5265f60a323b6cd7feadee0c6d96faa1dd42",
-      "verifiedAt": "2026-12-07T22:20:39.347Z",
-      "confidence": 0.94,
+      "comment": "Thanks for the request. The enforceable local model restrictions are already tracked in https://github.com/microsoft/vscode/issues/266950, including models excluded from the picker still being used by Auto or subagents. This report adds the requirement to restrict new conversations and background tasks to Claude Haiku 5.5 and Luna; those details belong with that work. The unexpected conversation-model changes still need the reproduction steps or session logs requested above.",
+      "reviewedAt": "2026-12-08T20:21:21.027Z",
+      "contentHash": "4e4ae9ed20064a104e60361cc182acc9c01e919e9f5c83183e4edc38ebd2cb56",
+      "verifiedAt": "2026-12-08T20:49:46.034Z",
+      "confidence": 0.91,
       "assignees": [
         "lramos15"
       ]
@@ -131,11 +239,11 @@
         "canonical": 350518,
         "kind": "peer"
       },
-      "comment": "Thanks for the report. The same custom-title-bar dragging failure and native-title-bar workaround are tracked in https://github.com/microsoft/vscode/issues/350518. This adds an affected VS Code 1.149.0 / Electron 43.8.13 environment on Apple M5, with edge resizing and Accessibility API positioning still working and no third-party window managers. The earlier reporter recovered after rebooting macOS, but the cause remains unresolved.",
-      "reviewedAt": "2026-12-06T17:00:37.799Z",
-      "contentHash": "7dc8bdee13820a5be1e01d5ce904a1647f080f144dc34bc18871c92f8ef8855e",
-      "verifiedAt": "2026-12-06T17:26:57.614Z",
-      "confidence": 0.93,
+      "comment": "Thanks for the report. This matches the custom-title-bar dragging failure tracked in https://github.com/microsoft/vscode/issues/350518. This thread adds confirmations on VS Code 1.149.0–1.149.1 and Apple M3 Pro/M5 hardware, with resizing unaffected and native title-bar dragging working; those details belong with the ongoing investigation.",
+      "reviewedAt": "2026-12-08T20:21:02.752Z",
+      "contentHash": "ead143562663094710753f457cad025a94195093ce3231197d83ec5c3d4ef3e3",
+      "verifiedAt": "2026-12-08T20:49:32.305Z",
+      "confidence": 0.92,
       "assignees": []
     },
     {
@@ -151,22 +259,6 @@
       "verifiedAt": "2026-12-06T17:26:41.721Z",
       "confidence": 0.99,
       "assignees": []
-    },
-    {
-      "number": 352215,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 351967,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed diagnosis. This is the same startup Git error tracked in https://github.com/microsoft/vscode/issues/351967. This report additionally identifies the distinct base/upstream-ref prerequisite and clarifies that the startup snapshot is scheduled independently of the reporting telemetry check, so lowering telemetry should not be treated as a reliable workaround.",
-      "reviewedAt": "2026-12-07T21:49:14.580Z",
-      "contentHash": "573f137a6851db10d6037945d43b4054dcf21c224e30bca58ae61f52d7933425",
-      "verifiedAt": "2026-12-07T22:20:22.521Z",
-      "confidence": 0.97,
-      "assignees": [
-        "dmitrivMS"
-      ]
     },
     {
       "number": 351993,
