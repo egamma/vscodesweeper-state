@@ -5,9 +5,9 @@ issue below. Your ONLY job is to try to **refute** that close proposal — assum
 wrong and hunt for the evidence that would prove it wrong. You are NOT re-triaging the
 issue; you are stress-testing one specific claim.
 
-This is a calibration exercise (see plans/auto-close-plan.md, Phase 0): your verdicts
-measure how often high-confidence close proposals survive hostile scrutiny. A lazy
-"stands" is worse than useless — it inflates the measured precision. Work for the kill.
+This is a calibration exercise: your verdicts measure how often high-confidence
+close proposals survive hostile scrutiny. A lazy "stands" is worse than useless — it
+inflates the measured precision. Work for the kill.
 
 ## How to attack, by close reason
 
