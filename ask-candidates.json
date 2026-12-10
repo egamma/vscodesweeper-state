@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-08T20:56:49.145Z",
+  "generatedAt": "2026-12-10T00:16:04.014Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -13,18 +13,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 351618,
-      "comment": "Thanks for the report. Could you share the session type/provider shown in the Agents Window and a short recording or exact prompt sequence showing when Opus changes to Haiku, including whether this happens on send, completion, reopening, or starting another chat?\n\nFor the edit-review issue, please include your `chat.editing.autoAcceptDelay` value and show whether the changed files appear in the session's changes list and offer Keep/Undo when opened. Agent edits can reach disk before review, so that distinction will help identify what is failing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-03T10:10:49.674Z",
-      "verifiedAt": "2026-12-03T10:43:52.101Z",
-      "contentHash": "1fae1ad0c3ed0b8096b313f22338e59441fc45649ef498bca5d9768d4f9cfc7e",
-      "itemCreatedAt": "2026-12-02T12:33:03Z",
-      "itemUpdatedAt": "2026-12-02T12:42:22Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
     {
       "number": 352229,
       "comment": "Thanks for the report. Could you share a screenshot of the remaining button and its tooltip, the exact steps after clicking it, and whether VS Code restarts? Please also include the version and commit from About before and after the update, and any update error shown. The supplied Insiders build is dated April 23, 2026; these details will help distinguish an update awaiting completion from a stuck indicator.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
@@ -1648,6 +1636,18 @@
       "itemCreatedAt": "2026-12-01T16:42:45Z",
       "itemUpdatedAt": "2026-12-01T16:42:45Z",
       "assignees": []
+    },
+    {
+      "number": 351618,
+      "comment": "Thanks for the report. Could you share the session type/provider shown in the Agents Window and a short recording or exact prompt sequence showing when Opus changes to Haiku, including whether this happens on send, completion, reopening, or starting another chat?\n\nFor the edit-review issue, please include your `chat.editing.autoAcceptDelay` value and show whether the changed files appear in the session's changes list and offer Keep/Undo when opened. Agent edits can reach disk before review, so that distinction will help identify what is failing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-03T10:10:49.674Z",
+      "verifiedAt": "2026-12-03T10:43:52.101Z",
+      "contentHash": "1fae1ad0c3ed0b8096b313f22338e59441fc45649ef498bca5d9768d4f9cfc7e",
+      "itemCreatedAt": "2026-12-02T12:33:03Z",
+      "itemUpdatedAt": "2026-12-02T12:42:22Z",
+      "assignees": [
+        "lszomoru"
+      ]
     }
   ]
 }
