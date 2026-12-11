@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-10T11:14:52.188Z",
+  "generatedAt": "2026-12-11T02:05:59.842Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,102 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 353066,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 347653,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. https://github.com/microsoft/vscode/issues/347653 already tracks the same automatic restore loop exhausting the restart budget and preventing other chats from opening, including per-chat crash-loop protection. This report adds a synthetic 5,000-image reproduction and confirms that **Developer: Restart Local Agent Host** restores access; the image-memory investigation remains at https://github.com/microsoft/vscode/issues/353065.",
+      "reviewedAt": "2026-12-11T01:21:21.196Z",
+      "contentHash": "17c84c2620c3e0d350a81bc4791a19c28e60e9259b4ae485860359cc9af7dd66",
+      "verifiedAt": "2026-12-11T01:58:50.444Z",
+      "confidence": 0.96,
+      "assignees": [
+        "benibenj"
+      ]
+    },
+    {
+      "number": 353028,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352821,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed diagnosis. This is the same SDK-download/model-discovery deadlock tracked in https://github.com/microsoft/vscode/issues/352821, including the empty legacy marker and remembered download consent. This report adds a local Agents-window reproduction on macOS arm64 and confirms that Claude, as well as Codex, is affected; both providers need to be covered by the resolution.",
+      "reviewedAt": "2026-12-11T01:21:43.369Z",
+      "contentHash": "c9f21a0178a05866e8fed51c19ba49a7f93b6bd12ee99029e5ac087e30af5853",
+      "verifiedAt": "2026-12-11T01:58:47.155Z",
+      "confidence": 0.93,
+      "assignees": [
+        "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 353008,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 287709,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Choosing the new worktree branch name is already tracked in https://github.com/microsoft/vscode/issues/287709. This adds a useful concrete proposal: an optional field prefilled with the generated name, editable before creation to follow team naming conventions and avoid renaming afterward.",
+      "reviewedAt": "2026-12-11T01:22:16.162Z",
+      "contentHash": "ffd3307e161b4ce71a7c05abf4b13730ffc7296d08d9a3294acdd3853e557d97",
+      "verifiedAt": "2026-12-11T01:58:47.065Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 352919,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 326450,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/326450: restoring a checkpoint hides later messages, but switching sessions brings them back. Your report adds confirmation on Windows with VS Code 1.149.0 in the Agents window.",
+      "reviewedAt": "2026-12-11T01:25:29.353Z",
+      "contentHash": "9c3fff27435dacd60a14af8ab51515f2bccd06a8f2f2e7cac52ab291023caf26",
+      "verifiedAt": "2026-12-11T01:58:36.339Z",
+      "confidence": 0.96,
+      "assignees": [
+        "roblourens"
+      ]
+    },
+    {
+      "number": 352851,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 325219,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the context. https://github.com/microsoft/vscode/issues/325219 tracks showing agent-created and edited files outside the current workspace in Changes. Your workflow—keeping sessions attached to /work while reviewing edits across other repositories—is a concrete use case for that work.",
+      "reviewedAt": "2026-12-11T01:30:54.578Z",
+      "contentHash": "ca82592ae05232e046f886ea124161c38384069c3a6e93f047fb07795b45a300",
+      "verifiedAt": "2026-12-11T01:58:24.005Z",
+      "confidence": 0.88,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 352847,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 211299,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This is covered by https://github.com/microsoft/vscode/issues/211299, which tracks tooltips appearing underneath the mouse cursor. This report adds an Agents Window sessions-list example on Windows with VS Code 1.150.0 and an attached recording.",
+      "reviewedAt": "2026-12-11T01:31:10.301Z",
+      "contentHash": "066f4e84fb3ff7f2641682acbde1c1e3a8c2d8e766bf91ccbde1692ad2ae9a5b",
+      "verifiedAt": "2026-12-11T01:58:24.601Z",
+      "confidence": 0.93,
+      "assignees": [
+        "sandy081"
+      ]
+    },
     {
       "number": 352782,
       "lane": "duplicate",
@@ -63,20 +159,6 @@
       ]
     },
     {
-      "number": 352640,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already contains an MIT license in LICENSE.txt. This repeats the same licensing-check concern tracked in https://github.com/microsoft/vscode/issues/338433; consolidating there.",
-      "reviewedAt": "2026-12-08T20:12:27.769Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-08T20:50:01.238Z",
-      "confidence": 0.98,
-      "assignees": []
-    },
-    {
       "number": 352595,
       "lane": "duplicate",
       "evidence": {
@@ -109,22 +191,6 @@
       ]
     },
     {
-      "number": 352579,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 335378,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This matches the client-tool result-delivery hang tracked in https://github.com/microsoft/vscode/issues/335378, whose discussion also identifies Claude's `problems` tool. Your Ubuntu Remote-SSH reproduction, CMake-tool examples, and successful Codex comparison add useful evidence to that issue.",
-      "reviewedAt": "2026-12-09T23:29:57.367Z",
-      "contentHash": "9d026e7b2bdc8d806502165bb4d8193472e3ba5742db0b706cb2b6c5ab1eb90b",
-      "verifiedAt": "2026-12-10T00:05:15.861Z",
-      "confidence": 0.93,
-      "assignees": [
-        "connor4312"
-      ]
-    },
-    {
       "number": 352565,
       "lane": "duplicate",
       "evidence": {
@@ -138,6 +204,22 @@
       "confidence": 0.96,
       "assignees": [
         "connor4312"
+      ]
+    },
+    {
+      "number": 352564,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338194,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/338194, which tracks Fedora 45 extension-installation failures when the signature verifier cannot load compatible OpenSSL libraries. Your SIGABRT trace, KDE confirmation across versions 1.147–1.149, and reported `openssl3-libs` workaround add useful evidence to that issue.",
+      "reviewedAt": "2026-12-11T01:32:04.412Z",
+      "contentHash": "4124c7a9926fdb88df8b9022b454bf035f97745e2be4ee3b874a33400cc46430",
+      "verifiedAt": "2026-12-11T01:58:24.757Z",
+      "confidence": 0.94,
+      "assignees": [
+        "sandy081"
       ]
     },
     {
@@ -292,20 +374,6 @@
       "contentHash": "ead143562663094710753f457cad025a94195093ce3231197d83ec5c3d4ef3e3",
       "verifiedAt": "2026-12-08T20:49:32.305Z",
       "confidence": 0.92,
-      "assignees": []
-    },
-    {
-      "number": 352222,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository's MIT license is already present in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the automated report tracked in https://github.com/microsoft/vscode/issues/338433.",
-      "reviewedAt": "2026-12-06T17:01:32.740Z",
-      "contentHash": "7ee8ae912250d76553b837b27e660e8d50a3a81cbb9f94487c8ae850dd9053ab",
-      "verifiedAt": "2026-12-06T17:26:41.721Z",
-      "confidence": 0.99,
       "assignees": []
     },
     {
@@ -658,20 +726,6 @@
       "assignees": [
         "roblourens"
       ]
-    },
-    {
-      "number": 351009,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository's MIT license is already present in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the existing report at https://github.com/microsoft/vscode/issues/338433.",
-      "reviewedAt": "2026-11-29T16:53:51.226Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-11-29T17:44:29.856Z",
-      "confidence": 0.99,
-      "assignees": []
     },
     {
       "number": 350914,
@@ -1509,6 +1563,22 @@
       "confidence": 0.9,
       "assignees": [
         "justschen"
+      ]
+    },
+    {
+      "number": 292690,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 208665,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/208665, which tracks notebook code-cell symbols not updating after edits. This report adds a Python/WSL reproduction involving newly created cells, plus the workaround of toggling Code Cell Symbols or collapsing and reopening the Outline pane.",
+      "reviewedAt": "2026-12-11T02:01:19.434Z",
+      "contentHash": "a2107a22497ba43a9e5271a3bf8b386e5ba6621d4bd9bf19d6b1c175cdab4fa9",
+      "verifiedAt": "2026-12-11T02:03:05.045Z",
+      "confidence": 0.94,
+      "assignees": [
+        "Yoyokrazy"
       ]
     },
     {
