@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-11T02:05:59.842Z",
+  "generatedAt": "2026-12-12T02:07:24.154Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -15,19 +15,141 @@
   },
   "candidates": [
     {
-      "number": 353066,
+      "number": 353290,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 347653,
+        "canonical": 338433,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed reproduction. https://github.com/microsoft/vscode/issues/347653 already tracks the same automatic restore loop exhausting the restart budget and preventing other chats from opening, including per-chat crash-loop protection. This report adds a synthetic 5,000-image reproduction and confirms that **Developer: Restart Local Agent Host** restores access; the image-memory investigation remains at https://github.com/microsoft/vscode/issues/353065.",
-      "reviewedAt": "2026-12-11T01:21:21.196Z",
-      "contentHash": "17c84c2620c3e0d350a81bc4791a19c28e60e9259b4ae485860359cc9af7dd66",
-      "verifiedAt": "2026-12-11T01:58:50.444Z",
+      "comment": "Thanks for the report. The repository already contains its MIT license at https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433, so the reports can be consolidated there.",
+      "reviewedAt": "2026-12-12T01:23:15.069Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-12T02:01:29.238Z",
+      "confidence": 0.99,
+      "assignees": []
+    },
+    {
+      "number": 353288,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 353245,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. This shares the preset-focus defect tracked in https://github.com/microsoft/vscode/issues/353245: the same focus handler selects both colors and icons. This report adds the macOS Insiders reset case in both Edit Group and Edit Tab: tabbing forward to Save applies Red and github-alt, while clicking Save or reaching it with Shift+Tab preserves the defaults. Both preset rows and this reset flow should be covered there.",
+      "reviewedAt": "2026-12-12T01:23:39.944Z",
+      "contentHash": "45adf137e2d312ea58aded4fa725f1fd547565dad92030f08e235b9a3fe4b60d",
+      "verifiedAt": "2026-12-12T02:01:28.454Z",
+      "confidence": 0.94,
+      "assignees": [
+        "chryw"
+      ]
+    },
+    {
+      "number": 353287,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352978,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/352978, which documents deletion and arrow-key commands targeting another chat editor while ordinary typing still works. Consolidating there with your additional evidence: macOS arm64, Insiders 1.151.0-insider (00690eb89072978b98b9cf78a7aeeff797e29984), a popped-out Agents window, and Reload Window restoring editing. The EditContext explanation and suggested setting remain unconfirmed.",
+      "reviewedAt": "2026-12-12T01:23:43.947Z",
+      "contentHash": "7140d4d1a2f7f6abc0323079f049fe61be4fd67b185913c3504c492f95e5a33d",
+      "verifiedAt": "2026-12-12T02:01:28.732Z",
+      "confidence": 0.9,
+      "assignees": []
+    },
+    {
+      "number": 353232,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343761,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already contains its MIT license in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the report tracked in https://github.com/microsoft/vscode/issues/343761.",
+      "reviewedAt": "2026-12-12T01:26:31.406Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-12T02:01:22.357Z",
+      "confidence": 0.98,
+      "assignees": []
+    },
+    {
+      "number": 353212,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352837,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed request. https://github.com/microsoft/vscode/issues/352837 already tracks configurable starting permissions for both Claude and Codex, including per-session choices and managed restrictions. Your macOS 1.150.0 examples and notes about native configuration not affecting the starting picker provide useful additional context for that work.",
+      "reviewedAt": "2026-12-12T01:28:16.709Z",
+      "contentHash": "e2d7796e44101931270e0f466a60a1ab7db0dbdbf335a878b25f2cc58619a0dc",
+      "verifiedAt": "2026-12-12T02:01:19.375Z",
       "confidence": 0.96,
       "assignees": [
-        "benibenj"
+        "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 353181,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 329089,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the context. Default-profile inheritance for chatLanguageModels.json is already tracked in https://github.com/microsoft/vscode/issues/329089. This report adds useful context about repeated provider maintenance and unexpected model costs when switching profiles.",
+      "reviewedAt": "2026-12-12T01:31:51.611Z",
+      "contentHash": "116cd8b6c73fae9b64f705428aa411cb899a6a4b20e73053b3b750429abfab79",
+      "verifiedAt": "2026-12-12T02:01:16.030Z",
+      "confidence": 0.97,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
+      "number": 353176,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348630,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This remaining extension-provider gap is tracked in https://github.com/microsoft/vscode/issues/348630, whose discussion also confirms missing extension models with both settings enabled on 1.150.0 Insiders. Your Windows-to-SLES 15 SP5 reproduction on 1.150.0 and requirements for refreshable SSO credentials, managed model catalogs, and custom headers add useful detail to that same work; built-in direct endpoints do not replace those requirements.",
+      "reviewedAt": "2026-12-12T01:31:54.816Z",
+      "contentHash": "1d2319a5f2c3105db9cefe59614dd6de2215f0adc6755d996f0e7fa9b3de0f3f",
+      "verifiedAt": "2026-12-12T02:01:16.408Z",
+      "confidence": 0.96,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
+      "number": 353093,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 330446,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/330446, including the macOS reproduction where `/clear` appears in the existing chat instead of marking it Done and opening a new chat. This report adds a reproduction in Interactive mode with Copilot Fusion.",
+      "reviewedAt": "2026-12-12T01:35:33.277Z",
+      "contentHash": "27f36be5919e9004b10372c55e8d2f04dcf258d95410f4db7e44201edbdf5fd6",
+      "verifiedAt": "2026-12-12T02:01:08.590Z",
+      "confidence": 0.98,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 353087,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 338433,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The repository already includes the MIT license in LICENSE.txt. The identical automated report is tracked in https://github.com/microsoft/vscode/issues/338433; consolidating there.",
+      "reviewedAt": "2026-12-12T01:35:48.110Z",
+      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
+      "verifiedAt": "2026-12-12T02:01:02.489Z",
+      "confidence": 0.98,
+      "assignees": [
+        "lszomoru"
       ]
     },
     {
@@ -37,29 +159,13 @@
         "canonical": 352821,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed diagnosis. This is the same SDK-download/model-discovery deadlock tracked in https://github.com/microsoft/vscode/issues/352821, including the empty legacy marker and remembered download consent. This report adds a local Agents-window reproduction on macOS arm64 and confirms that Claude, as well as Codex, is affected; both providers need to be covered by the resolution.",
-      "reviewedAt": "2026-12-11T01:21:43.369Z",
-      "contentHash": "c9f21a0178a05866e8fed51c19ba49a7f93b6bd12ee99029e5ac087e30af5853",
-      "verifiedAt": "2026-12-11T01:58:47.155Z",
+      "comment": "Thanks for the detailed diagnosis. This is the same SDK setup deadlock tracked in https://github.com/microsoft/vscode/issues/352821, including the empty legacy `.complete` marker. Your macOS arm64 Claude reproduction and model-discovery logs add cross-provider evidence; the shared Download-action fix is proposed in https://github.com/microsoft/vscode/pull/352826, which is still open, and should also be checked against this Claude case.",
+      "reviewedAt": "2026-12-12T01:36:43.987Z",
+      "contentHash": "2a952a95259152ccbfee20cf6e5ef8398271b3bd1b28c38aedc06c89e7e1ec4f",
+      "verifiedAt": "2026-12-12T02:00:59.534Z",
       "confidence": 0.93,
       "assignees": [
         "TylerLeonhardt"
-      ]
-    },
-    {
-      "number": 353008,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 287709,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. Choosing the new worktree branch name is already tracked in https://github.com/microsoft/vscode/issues/287709. This adds a useful concrete proposal: an optional field prefilled with the generated name, editable before creation to follow team naming conventions and avoid renaming afterward.",
-      "reviewedAt": "2026-12-11T01:22:16.162Z",
-      "contentHash": "ffd3307e161b4ce71a7c05abf4b13730ffc7296d08d9a3294acdd3853e557d97",
-      "verifiedAt": "2026-12-11T01:58:47.065Z",
-      "confidence": 0.94,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -79,22 +185,6 @@
       ]
     },
     {
-      "number": 352851,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 325219,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the context. https://github.com/microsoft/vscode/issues/325219 tracks showing agent-created and edited files outside the current workspace in Changes. Your workflow—keeping sessions attached to /work while reviewing edits across other repositories—is a concrete use case for that work.",
-      "reviewedAt": "2026-12-11T01:30:54.578Z",
-      "contentHash": "ca82592ae05232e046f886ea124161c38384069c3a6e93f047fb07795b45a300",
-      "verifiedAt": "2026-12-11T01:58:24.005Z",
-      "confidence": 0.88,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 352847,
       "lane": "duplicate",
       "evidence": {
@@ -108,22 +198,6 @@
       "confidence": 0.93,
       "assignees": [
         "sandy081"
-      ]
-    },
-    {
-      "number": 352782,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 270925,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This tooltip-spacing problem is already tracked in https://github.com/microsoft/vscode/issues/270925. Your screenshot adds a current Windows 1.150.0 example showing the excessive spacing between bullet points.",
-      "reviewedAt": "2026-12-09T23:20:43.136Z",
-      "contentHash": "38af858985b33a2e75ebb9352ca528f97af292ac4d7066b4cb0949072b4195b8",
-      "verifiedAt": "2026-12-10T00:06:04.921Z",
-      "confidence": 0.94,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -188,38 +262,6 @@
       "confidence": 0.96,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 352565,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349508,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The setting bypass is already tracked in https://github.com/microsoft/vscode/issues/349508. This adds a Windows 1.149.0 reproduction using Atlassian searchJiraIssuesUsingJql/editJiraIssue in agent-host Chat sessions, plus a separate suggestion for collapsed-by-default cards; both are useful context to retain there.",
-      "reviewedAt": "2026-12-08T20:15:54.689Z",
-      "contentHash": "c48fcc1b059e3e6a05fee3f781dcdae7a1d3f99f8f5854cbd654e712a9c1bbc7",
-      "verifiedAt": "2026-12-08T20:49:53.173Z",
-      "confidence": 0.96,
-      "assignees": [
-        "connor4312"
-      ]
-    },
-    {
-      "number": 352564,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338194,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/338194, which tracks Fedora 45 extension-installation failures when the signature verifier cannot load compatible OpenSSL libraries. Your SIGABRT trace, KDE confirmation across versions 1.147–1.149, and reported `openssl3-libs` workaround add useful evidence to that issue.",
-      "reviewedAt": "2026-12-11T01:32:04.412Z",
-      "contentHash": "4124c7a9926fdb88df8b9022b454bf035f97745e2be4ee3b874a33400cc46430",
-      "verifiedAt": "2026-12-11T01:58:24.757Z",
-      "confidence": 0.94,
-      "assignees": [
-        "sandy081"
       ]
     },
     {
@@ -299,22 +341,6 @@
       ]
     },
     {
-      "number": 352303,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 273696,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. This is covered by https://github.com/microsoft/vscode/issues/273696, which already requests RTL chat rendering, mixed-language/code handling, and preferred-direction controls. Consolidating there, with this report adding explicit coverage of the standalone Agents Window and an Auto/LTR/RTL setting that avoids CSS injection and update-reset workarounds.",
-      "reviewedAt": "2026-12-07T21:47:09.881Z",
-      "contentHash": "fcbc282cd50bfed26d007641b5ebaad58a3c4da0be86c38a5c35faf935275145",
-      "verifiedAt": "2026-12-07T22:20:35.913Z",
-      "confidence": 0.94,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 352302,
       "lane": "duplicate",
       "evidence": {
@@ -337,29 +363,13 @@
         "canonical": 266950,
         "kind": "peer"
       },
-      "comment": "Thanks for the request. The enforceable local model restrictions are already tracked in https://github.com/microsoft/vscode/issues/266950, including models excluded from the picker still being used by Auto or subagents. This report adds the requirement to restrict new conversations and background tasks to Claude Haiku 5.5 and Luna; those details belong with that work. The unexpected conversation-model changes still need the reproduction steps or session logs requested above.",
-      "reviewedAt": "2026-12-08T20:21:21.027Z",
-      "contentHash": "4e4ae9ed20064a104e60361cc182acc9c01e919e9f5c83183e4edc38ebd2cb56",
-      "verifiedAt": "2026-12-08T20:49:46.034Z",
+      "comment": "Thanks for the context and for sending the requested logs. The strict model-restriction request is already tracked in https://github.com/microsoft/vscode/issues/266950, including hidden models still being used by Auto or subagents despite explicit model preferences. This report adds unexpected model changes when starting new conversations or tasks with Claude Haiku 5.5 or Luna; the emailed agent-host logs remain relevant to investigating those changes.",
+      "reviewedAt": "2026-12-12T01:38:12.200Z",
+      "contentHash": "644c9f3c37e4e82b4037c3802d8e36d4ee788865956fc948053b210ea4e64202",
+      "verifiedAt": "2026-12-12T02:01:06.953Z",
       "confidence": 0.91,
       "assignees": [
         "lramos15"
-      ]
-    },
-    {
-      "number": 352252,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already includes the MIT license in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; consolidating the license-detection reports there.",
-      "reviewedAt": "2026-12-07T21:47:57.294Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-07T22:20:29.263Z",
-      "confidence": 0.99,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -425,22 +435,6 @@
       ]
     },
     {
-      "number": 351783,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349375,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed reproduction. This is covered by https://github.com/microsoft/vscode/issues/349375, which tracks agent-host sessions retaining the previous model or Auto/Fusion despite the picker showing a new selection, including across reloads. This report adds a useful sequence on Windows 1.149.0: switch Fusion to Opus 5.5 Medium/200K, reload, then the first message uses Fusion/GPT-6 Luna and the following message uses Opus; compaction occurred around the same time.",
-      "reviewedAt": "2026-12-04T16:55:48.860Z",
-      "contentHash": "15c89b0112679e97266afe0342009411f7142cad4886b787900f34f9c9f8851a",
-      "verifiedAt": "2026-12-04T17:30:15.444Z",
-      "confidence": 0.9,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 351732,
       "lane": "duplicate",
       "evidence": {
@@ -469,38 +463,6 @@
       "verifiedAt": "2026-12-03T10:43:56.896Z",
       "confidence": 0.91,
       "assignees": []
-    },
-    {
-      "number": 351628,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349867,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. Copilot Agent Host Keep/Undo parity with Local sessions is already tracked in https://github.com/microsoft/vscode/issues/349867. This adds Linux 1.148.0 Agents Window evidence: clicking a changed file does nothing, the diff button opens a read-only diff, and both Allow All and Assisted permissions are affected despite the working-set setting being enabled.",
-      "reviewedAt": "2026-12-03T10:10:37.473Z",
-      "contentHash": "770730e731e3204aadcf22a387285ad3e4e003436acfaa669b9a11f4d79f5765",
-      "verifiedAt": "2026-12-03T10:43:55.373Z",
-      "confidence": 0.92,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 351586,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343761,
-        "kind": "peer"
-      },
-      "comment": "Thanks for flagging this. The repository already includes the MIT license in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the report at https://github.com/microsoft/vscode/issues/343761.",
-      "reviewedAt": "2026-12-03T10:10:46.341Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-03T10:43:48.949Z",
-      "confidence": 0.99,
-      "assignees": [
-        "lszomoru"
-      ]
     },
     {
       "number": 351569,
@@ -535,38 +497,6 @@
       ]
     },
     {
-      "number": 351532,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already contains an MIT license in LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; any remaining license-detection issue can be tracked there.",
-      "reviewedAt": "2026-12-02T05:39:00.896Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-02T06:18:20.563Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 351483,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already includes its MIT license in LICENSE.txt, linked from README.md. This repeats the report tracked in https://github.com/microsoft/vscode/issues/338433; any license-detection follow-up can stay there.",
-      "reviewedAt": "2026-12-02T05:41:56.293Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-02T06:18:09.384Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 351461,
       "lane": "duplicate",
       "evidence": {
@@ -583,22 +513,6 @@
       ]
     },
     {
-      "number": 351451,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already includes an MIT license in LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; any issue with the policy checker recognizing that file can be tracked there.",
-      "reviewedAt": "2026-12-02T05:44:06.563Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-02T06:18:02.775Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 351430,
       "lane": "duplicate",
       "evidence": {
@@ -612,22 +526,6 @@
       "confidence": 0.96,
       "assignees": [
         "DonJayamanne"
-      ]
-    },
-    {
-      "number": 351403,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349485,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed heap analysis. This matches the remote Agents filesystem-search traversal tracked in https://github.com/microsoft/vscode/issues/349485. This report adds important evidence: background Git discovery retains over a million entries, and telemetry search also accumulates far beyond its 20,000-result limit after Git discovery is disabled. Those findings belong with the shared traversal fix, rather than a Git-only investigation.",
-      "reviewedAt": "2026-12-02T05:45:28.376Z",
-      "contentHash": "1298eaff9e9543e837a99940caa6e111c46fed9338d20b584ba9bc79910be6f4",
-      "verifiedAt": "2026-12-02T06:18:03.018Z",
-      "confidence": 0.91,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -676,39 +574,6 @@
       "confidence": 0.97,
       "assignees": [
         "sandy081"
-      ]
-    },
-    {
-      "number": 351100,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348376,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. https://github.com/microsoft/vscode/issues/348376 already tracks moving Files into the Primary Side Bar and rearranging the Agents window sidebars. This report adds useful context about keeping project navigation visible while reviewing agent changes, diffs, and browser content.",
-      "reviewedAt": "2026-11-30T21:12:38.269Z",
-      "contentHash": "ad13dd4ad06615859b89ced1f5df5ccf03e233fa3256487480ae3a0167710749",
-      "verifiedAt": "2026-11-30T21:47:54.776Z",
-      "confidence": 0.96,
-      "assignees": [
-        "lszomoru",
-        "sandy081"
-      ]
-    },
-    {
-      "number": 351068,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343761,
-        "kind": "peer"
-      },
-      "comment": "Thanks for flagging this. The repository's MIT license is already present in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the report at https://github.com/microsoft/vscode/issues/343761.",
-      "reviewedAt": "2026-11-30T21:13:07.558Z",
-      "contentHash": "955a6e35c6284a265105050e7cf6ec31b51200b877792637d196257ee635dfd4",
-      "verifiedAt": "2026-11-30T21:47:52.966Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -792,22 +657,6 @@
       ]
     },
     {
-      "number": 350581,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 321941,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. The incorrect base branch and excessive Changes loading are already tracked in https://github.com/microsoft/vscode/issues/321941. This adds useful SSH/tunnel evidence: the worktree starts from `develop` while the persisted comparison base is `main`, and the resulting resource requests cause prolonged loading and reconnects; those details should remain part of the investigation.",
-      "reviewedAt": "2026-11-26T18:19:24.971Z",
-      "contentHash": "431eb0070e2b27adc92656e4495c9b648ec2dd237e8e0fec5d162a10302e5e40",
-      "verifiedAt": "2026-11-26T18:58:49.015Z",
-      "confidence": 0.91,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 350566,
       "lane": "duplicate",
       "evidence": {
@@ -837,22 +686,6 @@
       "confidence": 0.96,
       "assignees": [
         "TylerLeonhardt"
-      ]
-    },
-    {
-      "number": 350431,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 205244,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed reproduction and diagnosis. This is the same Git Timeline rename-history defect tracked in https://github.com/microsoft/vscode/issues/205244. Your Windows 1.147.0 example confirms the wrong path/ref pairing and highlights that the rename commit itself needs different paths on the two sides; those details are useful for the fix there.",
-      "reviewedAt": "2026-12-02T05:48:44.655Z",
-      "contentHash": "14bf0c765007bbf6c68b849f112a37b4850a60c3d576c68b47f28a2a72a0d681",
-      "verifiedAt": "2026-12-02T06:17:46.428Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -1208,22 +1041,6 @@
       ]
     },
     {
-      "number": 348838,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 341659,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This is the same unwanted Agent Host checkpoint-ref creation tracked in https://github.com/microsoft/vscode/issues/341659, including the request for a configurable way to stop it. Consolidating there should retain your Windows 11 / VS Code 1.146.0 / Git Extensions details, the ineffective `chat.checkpoints.enabled=false` setting, and the willingness to opt out even without checkpoint restoration.",
-      "reviewedAt": "2026-11-29T17:18:31.062Z",
-      "contentHash": "36a11f3a2172c94ca9b9b71243de76f70d5476a04976d366b865737328f8af6c",
-      "verifiedAt": "2026-11-29T17:44:16.872Z",
-      "confidence": 0.95,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 348701,
       "lane": "duplicate",
       "evidence": {
@@ -1253,22 +1070,6 @@
       "verifiedAt": "2026-11-13T16:39:40.669Z",
       "confidence": 0.96,
       "assignees": []
-    },
-    {
-      "number": 347855,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 321941,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report and detailed reproduction. This is the same non-default-parent comparison problem tracked in https://github.com/microsoft/vscode/issues/321941. This report adds a useful acceptance case: selecting `feature` for a New Worktree session and editing only `index.js` must exclude `featureA.js` and `featureB.js`, and Merge Changes and Create PR should target `feature`, not `master`. The Changes and merge-target behavior was confirmed on Insiders 1.147.0/macOS; Create PR remains reporter-observed.",
-      "reviewedAt": "2026-11-27T18:12:47.920Z",
-      "contentHash": "079d2fa2811e9df7345fb4c033386b91833768a92202fba4e6edfae11d9dd4e2",
-      "verifiedAt": "2026-11-27T18:42:13.398Z",
-      "confidence": 0.93,
-      "assignees": [
-        "lszomoru"
-      ]
     },
     {
       "number": 347581,
@@ -1481,22 +1282,6 @@
       "confidence": 0.96,
       "assignees": [
         "osortega"
-      ]
-    },
-    {
-      "number": 341521,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 337280,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/337280: Branch Changes reports changed files above chat but opens an empty editor in a remote workspace. This report adds a seven-file example on VS Code 1.141.1 with Windows/WSL Ubuntu-24.04 and the screenshot above.",
-      "reviewedAt": "2026-11-23T09:22:44.988Z",
-      "contentHash": "c233e293e4f690705470c71f33201a832e1839c1582257c15d20d6a666dde3fd",
-      "verifiedAt": "2026-11-23T09:52:09.012Z",
-      "confidence": 0.91,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
