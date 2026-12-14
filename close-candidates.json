@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-13T00:26:10.034Z",
+  "generatedAt": "2026-12-14T00:08:35.242Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 353375,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 345203,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction and source analysis. This is the same duplicate `settings` insertion tracked in https://github.com/microsoft/vscode/issues/345203. This report adds a two-model `customendpoint` reproduction on Windows with VS Code 1.150.0 and demonstrates that last-wins parsing drops the first model's effective overrides; those details should inform the fix there.",
+      "reviewedAt": "2026-12-13T23:40:58.877Z",
+      "contentHash": "fc4d776c5e63345df32ea3a8e436a3d193f0b8266c90ece411f4db5cd9b09d26",
+      "verifiedAt": "2026-12-14T00:04:13.263Z",
+      "confidence": 0.96,
+      "assignees": [
+        "vritant24"
+      ]
+    },
     {
       "number": 353328,
       "lane": "duplicate",
@@ -273,11 +289,11 @@
         "canonical": 349163,
         "kind": "peer"
       },
-      "comment": "Thanks for tracing this. https://github.com/microsoft/vscode/issues/349163 tracks the same regression, and your comment there already preserves the 1.149 stable/macOS confirmation and source diagnosis. The width-only commands and multi-group fallback described here belong to that same resizing defect.",
-      "reviewedAt": "2026-12-08T20:15:48.982Z",
-      "contentHash": "33678c5d162806c6f113a5e0a8efbe1015f3cd87ed84b927692296aa033b49f0",
-      "verifiedAt": "2026-12-08T20:49:47.183Z",
-      "confidence": 0.99,
+      "comment": "Thanks for the detailed diagnosis. This is the same regression tracked in https://github.com/microsoft/vscode/issues/349163, where your macOS 1.149 stable reproduction and multi-group fallback findings are already recorded. This report also confirms the width-only commands, including `workbench.action.increaseViewWidth`, are affected; those details belong with the same fix.",
+      "reviewedAt": "2026-12-13T23:42:56.659Z",
+      "contentHash": "c335ee4a730cc84cdac7a4dfea31261a8c584d60d95be670f4a719dd330aff66",
+      "verifiedAt": "2026-12-14T00:04:06.495Z",
+      "confidence": 0.98,
       "assignees": [
         "sandy081"
       ]

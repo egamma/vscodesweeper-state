@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-13T00:26:11.530Z",
+  "generatedAt": "2026-12-14T00:08:36.329Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -13,26 +13,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 352229,
-      "comment": "Thanks for the report. Could you share a screenshot of the remaining button and its tooltip, the exact steps after clicking it, and whether VS Code restarts? Please also include the version and commit from About before and after the update, and any update error shown. The supplied Insiders build is dated April 23, 2026; these details will help distinguish an update awaiting completion from a stuck indicator.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-06T17:01:25.347Z",
-      "verifiedAt": "2026-12-06T17:26:54.757Z",
-      "contentHash": "02e1ef06e8339a0dc6404bc7c4f7f5c2637832149a410d0a3078fc45f64c19ca",
-      "itemCreatedAt": "2026-12-06T09:15:54Z",
-      "itemUpdatedAt": "2026-12-06T10:23:51Z",
-      "assignees": []
-    },
-    {
-      "number": 352234,
-      "comment": "Thanks for the report. Please share your VS Code and macOS versions, what workspace or activity triggers the drain, and whether it also happens while VS Code is idle. Please also capture Developer: Open Process Explorer while the problem is occurring and check whether it persists after restarting with extensions disabled (`code --disable-extensions`). These details will help identify which process needs investigation.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-06T17:00:50.906Z",
-      "verifiedAt": "2026-12-06T17:26:49.915Z",
-      "contentHash": "23fe42f22cb3c61912474d0980c56b3dd78391e0b43a14ebd05e56d3001914ab",
-      "itemCreatedAt": "2026-12-06T11:15:31Z",
-      "itemUpdatedAt": "2026-12-06T13:56:51Z",
-      "assignees": []
-    },
     {
       "number": 352369,
       "comment": "Thanks for the report. Could you share the agent/provider and whether the missing edits were made through a file-editing tool or a terminal command, plus a minimal Markdown example and the sequence of edits that produces the mismatch? Please also specify whether the session uses a local folder or a worktree. The screenshots and restart observations are helpful, but we still need the triggering sequence to reproduce this. Issues marked info-needed automatically close after 7 days without a reply.",
@@ -53,6 +33,36 @@
       "contentHash": "128caa7f3cb1d4defdd9e0ec9eaf598af187d4af52e4c55deaf32da1010859ba",
       "itemCreatedAt": "2026-12-10T16:59:30Z",
       "itemUpdatedAt": "2026-12-10T17:00:18Z",
+      "assignees": []
+    },
+    {
+      "number": 353346,
+      "comment": "Thanks for the report. I'm sorry you lost your work. Please describe the actions immediately before the files changed, including the Copilot mode/model, the relevant prompts, and any tool or terminal output. Were existing files deleted, overwritten with empty contents, or were expected files never created? Please share only sanitized excerpts without private code or credentials, in English if possible; do not repeat destructive actions on your original project. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-12T23:55:31.527Z",
+      "verifiedAt": "2026-12-13T00:19:07.797Z",
+      "contentHash": "f065aad4c03d1defe4095d26694b0af68c012bebbcc977249b31ce7395442a37",
+      "itemCreatedAt": "2026-12-12T15:13:07Z",
+      "itemUpdatedAt": "2026-12-12T15:13:40Z",
+      "assignees": []
+    },
+    {
+      "number": 353355,
+      "comment": "Thanks for raising your concern. Which VS Code feature or published code are you referring to, and what specifically did you observe? Please provide public links or a non-confidential example; do not post private source code or sensitive information. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-12T23:55:37.963Z",
+      "verifiedAt": "2026-12-13T00:19:12.456Z",
+      "contentHash": "4042f3c6753401c48ea3f899cf79c3b67e7713d29520d512ea87f63f161f82ae",
+      "itemCreatedAt": "2026-12-12T18:26:30Z",
+      "itemUpdatedAt": "2026-12-12T18:26:30Z",
+      "assignees": []
+    },
+    {
+      "number": 353361,
+      "comment": "Thanks for the report. Please provide the description in English, explain where `MandatoryBPS` is defined, and include the prompt, a minimal dashboard example, and the expected versus actual changes.",
+      "reviewedAt": "2026-12-12T23:55:35.056Z",
+      "verifiedAt": "2026-12-13T00:19:17.225Z",
+      "contentHash": "793fb6f30a3ef2b1fd9df5e81f80ccee7e5eea2f14e700c01157e960c8b9dd5e",
+      "itemCreatedAt": "2026-12-12T22:39:37Z",
+      "itemUpdatedAt": "2026-12-12T22:39:37Z",
       "assignees": []
     },
     {
@@ -1424,16 +1434,6 @@
       "assignees": []
     },
     {
-      "number": 349607,
-      "comment": "Thanks for the report. Could you provide the steps that led to this error, including the chat mode and whether albatross (Preview) appeared in the model picker or was configured manually? Please also check whether it still fails with current VS Code and Copilot Chat versions and whether another model works in the same conversation. Issues labeled info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-21T16:02:50.818Z",
-      "verifiedAt": "2026-11-21T16:38:09.667Z",
-      "contentHash": "ea0cb135b953e8de37ec7b56e72ea2c792aec32763b374113187a52753e69473",
-      "itemCreatedAt": "2026-11-21T08:18:11Z",
-      "itemUpdatedAt": "2026-11-21T08:18:11Z",
-      "assignees": []
-    },
-    {
       "number": 349614,
       "comment": "Thanks for the report. Please describe what goes wrong, what you expected, and the exact steps to reproduce it. Include your VS Code and OS versions and whether it happens with all extensions disabled on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-11-21T16:02:42.412Z",
@@ -1648,6 +1648,26 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 352229,
+      "comment": "Thanks for the report. Could you share a screenshot of the remaining button and its tooltip, the exact steps after clicking it, and whether VS Code restarts? Please also include the version and commit from About before and after the update, and any update error shown. The supplied Insiders build is dated April 23, 2026; these details will help distinguish an update awaiting completion from a stuck indicator.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-06T17:01:25.347Z",
+      "verifiedAt": "2026-12-06T17:26:54.757Z",
+      "contentHash": "02e1ef06e8339a0dc6404bc7c4f7f5c2637832149a410d0a3078fc45f64c19ca",
+      "itemCreatedAt": "2026-12-06T09:15:54Z",
+      "itemUpdatedAt": "2026-12-06T10:23:51Z",
+      "assignees": []
+    },
+    {
+      "number": 352234,
+      "comment": "Thanks for the report. Please share your VS Code and macOS versions, what workspace or activity triggers the drain, and whether it also happens while VS Code is idle. Please also capture Developer: Open Process Explorer while the problem is occurring and check whether it persists after restarting with extensions disabled (`code --disable-extensions`). These details will help identify which process needs investigation.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-06T17:00:50.906Z",
+      "verifiedAt": "2026-12-06T17:26:49.915Z",
+      "contentHash": "23fe42f22cb3c61912474d0980c56b3dd78391e0b43a14ebd05e56d3001914ab",
+      "itemCreatedAt": "2026-12-06T11:15:31Z",
+      "itemUpdatedAt": "2026-12-06T13:56:51Z",
+      "assignees": []
     }
   ]
 }
