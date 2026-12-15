@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-14T00:08:35.242Z",
+  "generatedAt": "2026-12-15T05:29:56.545Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +14,86 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 353497,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 334093,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and additional context. This matches https://github.com/microsoft/vscode/issues/334093, which tracks embeddings HTTP 422 failures preventing Copilot from discovering enabled tools. This report adds the SQLcl MCP case: ten tools available and selected on macOS with VS Code 1.140.0, with the failure persisting across at least three new chats.",
+      "reviewedAt": "2026-12-15T04:47:02.934Z",
+      "contentHash": "393d5b20c7de72a6d61ade1dda58924e3c29999a6de0e608528a709981585cdb",
+      "verifiedAt": "2026-12-15T05:23:32.175Z",
+      "confidence": 0.94,
+      "assignees": [
+        "roblourens"
+      ]
+    },
+    {
+      "number": 353485,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 347559,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This is the same missing compaction-decision handling tracked in https://github.com/microsoft/vscode/issues/347559, with an implementation proposed in https://github.com/microsoft/vscode/pull/347560. This report adds the explicit `modelSelectionFailed` exception and the cross-provider/previously compacted conversation cases, which should be covered there too.",
+      "reviewedAt": "2026-12-15T04:47:10.419Z",
+      "contentHash": "571f3cc8a4629ec04a0d00a055efc7470c207b5530e67275cd8e4ebde5f949f8",
+      "verifiedAt": "2026-12-15T05:23:26.255Z",
+      "confidence": 0.94,
+      "assignees": [
+        "roblourens"
+      ]
+    },
+    {
+      "number": 353463,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 225095,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The missing indentation on wrapped old/red lines is already tracked in https://github.com/microsoft/vscode/issues/225095. Your screenshot and Windows report on VS Code 1.150.0 provide a recent example of the same behavior.",
+      "reviewedAt": "2026-12-15T04:47:44.547Z",
+      "contentHash": "2d6a38695b4880c178d5f75ed373ec0da8f7551b0aab2f37cb5c982bbd797ec6",
+      "verifiedAt": "2026-12-15T05:23:18.033Z",
+      "confidence": 0.95,
+      "assignees": [
+        "hediet"
+      ]
+    },
+    {
+      "number": 353431,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 327279,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction and source analysis. This is the inline-rename case already covered by https://github.com/microsoft/vscode/issues/327279. This report adds a reproduction on macOS with VS Code 1.150.0 using 0.3-second OSC title updates, plus the diagnosis that list-wide refreshes recreate the rename input and discard its text. The Command Palette rename workaround is useful context for that issue too.",
+      "reviewedAt": "2026-12-15T04:48:51.965Z",
+      "contentHash": "6b17fc6b25ad91e7f7235d6879600c9b5ad8700a085cae22ef71ee7fc5ce20c3",
+      "verifiedAt": "2026-12-15T05:23:12.258Z",
+      "confidence": 0.96,
+      "assignees": [
+        "chryw"
+      ]
+    },
+    {
+      "number": 353430,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 303044,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the context. Bundling the new TypeScript extension is tracked in https://github.com/microsoft/vscode/issues/303044, including stable and pre-release support. Your links to https://github.com/VSCodium/vscodium/issues/3016 and https://github.com/EclipseFdn/publish-extensions/issues/1133 add useful context about availability in downstream distributions.",
+      "reviewedAt": "2026-12-15T04:49:28.235Z",
+      "contentHash": "6c93f52f30b78411f47c42b27da52f06ff38b4683e87699a4ad24bbaeb0ded19",
+      "verifiedAt": "2026-12-15T05:23:11.022Z",
+      "confidence": 0.96,
+      "assignees": [
+        "dbaeumer"
+      ]
+    },
     {
       "number": 353375,
       "lane": "duplicate",
@@ -31,36 +111,6 @@
       ]
     },
     {
-      "number": 353328,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already contains its MIT license in LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433; any investigation into why the policy check misses that file can stay there.",
-      "reviewedAt": "2026-12-12T23:56:27.782Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-13T00:19:02.950Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 353290,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already contains its MIT license at https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats https://github.com/microsoft/vscode/issues/338433, so the reports can be consolidated there.",
-      "reviewedAt": "2026-12-12T01:23:15.069Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-12T02:01:29.238Z",
-      "confidence": 0.99,
-      "assignees": []
-    },
-    {
       "number": 353288,
       "lane": "duplicate",
       "evidence": {
@@ -75,20 +125,6 @@
       "assignees": [
         "chryw"
       ]
-    },
-    {
-      "number": 353232,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343761,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already contains its MIT license in https://github.com/microsoft/vscode/blob/main/LICENSE.txt. This repeats the report tracked in https://github.com/microsoft/vscode/issues/343761.",
-      "reviewedAt": "2026-12-12T01:26:31.406Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-12T02:01:22.357Z",
-      "confidence": 0.98,
-      "assignees": []
     },
     {
       "number": 353212,
@@ -129,12 +165,13 @@
         "canonical": 348630,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed report. This remaining extension-provider gap is tracked in https://github.com/microsoft/vscode/issues/348630, whose discussion also confirms missing extension models with both settings enabled on 1.150.0 Insiders. Your Windows-to-SLES 15 SP5 reproduction on 1.150.0 and requirements for refreshable SSO credentials, managed model catalogs, and custom headers add useful detail to that same work; built-in direct endpoints do not replace those requirements.",
-      "reviewedAt": "2026-12-12T01:31:54.816Z",
-      "contentHash": "1d2319a5f2c3105db9cefe59614dd6de2215f0adc6755d996f0e7fa9b3de0f3f",
-      "verifiedAt": "2026-12-12T02:01:16.408Z",
+      "comment": "Thanks for the detailed report. This remaining extension-provider gap is tracked in https://github.com/microsoft/vscode/issues/348630, whose discussion also confirms missing remote models with direct endpoints enabled in 1.150 Insiders. Your Windows-to-SLES 15 SP5 reproduction and requirements for short-lived SSO credentials, organization-managed catalogs, and custom headers add useful acceptance cases; built-in direct endpoints do not replace those requirements.",
+      "reviewedAt": "2026-12-15T04:52:31.080Z",
+      "contentHash": "cd7c4b9d476da23bd131be0c65ef980b522105c69b26f253bd89670fbb135f41",
+      "verifiedAt": "2026-12-15T05:23:04.713Z",
       "confidence": 0.96,
       "assignees": [
+        "lramos15",
         "vritant24"
       ]
     },
@@ -152,22 +189,6 @@
       "confidence": 0.98,
       "assignees": [
         "sandy081"
-      ]
-    },
-    {
-      "number": 353087,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 338433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The repository already includes the MIT license in LICENSE.txt. The identical automated report is tracked in https://github.com/microsoft/vscode/issues/338433; consolidating there.",
-      "reviewedAt": "2026-12-12T01:35:48.110Z",
-      "contentHash": "1063ca93e32467c494afeb5a42f6f81b3d65388df31786ce42d15b0f887622d0",
-      "verifiedAt": "2026-12-12T02:01:02.489Z",
-      "confidence": 0.98,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -251,22 +272,6 @@
       ]
     },
     {
-      "number": 352595,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 265277,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the stale-preview behavior tracked in https://github.com/microsoft/vscode/issues/265277, including previews staying outdated after reopening. This report adds confirmation on VS Code 1.149.0 with Windows and Remote-SSH, which is useful context for that investigation.",
-      "reviewedAt": "2026-12-08T20:52:14.160Z",
-      "contentHash": "017f3556e8f79ea2cfeedb110879f04ada0748ee16653e15cb71dcb10053ead6",
-      "verifiedAt": "2026-12-08T20:53:49.697Z",
-      "confidence": 0.94,
-      "assignees": [
-        "hediet"
-      ]
-    },
-    {
       "number": 352582,
       "lane": "duplicate",
       "evidence": {
@@ -280,22 +285,6 @@
       "confidence": 0.96,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 352555,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349163,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed diagnosis. This is the same regression tracked in https://github.com/microsoft/vscode/issues/349163, where your macOS 1.149 stable reproduction and multi-group fallback findings are already recorded. This report also confirms the width-only commands, including `workbench.action.increaseViewWidth`, are affected; those details belong with the same fix.",
-      "reviewedAt": "2026-12-13T23:42:56.659Z",
-      "contentHash": "c335ee4a730cc84cdac7a4dfea31261a8c584d60d95be670f4a719dd330aff66",
-      "verifiedAt": "2026-12-14T00:04:06.495Z",
-      "confidence": 0.98,
-      "assignees": [
-        "sandy081"
       ]
     },
     {
@@ -325,22 +314,6 @@
       "verifiedAt": "2026-12-07T22:21:00.170Z",
       "confidence": 0.94,
       "assignees": []
-    },
-    {
-      "number": 352390,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 340377,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/340377 already tracks accidental Delete-triggered removal of chat turns, missing confirmation, and discoverable recovery. This adds a Windows 1.149.0 report after possible transcript focus while scrolling or selecting text, with the missing content initially visible in debug history but not restored after restarting.",
-      "reviewedAt": "2026-12-07T21:41:17.583Z",
-      "contentHash": "62bf552ef2d537a6e18dc902a44eb8a80397678a3989f8a9cb3450c1030e2bcb",
-      "verifiedAt": "2026-12-07T22:20:52.802Z",
-      "confidence": 0.96,
-      "assignees": [
-        "justschen"
-      ]
     },
     {
       "number": 352310,
@@ -397,11 +370,11 @@
         "canonical": 350518,
         "kind": "peer"
       },
-      "comment": "Thanks for the report. This matches the custom-title-bar dragging failure tracked in https://github.com/microsoft/vscode/issues/350518. This thread adds confirmations on VS Code 1.149.0–1.149.1 and Apple M3 Pro/M5 hardware, with resizing unaffected and native title-bar dragging working; those details belong with the ongoing investigation.",
-      "reviewedAt": "2026-12-08T20:21:02.752Z",
-      "contentHash": "ead143562663094710753f457cad025a94195093ce3231197d83ec5c3d4ef3e3",
-      "verifiedAt": "2026-12-08T20:49:32.305Z",
-      "confidence": 0.92,
+      "comment": "Thanks for the report and confirmations. This matches https://github.com/microsoft/vscode/issues/350518, which tracks the same macOS custom-title-bar dragging failure and native-title-bar workaround. This thread adds confirmations on M5, M3 Pro, and M1 machines, with resizing still working; those details are useful for the ongoing investigation.",
+      "reviewedAt": "2026-12-15T04:55:35.228Z",
+      "contentHash": "916d14cd3ad1e624cc3f987f706559c7ed21d0789c9d9d848d06f0ec8b218f73",
+      "verifiedAt": "2026-12-15T05:22:49.962Z",
+      "confidence": 0.94,
       "assignees": []
     },
     {
@@ -434,22 +407,6 @@
       "confidence": 0.94,
       "assignees": [
         "sandy081"
-      ]
-    },
-    {
-      "number": 351806,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 351800,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. https://github.com/microsoft/vscode/issues/351800 already tracks making queued prompts easy to delete or edit. This adds the specific case of exposing deletion in the menu while a queued message is being edited.",
-      "reviewedAt": "2026-12-04T16:54:57.421Z",
-      "contentHash": "cf669b78284fad538e2ca607fc8c9b078fe78f9a3c50acf62952c01ea0014fbd",
-      "verifiedAt": "2026-12-04T17:30:12.280Z",
-      "confidence": 0.94,
-      "assignees": [
-        "justschen"
       ]
     },
     {
@@ -611,22 +568,6 @@
       ]
     },
     {
-      "number": 350914,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 342919,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. Markdown Preview currently lacks Outline support; the same behavior, including this message, is tracked in https://github.com/microsoft/vscode/issues/342919. Outline support in Markdown Editor is separate from the preview capability requested here.",
-      "reviewedAt": "2026-11-29T17:15:37.987Z",
-      "contentHash": "4a74f3ecd2a2686fdf8b29e68edb416580fad3dbc9738e632403173d375bd076",
-      "verifiedAt": "2026-11-29T17:44:28.971Z",
-      "confidence": 0.96,
-      "assignees": [
-        "hediet"
-      ]
-    },
-    {
       "number": 350913,
       "lane": "duplicate",
       "evidence": {
@@ -672,6 +613,22 @@
       "confidence": 0.93,
       "assignees": [
         "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 350614,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 343575,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed workflow. This is covered by https://github.com/microsoft/vscode/issues/343575, including alternating manual and agent commands in the same visible terminal with shared shell context. This report adds the Windows/WSL/Docker embedded-development case with ARM GCC, Make, flashing, and hardware debugging; the requested terminal option would coexist with background execution.",
+      "reviewedAt": "2026-12-04T16:59:08.741Z",
+      "contentHash": "2b66d2d52be1a08d4854b08f707191d46080e8ffbeea1157d5bb435c2061ef30",
+      "verifiedAt": "2026-12-04T17:30:00.087Z",
+      "confidence": 0.94,
+      "assignees": [
+        "anthonykim1"
       ]
     },
     {
@@ -736,22 +693,6 @@
       "confidence": 0.91,
       "assignees": [
         "mrleemurray"
-      ]
-    },
-    {
-      "number": 350320,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348936,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/348936, which tracks create_session chats showing the wrong model and switching to it on the next send. This report adds useful Windows BYOK cases: the explicit child-model override differs from the persisted draft, and vendor-prefixed IDs fail to restore correctly when editing the initial turn; those cases should be included in the fix.",
-      "reviewedAt": "2026-11-25T18:40:43.287Z",
-      "contentHash": "c903fe4d1bdc610c6f300906eed11c58cb8cae805aaf27d9bc6383f3311b731c",
-      "verifiedAt": "2026-11-25T19:22:08.417Z",
-      "confidence": 0.91,
-      "assignees": [
-        "hediet"
       ]
     },
     {
@@ -843,22 +784,6 @@
       "verifiedAt": "2026-11-24T20:18:22.871Z",
       "confidence": 0.9,
       "assignees": []
-    },
-    {
-      "number": 349838,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 331517,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/331517 already tracks identifying which automation a History run belongs to when its session title differs. Your case of similar automations on different branches, and the suggestion to include the automation name in a hover, add useful context to that work.",
-      "reviewedAt": "2026-11-23T20:08:43.520Z",
-      "contentHash": "e9a2a1b22acaa0239f2aa408b1db8e899f5eaa3b65139eebd959d0175e4871c6",
-      "verifiedAt": "2026-11-23T20:46:50.521Z",
-      "confidence": 0.94,
-      "assignees": [
-        "benvillalobos"
-      ]
     },
     {
       "number": 349644,
@@ -995,38 +920,6 @@
       ]
     },
     {
-      "number": 349039,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 326663,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/326663, which tracks links expanding before click-drag selection finishes and proposes waiting until mouse-up. This report adds another recording showing how that prevents selecting link text to copy.",
-      "reviewedAt": "2026-11-18T17:11:02.538Z",
-      "contentHash": "f1ebbb8045536b50de2facb19923bdf20bbe7eaa3d8fccedcf796a11a8ad18b1",
-      "verifiedAt": "2026-11-18T17:46:12.325Z",
-      "confidence": 0.96,
-      "assignees": [
-        "hediet"
-      ]
-    },
-    {
-      "number": 349027,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343575,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the additional context. The shared integrated-terminal workflow is already tracked in https://github.com/microsoft/vscode/issues/343575. This report adds Windows 11 / VS Code 1.145.2 observations and a need for user-supervised SSH authentication; the embeddings 403 and PowerShell restriction remain unconfirmed as related causes.",
-      "reviewedAt": "2026-12-05T17:26:53.275Z",
-      "contentHash": "c775ae511a4ab690af8777604346e16335667f86e820d129b8f248ac9c0c4d3e",
-      "verifiedAt": "2026-12-05T17:51:48.950Z",
-      "confidence": 0.94,
-      "assignees": [
-        "anthonykim1"
-      ]
-    },
-    {
       "number": 348929,
       "lane": "duplicate",
       "evidence": {
@@ -1106,23 +999,6 @@
       ]
     },
     {
-      "number": 347566,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "44b3417cb0189c8e2f95a9d75b5c5f5f03fee838",
-        "fixedRelease": "1.148.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/44b3417cb0189c8e2f95a9d75b5c5f5f03fee838"
-      },
-      "comment": "Thanks for the report and the WSL reproduction. This connection lookup failure was fixed in https://github.com/microsoft/vscode/commit/44b3417cb0189c8e2f95a9d75b5c5f5f03fee838: MCP Apps now resolve the owning Agent Host connection in remote editor windows, including Codespaces and WSL. The fix shipped in 1.148.0.",
-      "reviewedAt": "2026-11-17T17:52:28.295Z",
-      "contentHash": "d5a9e70aa883988579ced2d6016e6e2207b93a9f15d8cea25cadd83b2f33c7b2",
-      "verifiedAt": "2026-11-17T18:10:05.324Z",
-      "confidence": 0.92,
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 347057,
       "lane": "duplicate",
       "evidence": {
@@ -1136,23 +1012,6 @@
       "confidence": 0.94,
       "assignees": [
         "Giuspepe"
-      ]
-    },
-    {
-      "number": 346819,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 346164,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed request. https://github.com/microsoft/vscode/issues/346164 already tracks individual chat-session controls for workspace instructions, prompts and skills without changing their files. Consolidating there, carrying forward this report's requirements to exclude disabled content and metadata, distinguish same-named files across workspace roots, and clearly distinguish instruction application, skill discovery and prompt availability.",
-      "reviewedAt": "2026-11-25T18:50:12.309Z",
-      "contentHash": "15936b349e4160114c78a51f776c9a771ad5fc8de0a6ea8c8b1b22d42c28f684",
-      "verifiedAt": "2026-11-25T19:21:20.613Z",
-      "confidence": 0.92,
-      "assignees": [
-        "aeschli",
-        "houghj16"
       ]
     },
     {
