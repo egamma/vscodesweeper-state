@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-15T05:29:56.545Z",
+  "generatedAt": "2026-12-16T04:35:52.550Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -15,17 +15,33 @@
   },
   "candidates": [
     {
+      "number": 353753,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 313973,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the inaccessible-image failure tracked in https://github.com/microsoft/vscode/issues/313973. This report adds a Windows Agents Window case where later text-only messages repeatedly fail and the conversation must be abandoned.",
+      "reviewedAt": "2026-12-16T03:40:45.024Z",
+      "contentHash": "98240c417cde9f71c168819391bb4b83d98eda72e0d4a1ce569f2e7b52417e09",
+      "verifiedAt": "2026-12-16T04:31:53.169Z",
+      "confidence": 0.9,
+      "assignees": [
+        "justschen"
+      ]
+    },
+    {
       "number": 353497,
       "lane": "duplicate",
       "evidence": {
         "canonical": 334093,
         "kind": "peer"
       },
-      "comment": "Thanks for the report and additional context. This matches https://github.com/microsoft/vscode/issues/334093, which tracks embeddings HTTP 422 failures preventing Copilot from discovering enabled tools. This report adds the SQLcl MCP case: ten tools available and selected on macOS with VS Code 1.140.0, with the failure persisting across at least three new chats.",
-      "reviewedAt": "2026-12-15T04:47:02.934Z",
-      "contentHash": "393d5b20c7de72a6d61ade1dda58924e3c29999a6de0e608528a709981585cdb",
-      "verifiedAt": "2026-12-15T05:23:32.175Z",
-      "confidence": 0.94,
+      "comment": "Thanks for the report. This matches the tool-discovery failure tracked in https://github.com/microsoft/vscode/issues/334093: enabled tools become unavailable to search when embeddings requests fail with HTTP 422. Your SQLcl case adds VS Code 1.140.0 on macOS, ten available tools, and persistence across at least three fresh chats; those details belong with the existing investigation. The suggested Search Tools toggle check remains unconfirmed.",
+      "reviewedAt": "2026-12-16T03:43:57.024Z",
+      "contentHash": "42ce82dbad0e4bbfabbeed5a90de558feb0a03c5cc44dac8c70e238fc705f87c",
+      "verifiedAt": "2026-12-16T04:31:45.539Z",
+      "confidence": 0.91,
       "assignees": [
         "roblourens"
       ]
@@ -165,30 +181,14 @@
         "canonical": 348630,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed report. This remaining extension-provider gap is tracked in https://github.com/microsoft/vscode/issues/348630, whose discussion also confirms missing remote models with direct endpoints enabled in 1.150 Insiders. Your Windows-to-SLES 15 SP5 reproduction and requirements for short-lived SSO credentials, organization-managed catalogs, and custom headers add useful acceptance cases; built-in direct endpoints do not replace those requirements.",
-      "reviewedAt": "2026-12-15T04:52:31.080Z",
-      "contentHash": "cd7c4b9d476da23bd131be0c65ef980b522105c69b26f253bd89670fbb135f41",
-      "verifiedAt": "2026-12-15T05:23:04.713Z",
+      "comment": "Thanks for the detailed report. This remaining extension-provider limitation is tracked in https://github.com/microsoft/vscode/issues/348630, including confirmation on 1.150 Insiders with both BYOK settings enabled; it is distinct from built-in direct-endpoint support. Consolidating your Windows-to-SLES Remote-SSH case and enterprise SSO, dynamic catalog, and custom-header requirements there also preserves the migration constraints relevant to the proxy direction discussed above.",
+      "reviewedAt": "2026-12-16T03:46:54.614Z",
+      "contentHash": "655b6810c88f9760c6b2a76ae016e7898b4d36f30a422575cafaec0ce364c8e7",
+      "verifiedAt": "2026-12-16T04:31:34.860Z",
       "confidence": 0.96,
       "assignees": [
         "lramos15",
         "vritant24"
-      ]
-    },
-    {
-      "number": 353093,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 330446,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/330446, including the macOS reproduction where `/clear` appears in the existing chat instead of marking it Done and opening a new chat. This report adds a reproduction in Interactive mode with Copilot Fusion.",
-      "reviewedAt": "2026-12-12T01:35:33.277Z",
-      "contentHash": "27f36be5919e9004b10372c55e8d2f04dcf258d95410f4db7e44201edbdf5fd6",
-      "verifiedAt": "2026-12-12T02:01:08.590Z",
-      "confidence": 0.98,
-      "assignees": [
-        "sandy081"
       ]
     },
     {
@@ -302,20 +302,6 @@
       "assignees": []
     },
     {
-      "number": 352439,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 352070,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/352070, where we're discussing full answers being hidden while only the Task Completed summary remains. Your Windows 11, Fusion, Allow All Permissions details and screenshots provide additional examples of the same behavior.\n\nAs a workaround, try setting `chat.agent.collapseCompletedResponses` to `false`.",
-      "reviewedAt": "2026-12-07T21:38:33.567Z",
-      "contentHash": "412e616ca569975d04f0ce35dcf1e8804cfe6f7a2c1c1e07ac2656ddea097896",
-      "verifiedAt": "2026-12-07T22:21:00.170Z",
-      "confidence": 0.94,
-      "assignees": []
-    },
-    {
       "number": 352310,
       "lane": "duplicate",
       "evidence": {
@@ -426,20 +412,6 @@
       ]
     },
     {
-      "number": 351647,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349281,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the Windows Agents Window localhost-access failure tracked in https://github.com/microsoft/vscode/issues/349281. Your report adds MariaDB at 127.0.0.1:33960 failing with error 10013 on Windows build 26300 despite local-network access being allowed.",
-      "reviewedAt": "2026-12-03T10:08:52.730Z",
-      "contentHash": "5e0fa56509116de56638f98b49efc7220ae6742ead69e1372cac5b56e1799c26",
-      "verifiedAt": "2026-12-03T10:43:56.896Z",
-      "confidence": 0.91,
-      "assignees": []
-    },
-    {
       "number": 351569,
       "lane": "duplicate",
       "evidence": {
@@ -485,22 +457,6 @@
       "confidence": 0.96,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 351430,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343214,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/343214: notebook reads work, but cell edits and insertions fail with \"Invalid input, no stream\" in Copilot agent sessions. This report adds confirmation on VS Code 1.146.0 with Linux and Remote-SSH, including after a window reload; consolidating those details with the existing issue.",
-      "reviewedAt": "2026-12-02T05:44:19.109Z",
-      "contentHash": "2611489cfb831b2685550e604cae208e4dfda612bc90ee478e35bba649092f83",
-      "verifiedAt": "2026-12-02T06:18:11.302Z",
-      "confidence": 0.96,
-      "assignees": [
-        "DonJayamanne"
       ]
     },
     {
@@ -616,22 +572,6 @@
       ]
     },
     {
-      "number": 350614,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343575,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed workflow. This is covered by https://github.com/microsoft/vscode/issues/343575, including alternating manual and agent commands in the same visible terminal with shared shell context. This report adds the Windows/WSL/Docker embedded-development case with ARM GCC, Make, flashing, and hardware debugging; the requested terminal option would coexist with background execution.",
-      "reviewedAt": "2026-12-04T16:59:08.741Z",
-      "contentHash": "2b66d2d52be1a08d4854b08f707191d46080e8ffbeea1157d5bb435c2061ef30",
-      "verifiedAt": "2026-12-04T17:30:00.087Z",
-      "confidence": 0.94,
-      "assignees": [
-        "anthonykim1"
-      ]
-    },
-    {
       "number": 350566,
       "lane": "duplicate",
       "evidence": {
@@ -677,22 +617,6 @@
       "confidence": 0.95,
       "assignees": [
         "Giuspepe"
-      ]
-    },
-    {
-      "number": 350372,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349436,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The unexpected blue outline around the Welcome page is already tracked in https://github.com/microsoft/vscode/issues/349436. This report adds the comparison with ordinary documents and the requirement to preserve appropriate keyboard focus indicators; both should inform the investigation there.",
-      "reviewedAt": "2026-11-25T18:37:42.761Z",
-      "contentHash": "be4c9fdd0ad9430b1637d87caf603731d4c360f72012dd81df6ea2478910e0d3",
-      "verifiedAt": "2026-11-25T19:22:13.046Z",
-      "confidence": 0.91,
-      "assignees": [
-        "mrleemurray"
       ]
     },
     {
@@ -802,6 +726,21 @@
       ]
     },
     {
+      "number": 349634,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "4c0ee7b9b28f18c6157c577aa64f3cbea9fb2f6e",
+        "fixedRelease": "1.149.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/4c0ee7b9b28f18c6157c577aa64f3cbea9fb2f6e"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/4c0ee7b9b28f18c6157c577aa64f3cbea9fb2f6e: provider-reported `prompt_tokens_details.cached_tokens` now passes through the BYOK bridge into Responses usage instead of being replaced with zero. The fix shipped in 1.149.0.",
+      "reviewedAt": "2026-11-25T18:47:51.954Z",
+      "contentHash": "cfdfc332da046f46c9b29f24324600b7e99a6cdc4d98791f238d9a117bec767f",
+      "verifiedAt": "2026-11-25T19:21:32.512Z",
+      "confidence": 0.96,
+      "assignees": []
+    },
+    {
       "number": 349633,
       "lane": "duplicate",
       "evidence": {
@@ -887,20 +826,6 @@
       "contentHash": "5c175001ef01fb801b362f122247a5b54fb5c6e979b1878ee9e6120485af1004",
       "verifiedAt": "2026-11-20T17:23:11.822Z",
       "confidence": 0.95,
-      "assignees": []
-    },
-    {
-      "number": 349363,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 172552,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the context. This quotes the reproduction already recorded in https://github.com/microsoft/vscode/issues/172552#issuecomment-1528925610. That issue remains open and tracks the same formatter settings error, including the linked fix proposal.",
-      "reviewedAt": "2026-12-09T23:33:11.604Z",
-      "contentHash": "11345e33f3f78be5776615e2f8e06154eb33afc652b4d28f4b79fac6c1f8b203",
-      "verifiedAt": "2026-12-10T00:04:54.846Z",
-      "confidence": 0.99,
       "assignees": []
     },
     {
@@ -1129,39 +1054,6 @@
       ]
     },
     {
-      "number": 342106,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 342105,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This duplicates your earlier report at https://github.com/microsoft/vscode/issues/342105, including the same URI error. Please retain the additional confirmation there that Authenticate also fails in a fresh Windows-only window without WSL or an open folder.",
-      "reviewedAt": "2026-11-23T09:26:15.813Z",
-      "contentHash": "fda2577c08c079e626b74c67bd42364a18ae8cf62def63f8862225fa3edab21f",
-      "verifiedAt": "2026-11-23T09:52:27.122Z",
-      "confidence": 0.98,
-      "assignees": [
-        "TylerLeonhardt"
-      ]
-    },
-    {
-      "number": 341638,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "bb40a4bb7b769f2a160835c2ef817736a6ff77da",
-        "fixedRelease": "1.145.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/bb40a4bb7b769f2a160835c2ef817736a6ff77da"
-      },
-      "comment": "Thanks for the report and the detailed investigation. This is fixed by https://github.com/microsoft/vscode/commit/bb40a4bb7b769f2a160835c2ef817736a6ff77da: the web Agents client now registers the service needed to construct the conversation widget, addressing the missing transcript and input. This fix does not establish that the separate tunnel-service or BYOK session-discovery inconsistencies are resolved. The fix shipped in 1.145.0.",
-      "reviewedAt": "2026-10-28T15:30:03.570Z",
-      "contentHash": "05e165504bd7e66d94d9d4bf9a16cefb33866f154294928e8a2cfcd3a8e9a95a",
-      "verifiedAt": "2026-10-28T15:36:10.852Z",
-      "confidence": 0.96,
-      "assignees": [
-        "osortega"
-      ]
-    },
-    {
       "number": 340861,
       "lane": "implemented",
       "evidence": {
@@ -1193,38 +1085,6 @@
       "confidence": 0.93,
       "assignees": [
         "TylerLeonhardt"
-      ]
-    },
-    {
-      "number": 314010,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 313437,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. https://github.com/microsoft/vscode/issues/313437 already contains this same custom-agent sample and all three comparison scenarios, including your clarification that default CLI sessions successfully use ask_user and sql while custom-agent sessions fall back to text. Keeping the investigation together there preserves that distinction and the screenshots.",
-      "reviewedAt": "2026-11-23T09:15:16.282Z",
-      "contentHash": "407c061541b6fbc7c2450114f5ea18bbc0fc2dd721fa3ac958dc2a3d2eadfbfb",
-      "verifiedAt": "2026-11-23T09:51:53.403Z",
-      "confidence": 0.97,
-      "assignees": [
-        "vijayupadya"
-      ]
-    },
-    {
-      "number": 306370,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 251644,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The conversation disappearing when an empty window opens a workspace is already tracked in https://github.com/microsoft/vscode/issues/251644. This report adds the Windows 1.113.0 case: a planning conversation disappeared after opening a newly created folder, accompanied by a brief workspace-switch warning.",
-      "reviewedAt": "2026-11-23T09:15:51.922Z",
-      "contentHash": "9393f7e3f7daefe3b15572bd8ca853c4c08a37839efe5b3315f633be24dc6764",
-      "verifiedAt": "2026-11-23T09:51:30.870Z",
-      "confidence": 0.9,
-      "assignees": [
-        "justschen"
       ]
     },
     {
