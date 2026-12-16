@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T04:35:52.550Z",
+  "generatedAt": "2026-12-16T10:24:58.623Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -171,23 +171,6 @@
       "verifiedAt": "2026-12-12T02:01:16.030Z",
       "confidence": 0.97,
       "assignees": [
-        "vritant24"
-      ]
-    },
-    {
-      "number": 353176,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348630,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This remaining extension-provider limitation is tracked in https://github.com/microsoft/vscode/issues/348630, including confirmation on 1.150 Insiders with both BYOK settings enabled; it is distinct from built-in direct-endpoint support. Consolidating your Windows-to-SLES Remote-SSH case and enterprise SSO, dynamic catalog, and custom-header requirements there also preserves the migration constraints relevant to the proxy direction discussed above.",
-      "reviewedAt": "2026-12-16T03:46:54.614Z",
-      "contentHash": "655b6810c88f9760c6b2a76ae016e7898b4d36f30a422575cafaec0ce364c8e7",
-      "verifiedAt": "2026-12-16T04:31:34.860Z",
-      "confidence": 0.96,
-      "assignees": [
-        "lramos15",
         "vritant24"
       ]
     },
@@ -940,6 +923,23 @@
       ]
     },
     {
+      "number": 346820,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "71a6a69fd52b153c01fc4a9c48cb229b6dbc8a83",
+        "fixedRelease": "1.146.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/71a6a69fd52b153c01fc4a9c48cb229b6dbc8a83"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/71a6a69fd52b153c01fc4a9c48cb229b6dbc8a83: suggested file changes now use the owning remote connection’s file URIs rather than interpreting Linux paths as local Windows files. Your reported build predates that fix. The fix shipped in 1.146.0.",
+      "reviewedAt": "2026-12-16T10:15:00.124Z",
+      "contentHash": "29f8a21dd52af13f5274e2f1255460a0092e345f26c4904720fe0f556e417868",
+      "verifiedAt": "2026-12-16T10:20:48.161Z",
+      "confidence": 0.9,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
       "number": 346688,
       "lane": "implemented",
       "evidence": {
@@ -1085,6 +1085,72 @@
       "confidence": 0.93,
       "assignees": [
         "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 320033,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 43809,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the WSL signed-commit failure tracked in https://github.com/microsoft/vscode/issues/43809: GPG needs a passphrase prompt, but curses pinentry cannot access an interactive terminal from Source Control. The WSL2 Debian details and `Inappropriate ioctl for device` error provide additional evidence for that issue.",
+      "reviewedAt": "2026-12-16T10:07:56.451Z",
+      "contentHash": "42ed9631249fb4d1131a4ed9e7d0d10c929e83f4dd5c185597777e358fac3ec7",
+      "verifiedAt": "2026-12-16T10:19:20.914Z",
+      "confidence": 0.92,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 313054,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "b8d3949c099aa431b6e07ed60cd50e2307db854a",
+        "fixedRelease": "1.149.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/b8d3949c099aa431b6e07ed60cd50e2307db854a"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/b8d3949c099aa431b6e07ed60cd50e2307db854a: repositories detected from an open file are no longer hidden when no folder or workspace is open, restoring their Source Control view. The fix shipped in 1.149.0.",
+      "reviewedAt": "2026-12-16T10:07:03.295Z",
+      "contentHash": "9305f9ea51664ce30909e5d07daab47c51212530e89f2d8d2998e4937aff472a",
+      "verifiedAt": "2026-12-16T10:19:30.532Z",
+      "confidence": 0.96,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 307787,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "831512a731077f6ec979f380e4e8853f35fb6405",
+        "fixedRelease": "1.118.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/831512a731077f6ec979f380e4e8853f35fb6405"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/831512a731077f6ec979f380e4e8853f35fb6405: queued messages no longer advance automatically while the “Continue to iterate?” confirmation is awaiting your response, leaving you able to continue the unfinished task. The fix shipped in 1.118.0.",
+      "reviewedAt": "2026-12-16T10:04:03.241Z",
+      "contentHash": "12bc87a9a833093d1c11c59b6ee368ef16b421bdd88b6a80c1baedeb870df6b6",
+      "verifiedAt": "2026-12-16T10:18:26.386Z",
+      "confidence": 0.96,
+      "assignees": [
+        "connor4312"
+      ]
+    },
+    {
+      "number": 293695,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 293464,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the changed-files tool hang tracked in https://github.com/microsoft/vscode/issues/293464. This report adds Linux/Manjaro confirmation with Copilot Chat 0.37.1, including repeated stalls across fresh sessions with GPT-5.2 and Gemini 3 Pro before any edits are applied.",
+      "reviewedAt": "2026-12-16T09:58:43.318Z",
+      "contentHash": "54b8a7b59b758210c0630564d754f8fdd83cf0187e8d1f9be6eafd17a0f83a38",
+      "verifiedAt": "2026-12-16T10:17:27.123Z",
+      "confidence": 0.87,
+      "assignees": [
+        "dmitrivMS"
       ]
     },
     {
