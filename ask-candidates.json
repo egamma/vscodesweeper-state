@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T10:25:00.318Z",
+  "generatedAt": "2026-12-16T11:10:44.639Z",
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -603,6 +603,26 @@
       "contentHash": "8f642cd6cb0e63a9b76947e2ea24f444ed76c1a93869ce29306615aa6d98be27",
       "itemCreatedAt": "2026-12-01T16:42:45Z",
       "itemUpdatedAt": "2026-12-01T16:42:45Z",
+      "assignees": []
+    },
+    {
+      "number": 312181,
+      "comment": "Thanks for collecting the log. You do not need to publish workspace paths or source code; please follow up with @mjbvz about the alternative sharing arrangement offered above. Could you provide a small sample or sequence that triggers the slowdown, or sanitized errors and request timings from the affected period? Please also note whether it still happens on the latest VS Code and whether `editor.pasteAs.enabled: false` changes the paste delay or the navigation/save delays.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-16T10:50:40.514Z",
+      "verifiedAt": "2026-12-16T11:04:35.262Z",
+      "contentHash": "b7e107be9a2297b17d12c8bcdffcb2759bf608d0fe2890b00e48a7dfb4ce54a7",
+      "itemCreatedAt": "2026-04-23T17:30:36Z",
+      "itemUpdatedAt": "2026-12-05T11:34:09Z",
+      "assignees": []
+    },
+    {
+      "number": 297369,
+      "comment": "Thanks for the details. The recurrence means disabling Intelephense did not isolate the cause. The linked restart issue was fixed in https://github.com/microsoft/vscode/pull/302633, but we have not established whether your slowdown follows an extension restart.\n\nIf this still occurs on the latest VS Code, please describe the operations leading up to it, including any extension install/uninstall or restart. During the slowdown, use Developer: Show Running Extensions to record and save an Extension Host Profile, and attach it with the busy process's CPU and memory details from Developer: Open Process Explorer. This should help distinguish an extension workload from a VS Code process-lifecycle problem.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-16T10:50:36.839Z",
+      "verifiedAt": "2026-12-16T11:04:22.275Z",
+      "contentHash": "2d83420a0db200423fd6efb60c851dd611188a7c00ded463d482f729840738ab",
+      "itemCreatedAt": "2026-02-24T15:24:14Z",
+      "itemUpdatedAt": "2026-12-05T11:58:41Z",
       "assignees": []
     },
     {

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T10:24:58.623Z",
+  "generatedAt": "2026-12-16T11:10:42.894Z",
   "policy": {
     "lanes": [
       "duplicate",
@@ -957,6 +957,22 @@
       ]
     },
     {
+      "number": 346502,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 330633,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. Kimi K3 getting stuck in repeated tool calls, including the resulting usage consumption, is already tracked in https://github.com/microsoft/vscode/issues/330633. Consolidating this report there, including the 100+ identical calls on VS Code 1.145.0 with Windows/WSL and the exhausted quota and additional budget.",
+      "reviewedAt": "2026-12-16T10:58:46.202Z",
+      "contentHash": "0f7f9401e8b3359c041b9993c0514fc8bb49f6dd4947ae84e7ada24a20a8dfad",
+      "verifiedAt": "2026-12-16T11:05:24.840Z",
+      "confidence": 0.93,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
       "number": 346464,
       "lane": "duplicate",
       "evidence": {
@@ -1071,6 +1087,24 @@
       ]
     },
     {
+      "number": 337772,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "a64c64ab9ce9136625cf080db3cd091263d90e0c",
+        "fixedRelease": "1.142.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/a64c64ab9ce9136625cf080db3cd091263d90e0c"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/commit/a64c64ab9ce9136625cf080db3cd091263d90e0c removed the separately preserved extension from Connected tabs, so the extension now truncates with the rest of the filename without needing a setting. This addresses the behavior described here. The fix shipped in 1.142.0.",
+      "reviewedAt": "2026-12-16T11:03:27.408Z",
+      "contentHash": "e10f0efb8bd1e9ee45df0dd9e66b2d71081ecd74b166347c70eb5f8410923df2",
+      "verifiedAt": "2026-12-16T11:07:16.033Z",
+      "confidence": 0.94,
+      "assignees": [
+        "chryw",
+        "mrleemurray"
+      ]
+    },
+    {
       "number": 329257,
       "lane": "implemented",
       "evidence": {
@@ -1085,6 +1119,40 @@
       "confidence": 0.93,
       "assignees": [
         "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 324962,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "47ad840afb935703e1d271ab405a86ac62872e18",
+        "fixedRelease": "1.146.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/47ad840afb935703e1d271ab405a86ac62872e18"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/47ad840afb935703e1d271ab405a86ac62872e18: `chat.fontSize` now controls the side-panel chat input as well as messages, including live changes, without enlarging the rest of the workbench. The fix shipped in 1.146.0.",
+      "reviewedAt": "2026-12-16T10:34:08.637Z",
+      "contentHash": "c070b4b5412f5fb2c07962eb4a846200efcc851f4fb5e48140cf1e3d84dfa2b7",
+      "verifiedAt": "2026-12-16T11:03:00.681Z",
+      "confidence": 0.94,
+      "assignees": [
+        "justschen"
+      ]
+    },
+    {
+      "number": 323488,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "49247edb6ab458e52a9e787945f0aa4985f129d0",
+        "fixedRelease": "1.139.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/49247edb6ab458e52a9e787945f0aa4985f129d0"
+      },
+      "comment": "Thanks for the report and follow-up investigation. This was fixed in https://github.com/microsoft/vscode/commit/49247edb6ab458e52a9e787945f0aa4985f129d0: opening an Explorer context menu on an unselected item now selects and targets that item regardless of the previous selection size. The remaining questions about preserving selection for future extension capabilities are separate from the original targeting bug, so this can be closed as completed. The fix shipped in 1.139.0.",
+      "reviewedAt": "2026-12-16T10:33:21.129Z",
+      "contentHash": "3cd733d10f14db44a26ec267a575d84a23db7b7fbdf0da08b1778ca020efac7c",
+      "verifiedAt": "2026-12-16T11:02:35.918Z",
+      "confidence": 0.97,
+      "assignees": [
+        "lramos15"
       ]
     },
     {
@@ -1121,6 +1189,22 @@
       ]
     },
     {
+      "number": 312374,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 307073,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same chat failure is tracked in https://github.com/microsoft/vscode/issues/307073, where the error appears as `mgt.clearMarks is not a function`. This report adds Copilot Chat 0.45.1 on VS Code 1.109.5 with Linux and Remote-SSH; the linked reports here also preserve the Linux 1.112.0 case and the trigger after re-enabling AI features.",
+      "reviewedAt": "2026-12-16T10:30:34.767Z",
+      "contentHash": "70402bc534f265eb62bf58ee27b61ee523d950db6c4cbfbc514fd4794c77070a",
+      "verifiedAt": "2026-12-16T11:01:58.840Z",
+      "confidence": 0.88,
+      "assignees": [
+        "chrmarti"
+      ]
+    },
+    {
       "number": 307787,
       "lane": "implemented",
       "evidence": {
@@ -1135,6 +1219,22 @@
       "confidence": 0.96,
       "assignees": [
         "connor4312"
+      ]
+    },
+    {
+      "number": 299313,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 296890,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and follow-ups. This matches https://github.com/microsoft/vscode/issues/296890, which tracks steering leaving the previous response running alongside the new one and causing conflicting edits. This report adds Windows-specific evidence from a long-running chat, including Stop not ending the orphaned work until VS Code is reloaded.",
+      "reviewedAt": "2026-12-16T10:18:05.059Z",
+      "contentHash": "b9ccc48f1225d4d9ec1c2ecff8feb4744447879f8ff9fa6d27f2036682f2de5a",
+      "verifiedAt": "2026-12-16T11:00:56.982Z",
+      "confidence": 0.94,
+      "assignees": [
+        "roblourens"
       ]
     },
     {
