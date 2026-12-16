@@ -1,11 +1,12 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T20:06:21.023Z",
+  "generatedAt": "2026-12-16T21:13:06.238Z",
   "skipped": {
     "already-asked": 273,
-    "assigned": 656,
+    "assigned": 655,
     "closed": 1237,
+    "closed-live": 1,
     "milestone": 41,
     "reopened": 6,
     "too-young": 1,

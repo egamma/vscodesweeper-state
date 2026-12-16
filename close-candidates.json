@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T20:06:19.374Z",
+  "generatedAt": "2026-12-16T21:13:04.558Z",
   "skipped": {
     "canonical-is-candidate": 6,
     "canonical-kind": 14,
