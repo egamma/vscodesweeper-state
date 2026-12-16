@@ -1,7 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T11:10:42.894Z",
+  "generatedAt": "2026-12-16T20:06:19.374Z",
+  "skipped": {
+    "canonical-is-candidate": 6,
+    "canonical-kind": 14,
+    "canonical-less-tracked": 20,
+    "canonical-meta-quiet": 1,
+    "closed": 2681,
+    "cross-repo-canonical": 1,
+    "dismissed": 13,
+    "opted-out": 5,
+    "out-of-lane": 243,
+    "release-too-fresh": 3,
+    "reopened": 13,
+    "reporter-commented-after-fix": 6,
+    "unreleased": 6,
+    "updated-since-review": 3,
+    "verdict-refuted": 204,
+    "verdict-unverifiable": 73
+  },
   "policy": {
     "lanes": [
       "duplicate",
@@ -14,6 +32,54 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 353865,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 353864,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same draft-restoration failure and the distinction between creation and send failures are already tracked in https://github.com/microsoft/vscode/issues/353864.",
+      "reviewedAt": "2026-12-16T18:55:19.396Z",
+      "contentHash": "1b5311b1fcc3e8fe4405ced9988107f36e33a473c80e2f232e050d2976c8a170",
+      "verifiedAt": "2026-12-16T19:54:15.732Z",
+      "confidence": 0.99,
+      "assignees": [
+        "ulugbekna"
+      ]
+    },
+    {
+      "number": 353824,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 345968,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The unavailable result being presented as an answer, repeated form invocations, and requested chat fallback are already tracked in https://github.com/microsoft/vscode/issues/345968. This report adds Remote WSL and autopilot context; whether WSL contributes independently remains unconfirmed.",
+      "reviewedAt": "2026-12-16T18:57:12.512Z",
+      "contentHash": "1e99e67aa116929ce6fc10505cc7c8cafb76b645bdd07b304c372bb39d120ea8",
+      "verifiedAt": "2026-12-16T19:54:18.534Z",
+      "confidence": 0.94,
+      "assignees": [
+        "aeschli"
+      ]
+    },
+    {
+      "number": 353796,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 353668,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed logs. This matches https://github.com/microsoft/vscode/issues/353668, which tracks GitHub Environment connections becoming read-only while host-local chats still work. Please retain this report's macOS/iPhone coverage, enterprise-managed account confirmations, passive-lane logs, and the Windows participant's corrected 1.149.1 version in that investigation; the administrator-policy and connected-client questions above remain unresolved.",
+      "reviewedAt": "2026-12-16T18:59:45.902Z",
+      "contentHash": "620a12b9ee387dbcc41abf582bbefbe5dee55ad4b0c8bfba3e878184ac963ae1",
+      "verifiedAt": "2026-12-16T19:54:12.759Z",
+      "confidence": 0.94,
+      "assignees": [
+        "chrmarti"
+      ]
+    },
     {
       "number": 353753,
       "lane": "duplicate",
@@ -31,54 +97,6 @@
       ]
     },
     {
-      "number": 353497,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 334093,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the tool-discovery failure tracked in https://github.com/microsoft/vscode/issues/334093: enabled tools become unavailable to search when embeddings requests fail with HTTP 422. Your SQLcl case adds VS Code 1.140.0 on macOS, ten available tools, and persistence across at least three fresh chats; those details belong with the existing investigation. The suggested Search Tools toggle check remains unconfirmed.",
-      "reviewedAt": "2026-12-16T03:43:57.024Z",
-      "contentHash": "42ce82dbad0e4bbfabbeed5a90de558feb0a03c5cc44dac8c70e238fc705f87c",
-      "verifiedAt": "2026-12-16T04:31:45.539Z",
-      "confidence": 0.91,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
-      "number": 353485,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 347559,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This is the same missing compaction-decision handling tracked in https://github.com/microsoft/vscode/issues/347559, with an implementation proposed in https://github.com/microsoft/vscode/pull/347560. This report adds the explicit `modelSelectionFailed` exception and the cross-provider/previously compacted conversation cases, which should be covered there too.",
-      "reviewedAt": "2026-12-15T04:47:10.419Z",
-      "contentHash": "571f3cc8a4629ec04a0d00a055efc7470c207b5530e67275cd8e4ebde5f949f8",
-      "verifiedAt": "2026-12-15T05:23:26.255Z",
-      "confidence": 0.94,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
-      "number": 353463,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 225095,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The missing indentation on wrapped old/red lines is already tracked in https://github.com/microsoft/vscode/issues/225095. Your screenshot and Windows report on VS Code 1.150.0 provide a recent example of the same behavior.",
-      "reviewedAt": "2026-12-15T04:47:44.547Z",
-      "contentHash": "2d6a38695b4880c178d5f75ed373ec0da8f7551b0aab2f37cb5c982bbd797ec6",
-      "verifiedAt": "2026-12-15T05:23:18.033Z",
-      "confidence": 0.95,
-      "assignees": [
-        "hediet"
-      ]
-    },
-    {
       "number": 353431,
       "lane": "duplicate",
       "evidence": {
@@ -92,22 +110,6 @@
       "confidence": 0.96,
       "assignees": [
         "chryw"
-      ]
-    },
-    {
-      "number": 353430,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 303044,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the context. Bundling the new TypeScript extension is tracked in https://github.com/microsoft/vscode/issues/303044, including stable and pre-release support. Your links to https://github.com/VSCodium/vscodium/issues/3016 and https://github.com/EclipseFdn/publish-extensions/issues/1133 add useful context about availability in downstream distributions.",
-      "reviewedAt": "2026-12-15T04:49:28.235Z",
-      "contentHash": "6c93f52f30b78411f47c42b27da52f06ff38b4683e87699a4ad24bbaeb0ded19",
-      "verifiedAt": "2026-12-15T05:23:11.022Z",
-      "confidence": 0.96,
-      "assignees": [
-        "dbaeumer"
       ]
     },
     {
@@ -191,22 +193,6 @@
       ]
     },
     {
-      "number": 352919,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 326450,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/326450: restoring a checkpoint hides later messages, but switching sessions brings them back. Your report adds confirmation on Windows with VS Code 1.149.0 in the Agents window.",
-      "reviewedAt": "2026-12-11T01:25:29.353Z",
-      "contentHash": "9c3fff27435dacd60a14af8ab51515f2bccd06a8f2f2e7cac52ab291023caf26",
-      "verifiedAt": "2026-12-11T01:58:36.339Z",
-      "confidence": 0.96,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 352847,
       "lane": "duplicate",
       "evidence": {
@@ -236,22 +222,6 @@
       "confidence": 0.95,
       "assignees": [
         "deepak1556"
-      ]
-    },
-    {
-      "number": 352643,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 332595,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed investigation. This is the session-list/default-chat title divergence tracked in https://github.com/microsoft/vscode/issues/332595. Your macOS 1.149 Agent Host reproduction adds the explicit list-rename trigger and persisted-state evidence showing the session title changes while the default-chat title stays stale.",
-      "reviewedAt": "2026-12-08T20:12:49.431Z",
-      "contentHash": "32a6b87734f72a36d125a9cccdfb038a3bf72327754c982ca92c8f7544a305b4",
-      "verifiedAt": "2026-12-08T20:50:02.848Z",
-      "confidence": 0.94,
-      "assignees": [
-        "anthonykim1"
       ]
     },
     {
@@ -491,22 +461,6 @@
       ]
     },
     {
-      "number": 351015,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 345974,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/345974, which tracks Codex applying its global AGENTS.md while omitting it from User Instructions. Your WSL reproduction and clarification that opening ~/.codex lists the file only as a workspace instruction add useful confirmation; the ENOPRO errors remain unconfirmed as a cause.",
-      "reviewedAt": "2026-11-29T16:53:24.092Z",
-      "contentHash": "8e46d946af29b90e85102c30db5787093c42ca323762856e33a8dd1db486f59f",
-      "verifiedAt": "2026-11-29T17:44:34.273Z",
-      "confidence": 0.96,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 350913,
       "lane": "duplicate",
       "evidence": {
@@ -555,22 +509,6 @@
       ]
     },
     {
-      "number": 350566,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 337517,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the stale, unresponsive question interface tracked in https://github.com/microsoft/vscode/issues/337517. Your checkpoint/start-over reproduction on macOS with VS Code 1.147.0 adds another trigger that the fix should cover.",
-      "reviewedAt": "2026-11-26T18:19:16.511Z",
-      "contentHash": "a2592ec2d019964185f0792bd612850f112f0a31ec1b9e82eba0eb1449a084da",
-      "verifiedAt": "2026-11-26T18:58:46.428Z",
-      "confidence": 0.92,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 350538,
       "lane": "duplicate",
       "evidence": {
@@ -587,38 +525,6 @@
       ]
     },
     {
-      "number": 350430,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 332073,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. Both symptoms match the message-routing gap tracked in https://github.com/microsoft/vscode/issues/332073: after the parent turn ends, background completion notifications and subsequent parent replies are dropped. This report adds useful macOS arm64 evidence, including completed subagent metadata and the two `sdkUuid=undefined` result entries.",
-      "reviewedAt": "2026-11-27T18:11:53.276Z",
-      "contentHash": "a8f0160705ef6492323c6e528814c030765c9eaf96664d1d97cc539ee2c384bd",
-      "verifiedAt": "2026-11-27T18:42:21.025Z",
-      "confidence": 0.95,
-      "assignees": [
-        "Giuspepe"
-      ]
-    },
-    {
-      "number": 350314,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 344044,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the macOS x64 Copilot runtime-loading failure tracked in https://github.com/microsoft/vscode/issues/344044. This report adds a reproduction on 1.149.0-insider with SDK 2.0.2.45286541461.g05667ac and Darwin x64 21.6.0, which should remain part of that investigation.",
-      "reviewedAt": "2026-11-25T18:40:54.732Z",
-      "contentHash": "468a9355fea5fe598a2432336cdf8dd897247dc15073bc35270155d05cf35369",
-      "verifiedAt": "2026-11-25T19:22:06.716Z",
-      "confidence": 0.91,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 350303,
       "lane": "duplicate",
       "evidence": {
@@ -632,22 +538,6 @@
       "confidence": 0.95,
       "assignees": [
         "alexdima"
-      ]
-    },
-    {
-      "number": 350246,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 342774,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed logs. This matches https://github.com/microsoft/vscode/issues/342774: the same SDK cancellation-cleanup exception leaves the agent host disconnected without recovery. Your VS Code 1.147.0/macOS arm64 report adds the managed-settings failure path, roughly 35 hours of continued failures, and confirmation that Reload Window does not recover it; those details belong with the recovery work there.",
-      "reviewedAt": "2026-11-25T18:42:55.134Z",
-      "contentHash": "534ef281caa98249ab97969847e27c5c6bda6ec1429f6aff02a6ff39b6b96c90",
-      "verifiedAt": "2026-11-25T19:21:58.252Z",
-      "confidence": 0.97,
-      "assignees": [
-        "roblourens"
       ]
     },
     {
@@ -676,20 +566,6 @@
       "contentHash": "4f7ca387c0dc52d75187854170954a81ecd103d855ccb32a3ce69efc33660f9c",
       "verifiedAt": "2026-11-26T18:58:15.144Z",
       "confidence": 0.94,
-      "assignees": []
-    },
-    {
-      "number": 350037,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 332166,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. Folder moves breaking Copilot session associations, including supported migration and stable project identity, are already tracked in https://github.com/microsoft/vscode/issues/332166. This report adds useful non-Git Windows reproduction steps, agent-host storage observations, the old-path junction workaround, and an extension-facing migration contract proposal to consider there; global Chats behavior should remain unchanged.",
-      "reviewedAt": "2026-11-24T19:38:02.450Z",
-      "contentHash": "9019f19ee6f5013f19d877243d52deaa6df1dad86e6d3739a62740cc2a9ebcb6",
-      "verifiedAt": "2026-11-24T20:18:22.871Z",
-      "confidence": 0.9,
       "assignees": []
     },
     {
@@ -812,22 +688,6 @@
       "assignees": []
     },
     {
-      "number": 349075,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 333134,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The inability to disable Copilot built-in tools is tracked in https://github.com/microsoft/vscode/issues/333134, including preventing disabled tools from being invoked. This report adds the requirement to exclude all write-capable tools for an organizational read-only workflow comparable to Local harness Ask mode.",
-      "reviewedAt": "2026-11-30T21:17:17.318Z",
-      "contentHash": "657bf1f43f4a2fa3562e48279827ca9042f322e3ffec6fd1e05c9b3d0ce7b8d3",
-      "verifiedAt": "2026-11-30T21:47:30.462Z",
-      "confidence": 0.95,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 348929,
       "lane": "duplicate",
       "evidence": {
@@ -904,22 +764,6 @@
       "confidence": 0.93,
       "assignees": [
         "aeschli"
-      ]
-    },
-    {
-      "number": 347057,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 291008,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The same Ctrl+C and right-click copying failures in expanded chat terminal output are tracked in https://github.com/microsoft/vscode/issues/291008. This report adds Linux Flatpak on VS Code 1.139.1, a long-running command, and a brief content flash when right-clicking.",
-      "reviewedAt": "2026-11-17T17:55:58.562Z",
-      "contentHash": "905e1275e5deacb3b62b9b863969a0c5b5b475c3a6110cd09d346b458d8219ca",
-      "verifiedAt": "2026-11-17T18:09:57.250Z",
-      "confidence": 0.94,
-      "assignees": [
-        "Giuspepe"
       ]
     },
     {
@@ -1022,22 +866,6 @@
       ]
     },
     {
-      "number": 343715,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343405,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. The selected-agent activation failure is already tracked in https://github.com/microsoft/vscode/issues/343405. This report adds useful evidence: Dev Container through WSL2, a synced agent selected using a `vscode-remote://` URI while plugin materialization uses `file://`, Auto Intelligence, runtime 1.0.102, and successful behavior with the Local harness. The URI mismatch remains unconfirmed; the central issue is the selected agent not becoming active, rather than Auto model precedence.",
-      "reviewedAt": "2026-11-23T09:40:38.295Z",
-      "contentHash": "4f21cabd1a6a824741445c1e3abbb38265b95bfd68fec0b5f74f0a23e832c7f2",
-      "verifiedAt": "2026-11-23T09:52:43.776Z",
-      "confidence": 0.87,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 343710,
       "lane": "duplicate",
       "evidence": {
@@ -1054,54 +882,19 @@
       ]
     },
     {
-      "number": 342291,
+      "number": 332166,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 331704,
+        "canonical": 326268,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed report. https://github.com/microsoft/vscode/issues/331704 already requests disabling the Copilot Agent Host provider, including removing it from new-session selectors while keeping Chat and other providers available. Your reproduction with the Cloud/Claude/Codex settings disabled and diagnosis of the dynamically registered `agent-host-copilotcli` entry provide useful detail for that work; the background-agent setting does not cover this path.",
-      "reviewedAt": "2026-11-23T09:27:20.848Z",
-      "contentHash": "11a021fe30bc5ae1abe17a1e8b0417fe4aa5f498fb08a4b4d7693d221c06691a",
-      "verifiedAt": "2026-11-23T09:52:30.385Z",
-      "confidence": 0.95,
-      "assignees": [
-        "Giuspepe"
-      ]
-    },
-    {
-      "number": 340861,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "7878b2859cf8ccb0bb8e24122d19e8c82d7f4ed9",
-        "fixedRelease": "1.144.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/7878b2859cf8ccb0bb8e24122d19e8c82d7f4ed9"
-      },
-      "comment": "Thanks for the detailed report. This forwarding mismatch was fixed in https://github.com/microsoft/vscode/commit/7878b2859cf8ccb0bb8e24122d19e8c82d7f4ed9: manual-only agents now carry disableModelInvocation: true into the Copilot runtime instead of relying on infer: false alone, preserving manual selection while restricting model-driven delegation. The fix shipped in 1.144.0.",
-      "reviewedAt": "2026-11-22T19:22:15.356Z",
-      "contentHash": "699f6284f39be6da16ee1ea8845e2fa9d580f9dee5ac727b197482f60da2a8a3",
-      "verifiedAt": "2026-11-22T20:20:10.687Z",
-      "confidence": 0.94,
+      "comment": "Thanks for the context. https://github.com/microsoft/vscode/issues/326268 already tracks retaining chats after project moves or renames, importing into another workspace, and continuing across machines. Consolidating there also preserves this report's suggestions for a supported move command, stable project identity, and orphaned-session relinking. The December 14 export/import workaround is useful, but continuation against the new folder still needs verification.",
+      "reviewedAt": "2026-12-16T19:21:09.059Z",
+      "contentHash": "485c12c07b87eff971a697f501f2f06b56b0752af385180fbb705f34d075ccbb",
+      "verifiedAt": "2026-12-16T19:53:03.705Z",
+      "confidence": 0.91,
       "assignees": [
         "roblourens"
-      ]
-    },
-    {
-      "number": 337772,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "a64c64ab9ce9136625cf080db3cd091263d90e0c",
-        "fixedRelease": "1.142.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/a64c64ab9ce9136625cf080db3cd091263d90e0c"
-      },
-      "comment": "Thanks for the request. https://github.com/microsoft/vscode/commit/a64c64ab9ce9136625cf080db3cd091263d90e0c removed the separately preserved extension from Connected tabs, so the extension now truncates with the rest of the filename without needing a setting. This addresses the behavior described here. The fix shipped in 1.142.0.",
-      "reviewedAt": "2026-12-16T11:03:27.408Z",
-      "contentHash": "e10f0efb8bd1e9ee45df0dd9e66b2d71081ecd74b166347c70eb5f8410923df2",
-      "verifiedAt": "2026-12-16T11:07:16.033Z",
-      "confidence": 0.94,
-      "assignees": [
-        "chryw",
-        "mrleemurray"
       ]
     },
     {
@@ -1122,53 +915,19 @@
       ]
     },
     {
-      "number": 324962,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "47ad840afb935703e1d271ab405a86ac62872e18",
-        "fixedRelease": "1.146.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/47ad840afb935703e1d271ab405a86ac62872e18"
-      },
-      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/47ad840afb935703e1d271ab405a86ac62872e18: `chat.fontSize` now controls the side-panel chat input as well as messages, including live changes, without enlarging the rest of the workbench. The fix shipped in 1.146.0.",
-      "reviewedAt": "2026-12-16T10:34:08.637Z",
-      "contentHash": "c070b4b5412f5fb2c07962eb4a846200efcc851f4fb5e48140cf1e3d84dfa2b7",
-      "verifiedAt": "2026-12-16T11:03:00.681Z",
-      "confidence": 0.94,
-      "assignees": [
-        "justschen"
-      ]
-    },
-    {
-      "number": 323488,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "49247edb6ab458e52a9e787945f0aa4985f129d0",
-        "fixedRelease": "1.139.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/49247edb6ab458e52a9e787945f0aa4985f129d0"
-      },
-      "comment": "Thanks for the report and follow-up investigation. This was fixed in https://github.com/microsoft/vscode/commit/49247edb6ab458e52a9e787945f0aa4985f129d0: opening an Explorer context menu on an unselected item now selects and targets that item regardless of the previous selection size. The remaining questions about preserving selection for future extension capabilities are separate from the original targeting bug, so this can be closed as completed. The fix shipped in 1.139.0.",
-      "reviewedAt": "2026-12-16T10:33:21.129Z",
-      "contentHash": "3cd733d10f14db44a26ec267a575d84a23db7b7fbdf0da08b1778ca020efac7c",
-      "verifiedAt": "2026-12-16T11:02:35.918Z",
-      "confidence": 0.97,
-      "assignees": [
-        "lramos15"
-      ]
-    },
-    {
-      "number": 320033,
+      "number": 326082,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 43809,
+        "canonical": 312053,
         "kind": "peer"
       },
-      "comment": "Thanks for the report. This matches the WSL signed-commit failure tracked in https://github.com/microsoft/vscode/issues/43809: GPG needs a passphrase prompt, but curses pinentry cannot access an interactive terminal from Source Control. The WSL2 Debian details and `Inappropriate ioctl for device` error provide additional evidence for that issue.",
-      "reviewedAt": "2026-12-16T10:07:56.451Z",
-      "contentHash": "42ed9631249fb4d1131a4ed9e7d0d10c929e83f4dd5c185597777e358fac3ec7",
-      "verifiedAt": "2026-12-16T10:19:20.914Z",
-      "confidence": 0.92,
+      "comment": "Thanks for the report and the detailed Local-versus-Copilot comparison. This is covered by https://github.com/microsoft/vscode/issues/312053, which tracks connecting Agent Host TODO activity to the checklist UI. Please retain the reproduction here: on Windows 11 with VS Code 1.150.0 and the custom Qwen endpoint, the four-task prompt renders the checklist in Local but not Copilot sessions despite `chat.tools.todos.showWidget: true`. The related report https://github.com/microsoft/vscode/issues/330417 also records the missing checklist with GPT-5.6 Luna.",
+      "reviewedAt": "2026-12-16T19:18:27.009Z",
+      "contentHash": "2fb82123a1acdf94d41d8454ea45dc595204807a5216270245823dcd727075bc",
+      "verifiedAt": "2026-12-16T19:52:55.007Z",
+      "confidence": 0.94,
       "assignees": [
-        "lszomoru"
+        "DonJayamanne"
       ]
     },
     {
@@ -1205,39 +964,6 @@
       ]
     },
     {
-      "number": 307787,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "831512a731077f6ec979f380e4e8853f35fb6405",
-        "fixedRelease": "1.118.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/831512a731077f6ec979f380e4e8853f35fb6405"
-      },
-      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/831512a731077f6ec979f380e4e8853f35fb6405: queued messages no longer advance automatically while the “Continue to iterate?” confirmation is awaiting your response, leaving you able to continue the unfinished task. The fix shipped in 1.118.0.",
-      "reviewedAt": "2026-12-16T10:04:03.241Z",
-      "contentHash": "12bc87a9a833093d1c11c59b6ee368ef16b421bdd88b6a80c1baedeb870df6b6",
-      "verifiedAt": "2026-12-16T10:18:26.386Z",
-      "confidence": 0.96,
-      "assignees": [
-        "connor4312"
-      ]
-    },
-    {
-      "number": 299313,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 296890,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report and follow-ups. This matches https://github.com/microsoft/vscode/issues/296890, which tracks steering leaving the previous response running alongside the new one and causing conflicting edits. This report adds Windows-specific evidence from a long-running chat, including Stop not ending the orphaned work until VS Code is reloaded.",
-      "reviewedAt": "2026-12-16T10:18:05.059Z",
-      "contentHash": "b9ccc48f1225d4d9ec1c2ecff8feb4744447879f8ff9fa6d27f2036682f2de5a",
-      "verifiedAt": "2026-12-16T11:00:56.982Z",
-      "confidence": 0.94,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 293695,
       "lane": "duplicate",
       "evidence": {
@@ -1270,6 +996,23 @@
       ]
     },
     {
+      "number": 197374,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "f0b2a092b08116cdcb95834ae5de3cf18402c3a5",
+        "fixedRelease": "1.144.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/f0b2a092b08116cdcb95834ae5de3cf18402c3a5"
+      },
+      "comment": "Thanks for the report. This startup race was fixed in https://github.com/microsoft/vscode/commit/f0b2a092b08116cdcb95834ae5de3cf18402c3a5: custom editors are now registered before startup files open, and editor selection refreshes after extension registration. With \"workbench.editorAssociations\": { \"*.md\": \"vscode.markdown.preview.editor\" }, a cold command-line launch should now open Markdown Preview rather than the text editor. The fix shipped in 1.144.0.",
+      "reviewedAt": "2026-12-16T19:07:43.705Z",
+      "contentHash": "78f7cf1bd273e58432c79faf60695faddfc1057f9c57ff8bab0f22da2c226aaf",
+      "verifiedAt": "2026-12-16T19:51:33.305Z",
+      "confidence": 0.94,
+      "assignees": [
+        "mjbvz"
+      ]
+    },
+    {
       "number": 183297,
       "lane": "implemented",
       "evidence": {
@@ -1284,6 +1027,22 @@
       "confidence": 0.94,
       "assignees": [
         "deepak1556"
+      ]
+    },
+    {
+      "number": 101519,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 231140,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and follow-up details. https://github.com/microsoft/vscode/issues/231140 tracks the same behavior: changes to gitignored generated files repeatedly trigger Git status. Consolidating there, including this report's PostgreSQL temporary-file activity in a nested monorepo workspace and the later Bazel symlink example. Turning off `git.autorefresh` stops useful refreshes too, so it remains a workaround rather than a solution.",
+      "reviewedAt": "2026-12-16T19:08:18.113Z",
+      "contentHash": "05e34c3c7751aca2dc4774eb822f1de9b4068e54900c94429698a6df3fd7212b",
+      "verifiedAt": "2026-12-16T19:51:23.183Z",
+      "confidence": 0.93,
+      "assignees": [
+        "lszomoru"
       ]
     }
   ]

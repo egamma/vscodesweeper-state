@@ -368,5 +368,6 @@ _Generated from `src/index-schema.ts` — index schema 2. Do not edit by hand; r
 | `updatedAt` | string | open keep-open rows, when the live lookup answered (ISO) | The issue's last activity on GitHub, read live when the index was built — not a review-time value. |
 | `milestone` | string | open keep-open rows with a milestone | The issue's milestone title, read live when the index was built (the review-time one when the lookup did not answer). |
 | `citedAsCanonical` | boolean | open keep-open rows that an open duplicate proposal names as its original | Other reports point here, so the issue is not quiet however long it has been silent. |
-| `contentStale` | boolean | when the issue changed since its review | The verdict may be out of date. |
+| `contentStale` | boolean | when the issue had a real change since its review: a comment added, edited or deleted, the title or description edited, or a close and reopen | The verdict may be out of date. A label or milestone change alone does not set it. |
+| `metaChanged` | boolean | when only labels or the milestone changed since the review | The reviewed report and its comments are unchanged; the verdict stands. |
 <!-- index-schema:end -->

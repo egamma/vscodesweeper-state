@@ -1,7 +1,18 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T11:10:44.639Z",
+  "generatedAt": "2026-12-16T20:06:21.023Z",
+  "skipped": {
+    "already-asked": 273,
+    "assigned": 656,
+    "closed": 1237,
+    "milestone": 41,
+    "reopened": 6,
+    "too-young": 1,
+    "updated-since-review": 1,
+    "verdict-refuted": 235,
+    "verdict-unverifiable": 73
+  },
   "policy": {
     "label": "info-needed",
     "closeDays": 7,
@@ -606,26 +617,6 @@
       "assignees": []
     },
     {
-      "number": 312181,
-      "comment": "Thanks for collecting the log. You do not need to publish workspace paths or source code; please follow up with @mjbvz about the alternative sharing arrangement offered above. Could you provide a small sample or sequence that triggers the slowdown, or sanitized errors and request timings from the affected period? Please also note whether it still happens on the latest VS Code and whether `editor.pasteAs.enabled: false` changes the paste delay or the navigation/save delays.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:50:40.514Z",
-      "verifiedAt": "2026-12-16T11:04:35.262Z",
-      "contentHash": "b7e107be9a2297b17d12c8bcdffcb2759bf608d0fe2890b00e48a7dfb4ce54a7",
-      "itemCreatedAt": "2026-04-23T17:30:36Z",
-      "itemUpdatedAt": "2026-12-05T11:34:09Z",
-      "assignees": []
-    },
-    {
-      "number": 297369,
-      "comment": "Thanks for the details. The recurrence means disabling Intelephense did not isolate the cause. The linked restart issue was fixed in https://github.com/microsoft/vscode/pull/302633, but we have not established whether your slowdown follows an extension restart.\n\nIf this still occurs on the latest VS Code, please describe the operations leading up to it, including any extension install/uninstall or restart. During the slowdown, use Developer: Show Running Extensions to record and save an Extension Host Profile, and attach it with the busy process's CPU and memory details from Developer: Open Process Explorer. This should help distinguish an extension workload from a VS Code process-lifecycle problem.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:50:36.839Z",
-      "verifiedAt": "2026-12-16T11:04:22.275Z",
-      "contentHash": "2d83420a0db200423fd6efb60c851dd611188a7c00ded463d482f729840738ab",
-      "itemCreatedAt": "2026-02-24T15:24:14Z",
-      "itemUpdatedAt": "2026-12-05T11:58:41Z",
-      "assignees": []
-    },
-    {
       "number": 352229,
       "comment": "Thanks for the report. Could you share a screenshot of the remaining button and its tooltip, the exact steps after clicking it, and whether VS Code restarts? Please also include the version and commit from About before and after the update, and any update error shown. The supplied Insiders build is dated April 23, 2026; these details will help distinguish an update awaiting completion from a stuck indicator.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-06T17:01:25.347Z",
@@ -644,30 +635,6 @@
       "itemCreatedAt": "2026-12-06T11:15:31Z",
       "itemUpdatedAt": "2026-12-06T13:56:51Z",
       "assignees": []
-    },
-    {
-      "number": 335457,
-      "comment": "Thanks for the report. Please share the steps leading to the failure and the exact error: does this happen while cloning, fetching, pushing, or signing in through an extension? Please confirm on the latest stable VS Code, identify HTTPS versus SSH, and say whether the same operation works outside VS Code. For Source Control failures, include relevant Output → Git messages with credentials, tokens, and private URLs removed.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:11:10.010Z",
-      "verifiedAt": "2026-12-16T10:19:40.206Z",
-      "contentHash": "5e71b14e74a1a1187fc4c08bc7d09e6073904654266bab60b443da8086a9733a",
-      "itemCreatedAt": "2026-09-10T11:41:25Z",
-      "itemUpdatedAt": "2026-12-14T10:01:52Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 335923,
-      "comment": "Thanks for the report. Please share the blocked URL with private details removed, the exact error text or a screenshot, and the steps that lead to it. Does it happen on github.com, while opening a Codespace, or in the web editor, and does it still happen now? There's no need to repeat the browser or hotspot checks you've already tried.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:11:10.011Z",
-      "verifiedAt": "2026-12-16T10:19:39.575Z",
-      "contentHash": "4a850a8b31764cb01a1bd935704eb8769c342f004882b940cb086245225d4739",
-      "itemCreatedAt": "2026-09-12T01:20:12Z",
-      "itemUpdatedAt": "2026-12-14T10:01:59Z",
-      "assignees": [
-        "lszomoru"
-      ]
     },
     {
       "number": 352369,
@@ -706,18 +673,6 @@
       ]
     },
     {
-      "number": 322670,
-      "comment": "Thanks for the report. Please provide the screenshot and editor-opening details requested above: does this happen when opening the file from Explorer or a comparison from Source Control, and is `diffEditor.experimental.useTrueInlineView` enabled? Please also include the result with installed extensions disabled and clarify whether GitLens is installed in the affected environment.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:09:21.725Z",
-      "verifiedAt": "2026-12-16T10:19:02.963Z",
-      "contentHash": "028d05e881d9b00f22f11a0d277bc9356cc59be9e50afc704c90c27fb4cedf7e",
-      "itemCreatedAt": "2026-06-24T05:13:50Z",
-      "itemUpdatedAt": "2026-12-15T08:40:52Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 321241,
       "comment": "Thanks for the report. Could you share a sanitized example of the prompt and Plan/Agent switching sequence that led to the loop, together with a chat/debug export showing the repeated tool names, arguments, and returned results? Please include any referenced instructions needed to trigger it and the VS Code version and model used if it happens on a current build. Screenshots of the expanded calls would also help distinguish empty display titles from failed tool execution. Issues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T10:09:45.308Z",
@@ -725,18 +680,6 @@
       "contentHash": "249ac70bb6589f4af912de699abbae56ca68d1946baa2c6a12ce47d287385efe",
       "itemCreatedAt": "2026-06-13T00:41:00Z",
       "itemUpdatedAt": "2026-12-15T08:43:18Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 315337,
-      "comment": "Thanks for the report. Please provide a minimal repository or commands to create one, the Git version and terminal shell, and whether the merge hangs during execution or after it completes. Please also answer the December 14 diagnostic questions, including the comparison outside VS Code and a performance profile or crash report as appropriate. Issues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:06:39.344Z",
-      "verifiedAt": "2026-12-16T10:18:52.069Z",
-      "contentHash": "12d57a4772e4cd0fca2dce33b5dba2ebd28cdff715b803381124f8ed2422e646",
-      "itemCreatedAt": "2026-05-08T18:52:50Z",
-      "itemUpdatedAt": "2026-12-15T08:57:51Z",
       "assignees": [
         "lszomoru"
       ]
@@ -754,18 +697,6 @@
       ]
     },
     {
-      "number": 311662,
-      "comment": "Thanks for the report. Recursive checkout is tracked in https://github.com/microsoft/vscode/issues/160897, where `submodule.recurse` is documented as a workaround. For the separate stuck merge, please provide a minimal reproduction or exact Git commands, whether the merge runs in the parent repository or submodule, the VS Code actions that fail, and their Git output; include your Git version and `submodule.recurse` setting. These details will help distinguish it from https://github.com/microsoft/vscode/issues/164900.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:06:12.435Z",
-      "verifiedAt": "2026-12-16T10:18:41.069Z",
-      "contentHash": "b8301d8fc41cb1558736fc6ecd27ad7106a9e282cbbd84aa0c5d83ba0184204b",
-      "itemCreatedAt": "2026-04-21T11:29:57Z",
-      "itemUpdatedAt": "2026-12-15T09:10:35Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 311394,
       "comment": "Thanks for the report. Could you share the exact prompt or command used to check repository changes, the chat mode and selected model, and the last tool shown before it stalls? Please include the GitHub Copilot Chat output around the hang, with sensitive information removed, and whether the same interaction still hangs on the latest VS Code build.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T10:06:12.450Z",
@@ -773,18 +704,6 @@
       "contentHash": "6d1edb705613a710b3ad610b0f4044e5f48cfb3b7e745d3d30fe15c6eb84f073",
       "itemCreatedAt": "2026-04-20T15:36:46Z",
       "itemUpdatedAt": "2026-12-15T09:11:57Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 310922,
-      "comment": "Thanks for the report. Please provide the diagnostics requested above: the output and any errors from `git fetch origin`, `git branch -r`, and `git config --get-all remote.origin.fetch`, plus a comparison in an external terminal in the same repository. Please clarify whether branches are missing from `git branch -r` or only VS Code's branch picker; if only the picker is affected, include the Git Output logs. Remove credentials and private repository details before sharing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:05:06.131Z",
-      "verifiedAt": "2026-12-16T10:18:22.817Z",
-      "contentHash": "037a7852c8cbdf5ec27927bf890134531414815ceb48c973ac70a26a8f42c316",
-      "itemCreatedAt": "2026-04-17T06:05:27Z",
-      "itemUpdatedAt": "2026-12-15T09:14:53Z",
       "assignees": [
         "lszomoru"
       ]
@@ -809,30 +728,6 @@
       "contentHash": "22f95451761982f04d85cb221d2d176bbd006ffa581d9975462f79e4efd1336a",
       "itemCreatedAt": "2026-11-10T12:48:11Z",
       "itemUpdatedAt": "2026-12-15T09:17:29Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 309886,
-      "comment": "Thanks for the report. Please provide the details requested above: the exact steps and error, whether Accounts shows you signed in while Copilot does not, and GitHub Copilot Chat output immediately after the failure with tokens and personal information removed. Please also include your current VS Code and Copilot versions. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:05:15.527Z",
-      "verifiedAt": "2026-12-16T10:18:23.645Z",
-      "contentHash": "c8e476c596c74a0f58eb4cbc662db3169672d1c5e4376878ceb47184ca98012c",
-      "itemCreatedAt": "2026-04-14T15:51:33Z",
-      "itemUpdatedAt": "2026-12-15T09:17:43Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 347044,
-      "comment": "Thanks for the report. Please provide the details requested above: exactly which Git component you disabled, an example repository or its size and storage location, whether the delay persists with third-party extensions disabled and built-in Git enabled, your save-action settings, and sanitized Git output covering a slow save. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:14:09.331Z",
-      "verifiedAt": "2026-12-16T10:20:13.308Z",
-      "contentHash": "a5044bcb3d265edcf5a04f1292f75f8a8c3f280bc276df80478df995eee551ba",
-      "itemCreatedAt": "2026-11-09T16:41:40Z",
-      "itemUpdatedAt": "2026-12-15T09:28:05Z",
       "assignees": [
         "lszomoru"
       ]
@@ -874,18 +769,6 @@
       ]
     },
     {
-      "number": 308807,
-      "comment": "Thanks for the context. The inclusion-filter entries are expected; the remaining concern is the remote file watcher core dump. Please provide the remote watcher logs around a crash, its termination signal, a redacted stack trace if available, and any steps that trigger it on the latest release. Please also check whether it occurs after setting \"git.enabled\": false and reloading the window. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:05:24.254Z",
-      "verifiedAt": "2026-12-16T10:18:28.322Z",
-      "contentHash": "a04d83b8eda4f021bc07d921bf50fa9ef97927c4adea56128d5667af895830ef",
-      "itemCreatedAt": "2026-04-09T15:49:03Z",
-      "itemUpdatedAt": "2026-12-15T09:41:44Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 307599,
       "comment": "Thanks for the report. Does this happen when opening an individual file, when opening its repository folder with File > Open Folder, or both? Please provide the steps on the latest VS Code version, confirm that `git status` works in that folder, and include the output from Git: Show Git Output after reproducing.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T10:03:50.095Z",
@@ -898,30 +781,6 @@
       ]
     },
     {
-      "number": 307427,
-      "comment": "Thanks for the report. To distinguish an unresponsive window from a process crash, please provide the exact dialog text and sanitized main.log, renderer.log, and Copilot Chat logs from an occurrence, along with your current versions and workspace folder count, approximate size, and whether it is local or remote. If the window remains hung, include an Activity Monitor process sample; if it terminates, include any macOS crash report. These are the diagnostics requested above; info-needed issues automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:03:20.501Z",
-      "verifiedAt": "2026-12-16T10:17:52.955Z",
-      "contentHash": "45c27093e12bdbcffada0df607fb24a294eea547264a87cabd8b3c2bfa40a3b1",
-      "itemCreatedAt": "2026-04-02T14:54:34Z",
-      "itemUpdatedAt": "2026-12-15T10:09:34Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 296754,
-      "comment": "Thanks for the report. Please provide the details requested above: the selected model and chat mode, a triggering prompt or steps, how long Working remains visible, whether Stop or a new chat works, and sanitized GitHub Copilot Chat output logs. Please also include your current VS Code and Copilot Chat versions.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:59:40.388Z",
-      "verifiedAt": "2026-12-16T10:17:30.426Z",
-      "contentHash": "4310d0a7b70f6881717ac43834c049add8f27561ead43a080faecebfa6f9acee",
-      "itemCreatedAt": "2026-02-21T20:19:47Z",
-      "itemUpdatedAt": "2026-12-15T14:32:05Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 285965,
       "comment": "Thanks for the report. Could you share the actual Copilot tool calls and their outputs around file creation, branch switching, and committing, with private content removed? Please include the selected model, approval mode, working directories, and whether the missing files were tracked or untracked. The pasted narration does not show which operation removed them; a minimal reproduction in a disposable repository would help distinguish branch switching from another command or concurrent session. Please also include your current VS Code version if this happens again. Issues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T09:57:57.754Z",
@@ -929,42 +788,6 @@
       "contentHash": "1e8127474909db49e8d087f12e45319402272b56041ea56cb4a21b3637fc5c67",
       "itemCreatedAt": "2026-01-05T16:38:41Z",
       "itemUpdatedAt": "2026-12-15T14:32:24Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 307379,
-      "comment": "Thanks for the report. Please share the steps that trigger this error, whether it also occurs in a new chat or with another model on the latest updates, and the GitHub Copilot Chat output logs for a failed request, removing sensitive information. Issues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:03:02.067Z",
-      "verifiedAt": "2026-12-16T10:17:51.127Z",
-      "contentHash": "3f60d65f838b7c678135fcd82d9992080ff8f7218ec6fbc91efbcca3b96725d1",
-      "itemCreatedAt": "2026-04-02T09:53:47Z",
-      "itemUpdatedAt": "2026-12-15T14:32:45Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 290268,
-      "comment": "Thanks for the report. Please provide the startup-to-timeout steps and the GitHub Copilot Chat and Log (Window) output requested above, including any `[chat setup]` diagnostic entry, along with your current versions. Remove credentials and other sensitive information before sharing logs. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:57:29.963Z",
-      "verifiedAt": "2026-12-16T10:17:09.600Z",
-      "contentHash": "da84c351a8db98b3ec9749caaffc06873b154355af47d2a603b026320e9ea77e",
-      "itemCreatedAt": "2026-01-25T16:09:15Z",
-      "itemUpdatedAt": "2026-12-15T14:48:51Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 294814,
-      "comment": "Thanks for the report. Please share the exact warning text or a screenshot, the VS Code and Copilot versions shown after updating and restarting, and whether chat, inline suggestions, or both are unavailable. Include the steps that trigger the problem and any relevant Copilot Output errors with sensitive information removed.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:58:54.028Z",
-      "verifiedAt": "2026-12-16T10:17:27.929Z",
-      "contentHash": "c726e0a47e95433a0593c5d37bd80efed09d1c28fe794d6813f459ae826d6425",
-      "itemCreatedAt": "2026-02-12T09:12:29Z",
-      "itemUpdatedAt": "2026-12-15T14:48:59Z",
       "assignees": [
         "lszomoru"
       ]
@@ -1001,18 +824,6 @@
       "contentHash": "b4cf1657a6ce050881ea453fa2ac67cf683f768dcc168205ff466092ee8632d2",
       "itemCreatedAt": "2026-09-04T01:32:20Z",
       "itemUpdatedAt": "2026-12-15T14:52:16Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 295291,
-      "comment": "Thanks for the update—the fact that manually saving one session lets you reopen it is useful. Which command or action did you use to save it, and which session list are you opening the other sessions from? Please describe what appears after clicking an affected session (for example, an empty chat, a new chat, a loading indicator, or an error), and share the steps used to create that session. A short recording and any corresponding error from Output → Log (Window), with private information removed, would help. Please also confirm whether this still happens on the latest VS Code version.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:59:20.657Z",
-      "verifiedAt": "2026-12-16T10:17:40.593Z",
-      "contentHash": "4fc4e1e971cda64db7f7892327f48d206358f957d5c1129576c22d5aff552bd7",
-      "itemCreatedAt": "2026-02-14T03:13:34Z",
-      "itemUpdatedAt": "2026-12-15T14:56:52Z",
       "assignees": [
         "lszomoru"
       ]
@@ -1078,18 +889,6 @@
       ]
     },
     {
-      "number": 335737,
-      "comment": "Thanks for the report. Please provide the timings, extensions-disabled comparison, Startup Performance output, and shutdown details requested above so we can identify what is blocking opening and closing the workspace. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:11:18.408Z",
-      "verifiedAt": "2026-12-16T10:19:48.785Z",
-      "contentHash": "ee64cfa453c3edf21cef674c118a0bee8238cbccaa7fa92788feef683db34cac",
-      "itemCreatedAt": "2026-09-11T14:32:38Z",
-      "itemUpdatedAt": "2026-12-15T16:18:02Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 306631,
       "comment": "Thanks for the report. Could you share the Git output from a session where a repository is missing? Set the Git output channel's log level to Trace before reloading the parent folder, then run `Git: Show Git Output`. Please redact private paths and remote URLs, while keeping repository names distinguishable.\n\nPlease also include your effective `git.autoRepositoryDetection`, `git.repositoryScanMaxDepth`, `git.repositoryScanIgnoredFolders`, and `git.ignoredRepositories` settings, whether `Git: Open Repository` can open the missing repository, and any pattern or frequency you have noticed. Please check whether this still happens on the latest VS Code release. Issues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T10:03:13.571Z",
@@ -1126,42 +925,6 @@
       ]
     },
     {
-      "number": 296256,
-      "comment": "Thanks for the report. Please provide the details requested above: whether this is a local clone or Remote Repositories workspace, exact reproduction steps with old/new names, the pull command and sanitized output, and whether the changes are missing on disk or only in Explorer. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:59:34.551Z",
-      "verifiedAt": "2026-12-16T10:17:29.712Z",
-      "contentHash": "34ed19cc2b29b284745cfc153c47a9d7527ed78dc60fa660d9753144b865f4a2",
-      "itemCreatedAt": "2026-02-19T11:01:49Z",
-      "itemUpdatedAt": "2026-12-15T16:22:28Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 296803,
-      "comment": "Thanks for the report. Please share the prompt, chat mode, selected model, response claiming changes, and any Git/SCM tool calls and results. Also include whether Source Control marked the file modified, plus `git rev-parse --show-toplevel` and `git status --short` from the terminal you checked; redact private content. These details will help distinguish incorrect change data from a repository-context mismatch or an unsupported model assertion.\n\nIssues marked `info-needed` auto-close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:59:44.609Z",
-      "verifiedAt": "2026-12-16T10:17:31.244Z",
-      "contentHash": "d77a4598583b392f37ce64f1142bc3283649691b50a81a6d4bb380e6de3e75d6",
-      "itemCreatedAt": "2026-02-22T09:16:50Z",
-      "itemUpdatedAt": "2026-12-15T16:22:40Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 330798,
-      "comment": "Thanks for the report. Please share the steps used to open the diff, whether all changed files are affected, your Git version, and sanitized output from “Git: Show Git Output” after reproducing. Please also check the latest stable version in a small local repository with installed extensions disabled, as requested above.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:10:03.597Z",
-      "verifiedAt": "2026-12-16T10:19:21.572Z",
-      "contentHash": "0644d9fb04879992c7ec3a5bbcafc764799c063902ea669a43a4717b4deb4226",
-      "itemCreatedAt": "2026-08-14T06:25:34Z",
-      "itemUpdatedAt": "2026-12-15T16:24:53Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 324204,
       "comment": "Thanks for the report. Could you share your workspace layout (one repository, nested repositories/submodules, or multiple workspace folders), your `scm.repositories.selectionMode` setting, and the exact steps that make a selected repository disappear? In particular, after selecting the missing repositories, does reloading immediately uncheck them again, or does this happen after another action? Please also check whether the Source Control problem occurs with installed extensions disabled on the latest VS Code.\n\nA related visibility issue is tracked at https://github.com/microsoft/vscode/issues/353371; these details will help distinguish that behavior from unexpected selection loss. Issues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T10:10:02.588Z",
@@ -1169,54 +932,6 @@
       "contentHash": "9be39f3b40525c4bff2e831571f1e8851883151c0b5718cd15dca7fd531ae2d2",
       "itemCreatedAt": "2026-07-03T11:49:05Z",
       "itemUpdatedAt": "2026-12-15T16:25:18Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 324517,
-      "comment": "Thanks for the report. Please provide the programming language, file extension, steps to reproduce, and a screenshot showing where you expect the Start button, as requested above. Please also include the results of F5 and Ctrl+F5 on the latest VS Code release and which language/debugger extensions are installed. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:09:01.738Z",
-      "verifiedAt": "2026-12-16T10:19:02.317Z",
-      "contentHash": "119c13248d859eaf5536bdba45f0562d78898b8230eb1981fa46550805dbdc9e",
-      "itemCreatedAt": "2026-07-06T15:05:05Z",
-      "itemUpdatedAt": "2026-12-15T16:25:29Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 328364,
-      "comment": "Thanks for the report. Please clarify whether the slowdown happens while scrolling, moving the cursor, or using Next/Previous Change, and share a small original/modified file pair with the diff layout you use. Please also confirm on the latest Stable or Insiders build and, if possible, capture a renderer performance profile: https://github.com/microsoft/vscode/wiki/Performance-Issues#profiling-the-renderer-process.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:09:22.350Z",
-      "verifiedAt": "2026-12-16T10:19:03.973Z",
-      "contentHash": "80c448258c080a16e9a1830dcfe90ccaaeecfd801051f4120fb9d51da1a989ce",
-      "itemCreatedAt": "2026-07-31T08:31:43Z",
-      "itemUpdatedAt": "2026-12-15T16:31:05Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 339133,
-      "comment": "Thanks for the report. Please share the exact error, whether you selected Commit, Commit & Push, or Sync Changes, and the relevant “Git: Show Git Output” entries with credentials and private repository details removed. Please also clarify where you are signed in and whether this persists on the latest stable VS Code; VS Code sign-in, Git commit identity, and remote authentication are separate.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:13:04.696Z",
-      "verifiedAt": "2026-12-16T10:20:00.520Z",
-      "contentHash": "77a0b4adcc7522e0e7912674c02f4de2a02a4c9c916ffb7aa136962b7ca03a51",
-      "itemCreatedAt": "2026-10-01T16:55:14Z",
-      "itemUpdatedAt": "2026-12-15T16:33:46Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 288888,
-      "comment": "Thanks for clarifying the timing and your concerns about extension settings. Without changing your extension setup, could you capture errors from Help > Toggle Developer Tools > Console when this next happens, removing sensitive information, and describe the actions immediately beforehand, including any minimize or sleep/resume? Those details are still needed to narrow down the failure; please also include the affected version.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:57:29.292Z",
-      "verifiedAt": "2026-12-16T10:17:09.093Z",
-      "contentHash": "c62a8236f8acf1072a68226d138821b27cbd30878b6745603ce3c236278f528f",
-      "itemCreatedAt": "2026-01-19T12:56:47Z",
-      "itemUpdatedAt": "2026-12-15T16:39:53Z",
       "assignees": [
         "lszomoru"
       ]
@@ -1253,18 +968,6 @@
       "contentHash": "b2399ca46421749feb7e5edf0f7aa7daa60ec011aa4b7d7aa18981ee9127d165",
       "itemCreatedAt": "2026-02-12T10:21:56Z",
       "itemUpdatedAt": "2026-12-15T16:44:11Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 294445,
-      "comment": "Thanks for the report. The outstanding details requested above—especially the steps leading to the failure, whether the conversation remains in Chat history, and whether reloading restores it—are needed to distinguish a display problem from a saving failure. Please include current version numbers and sanitized logs from the affected period; issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:58:42.833Z",
-      "verifiedAt": "2026-12-16T10:17:10.472Z",
-      "contentHash": "3e8981df56c9f03e9b360c2847456a9724959c94dde3614f450482b5a220ba81",
-      "itemCreatedAt": "2026-02-11T06:39:41Z",
-      "itemUpdatedAt": "2026-12-16T09:35:41Z",
       "assignees": [
         "lszomoru"
       ]
