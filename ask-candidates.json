@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-17T16:23:30.897Z",
+  "generatedAt": "2026-12-17T20:16:16.720Z",
   "skipped": {
     "already-asked": 276,
-    "assigned": 612,
+    "assigned": 561,
     "closed": 1297,
+    "closed-live": 52,
     "dismissed": 1,
     "milestone": 41,
-    "reopened": 6,
+    "reopened": 5,
     "too-young": 1,
-    "updated-since-review": 8,
+    "updated-since-review": 15,
     "verdict-refuted": 227,
     "verdict-unverifiable": 68
   },
@@ -25,16 +26,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 352979,
-      "comment": "Thanks for the report. Please paste the exact error notification text or attach a screenshot, and provide a small C# example with the steps that trigger it. Does it also happen with installed extensions disabled? If not, please use Help: Start Extension Bisect and share the result.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-11T01:23:58.195Z",
-      "verifiedAt": "2026-12-11T01:58:42.198Z",
-      "contentHash": "128caa7f3cb1d4defdd9e0ec9eaf598af187d4af52e4c55deaf32da1010859ba",
-      "itemCreatedAt": "2026-12-10T16:59:30Z",
-      "itemUpdatedAt": "2026-12-10T17:00:18Z",
-      "assignees": []
-    },
     {
       "number": 353346,
       "comment": "Thanks for the report. I'm sorry you lost your work. Please describe the actions immediately before the files changed, including the Copilot mode/model, the relevant prompts, and any tool or terminal output. Were existing files deleted, overwritten with empty contents, or were expected files never created? Please share only sanitized excerpts without private code or credentials, in English if possible; do not repeat destructive actions on your original project. Issues marked `info-needed` automatically close after 7 days without a reply.",
@@ -588,16 +579,14 @@
       "assignees": []
     },
     {
-      "number": 351075,
-      "comment": "Thanks for the report. Could you share which agent/session type you selected, whether its worktree is in WSL, and a screenshot showing the session and Changes view when the button is missing? Please also include the worktree's `git status -sb`, whether its remote is on GitHub, and whether that branch already has a PR; redact private details. These determine which publishing actions should appear. Please try the same steps on the latest build as well.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T03:53:33.008Z",
-      "verifiedAt": "2026-12-16T04:30:51.712Z",
-      "contentHash": "e2e663affe92ac256bacc66da553ff12a96a964709e12baafb8bdeb145221cac",
-      "itemCreatedAt": "2026-11-29T21:43:25Z",
-      "itemUpdatedAt": "2026-12-15T08:37:15Z",
-      "assignees": [
-        "lszomoru"
-      ]
+      "number": 352979,
+      "comment": "Thanks for the report. Please paste the exact error notification text or attach a screenshot, and provide a small C# example with the steps that trigger it. Does it also happen with installed extensions disabled? If not, please use Help: Start Extension Bisect and share the result.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-11T01:23:58.195Z",
+      "verifiedAt": "2026-12-11T01:58:42.198Z",
+      "contentHash": "128caa7f3cb1d4defdd9e0ec9eaf598af187d4af52e4c55deaf32da1010859ba",
+      "itemCreatedAt": "2026-12-10T16:59:30Z",
+      "itemUpdatedAt": "2026-12-10T17:00:18Z",
+      "assignees": []
     },
     {
       "number": 321241,
@@ -643,18 +632,6 @@
       "contentHash": "6d1edb705613a710b3ad610b0f4044e5f48cfb3b7e745d3d30fe15c6eb84f073",
       "itemCreatedAt": "2026-04-20T15:36:46Z",
       "itemUpdatedAt": "2026-12-15T09:11:57Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 310005,
-      "comment": "Thanks for the report. Please share the steps you took to initialize and publish the project, whether the files appear under Changes or Staged Changes, and any publishing error from Git: Show Git Output. From a terminal in your project folder, also run `git rev-parse --show-toplevel` and tell us whether the result is your project folder or a parent folder; you can redact your username and other private path details.\n\nPlease include whether this still happens in the latest VS Code. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:05:26.879Z",
-      "verifiedAt": "2026-12-16T10:18:40.400Z",
-      "contentHash": "4ea29063000caa2b5230f7ff3fce5e4576b160da16655e03233f7878a9f56de7",
-      "itemCreatedAt": "2026-04-14T22:10:38Z",
-      "itemUpdatedAt": "2026-12-15T09:17:08Z",
       "assignees": [
         "lszomoru"
       ]
@@ -732,18 +709,6 @@
       ]
     },
     {
-      "number": 285965,
-      "comment": "Thanks for the report. Could you share the actual Copilot tool calls and their outputs around file creation, branch switching, and committing, with private content removed? Please include the selected model, approval mode, working directories, and whether the missing files were tracked or untracked. The pasted narration does not show which operation removed them; a minimal reproduction in a disposable repository would help distinguish branch switching from another command or concurrent session. Please also include your current VS Code version if this happens again. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T09:57:57.754Z",
-      "verifiedAt": "2026-12-16T10:17:26.423Z",
-      "contentHash": "1e8127474909db49e8d087f12e45319402272b56041ea56cb4a21b3637fc5c67",
-      "itemCreatedAt": "2026-01-05T16:38:41Z",
-      "itemUpdatedAt": "2026-12-15T14:32:24Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 304976,
       "comment": "Thanks for the report and the macOS confirmation. Could you share a minimal sample file, the exact prompt, selected model and chat mode, and the response or editing-tool output that says changes were made? Please clarify whether the file contents stayed unchanged or only the changes indicator showed zero, and whether this still happens on the latest VS Code build. Remove sensitive information before sharing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T10:02:32.700Z",
@@ -751,18 +716,6 @@
       "contentHash": "52094d91d9ed090ebc8c28ac9fa6fa00339e848e16e09892809921f2578b9ed5",
       "itemCreatedAt": "2026-03-26T01:00:58Z",
       "itemUpdatedAt": "2026-12-15T14:50:03Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 344256,
-      "comment": "Thanks for the report. Which exact setting did you turn off? `github.copilot.chat.agent.autoFix` concerns fixing diagnostics after edits, while `chat.editing.autoAcceptDelay` controls automatic acceptance of changes.\n\nPlease share the setting ID and value, the chat mode and model, and a minimal prompt with sample code that triggers this on the latest VS Code. Does the agent show changes with Keep/Undo controls, or are those controls missing?\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:13:30.150Z",
-      "verifiedAt": "2026-12-16T10:20:20.067Z",
-      "contentHash": "c84d22fed61600a64c542742dd1efc6c65fec80683cf840a40ff406e3d50e0dc",
-      "itemCreatedAt": "2026-10-26T11:34:23Z",
-      "itemUpdatedAt": "2026-12-15T14:52:13Z",
       "assignees": [
         "lszomoru"
       ]
@@ -799,42 +752,6 @@
       "contentHash": "846e86ca6be37d04de6f53998555487c151e92a0d06ba7869478213dd96649a5",
       "itemCreatedAt": "2026-10-02T08:49:34Z",
       "itemUpdatedAt": "2026-12-15T16:10:25Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 298710,
-      "comment": "Thanks for the report. An update alone would not explain these delays. Could you share one example workspace and the exact action that stalls, roughly how long it takes, and whether saving also stalls after running “Help: Restart With Extensions Disabled”? For a slow Git operation, please include “Git: Show Git Output” and whether the same operation is slow in a terminal. Process information from `code --status` captured during the slowdown would also help; please remove private paths before sharing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:01:24.840Z",
-      "verifiedAt": "2026-12-16T10:17:42.638Z",
-      "contentHash": "f627f6d4dfdea908d73db616c456a8828c5985f83f6a8c3003eabcaff048cd65",
-      "itemCreatedAt": "2026-03-02T13:36:40Z",
-      "itemUpdatedAt": "2026-12-15T16:17:22Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 300569,
-      "comment": "Thanks for the report. Please share the exact uncaught error and stack trace, the actions that trigger the lag, and whether only Chat or the entire window becomes unresponsive. Please also include your current VS Code and Copilot Chat versions and, if possible, a performance recording captured during the slowdown using https://github.com/microsoft/vscode/wiki/Performance-Issues. Remove sensitive information before uploading diagnostics.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:01:39.259Z",
-      "verifiedAt": "2026-12-16T10:17:50.521Z",
-      "contentHash": "52bc6f716a022f22a579186a05d44f86789f287327b0f0a3318a524897876206",
-      "itemCreatedAt": "2026-03-10T21:57:34Z",
-      "itemUpdatedAt": "2026-12-15T16:17:28Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 332171,
-      "comment": "Thanks for the report. Which button or command are you clicking to start cloning, roughly how long does the URL prompt take to appear, and does this happen only on the first attempt after opening VS Code or also on later attempts? Please include a short recording or exact steps that trigger the delay, and let us know whether it also happens on the latest VS Code after running “Developer: Reload With Extensions Disabled,” as requested above.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T10:10:19.008Z",
-      "verifiedAt": "2026-12-16T10:19:38.782Z",
-      "contentHash": "7df5ffc3d509e6f85eb6887b91c9b5a683d1bd3941d5dbd9b90d4684cfb48a1d",
-      "itemCreatedAt": "2026-08-23T14:07:00Z",
-      "itemUpdatedAt": "2026-12-15T16:17:51Z",
       "assignees": [
         "lszomoru"
       ]

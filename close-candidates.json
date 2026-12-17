@@ -1,15 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-17T16:23:29.352Z",
+  "generatedAt": "2026-12-17T20:16:15.122Z",
   "skipped": {
+    "canonical-closed": 3,
     "canonical-is-candidate": 5,
     "canonical-kind": 14,
-    "canonical-less-tracked": 17,
+    "canonical-less-tracked": 16,
     "canonical-meta-quiet": 1,
-    "closed": 2712,
+    "closed": 2718,
     "cross-repo-canonical": 1,
     "dismissed": 13,
+    "dismissed-pending": 3,
     "fix-predates-issue": 1,
     "opted-out": 5,
     "out-of-lane": 229,
@@ -18,7 +20,7 @@
     "reporter-commented-after-fix": 6,
     "unreleased": 6,
     "updated-since-review": 9,
-    "verdict-refuted": 200,
+    "verdict-refuted": 197,
     "verdict-unverifiable": 67
   },
   "policy": {
@@ -82,22 +84,6 @@
       ]
     },
     {
-      "number": 353951,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 25986,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. Independent syntax and workbench theme selection is already tracked in https://github.com/microsoft/vscode/issues/25986, including combining syntax colors from one theme with another theme's interface colors.",
-      "reviewedAt": "2026-12-17T15:14:22.387Z",
-      "contentHash": "2df3032d6f5eaf4b68f77417d43aee7bf10a3417f99f4e9927c859d72274b0c1",
-      "verifiedAt": "2026-12-17T16:12:28.439Z",
-      "confidence": 0.98,
-      "assignees": [
-        "mrleemurray"
-      ]
-    },
-    {
       "number": 353865,
       "lane": "duplicate",
       "evidence": {
@@ -127,22 +113,6 @@
       "confidence": 0.94,
       "assignees": [
         "aeschli"
-      ]
-    },
-    {
-      "number": 353796,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 353668,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/353668, which tracks GitHub Environment connections becoming read-only while local sessions still work. Additional evidence here includes the macOS reproduction, enterprise-managed accounts, passive-lane logs, and confirmation on a Windows host running 1.149.1; the administrator-policy check is still pending.",
-      "reviewedAt": "2026-12-17T15:17:59.415Z",
-      "contentHash": "2bb6c65a0bc46dc3c598bd9104d09bd7840b743f27b08c3c338e8b3b0ea7bb6f",
-      "verifiedAt": "2026-12-17T16:12:34.342Z",
-      "confidence": 0.92,
-      "assignees": [
-        "chrmarti"
       ]
     },
     {
@@ -290,22 +260,6 @@
       ]
     },
     {
-      "number": 352582,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348434,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the session-loading failure tracked in https://github.com/microsoft/vscode/issues/348434: the journal reader rejects `session.auto_mode_resolved`. This report additionally confirms linux-x64 with VS Code 1.113.0 and Chat Extension 0.42.3, alongside the Windows report there.",
-      "reviewedAt": "2026-12-08T20:14:04.605Z",
-      "contentHash": "0c7da58a9ca2b65763c871ed9db6f7994d9b291f239c24b919e70c5cbfd8e7c3",
-      "verifiedAt": "2026-12-08T20:49:56.023Z",
-      "confidence": 0.96,
-      "assignees": [
-        "anthonykim1"
-      ]
-    },
-    {
       "number": 352549,
       "lane": "duplicate",
       "evidence": {
@@ -318,22 +272,6 @@
       "verifiedAt": "2026-12-08T20:49:40.089Z",
       "confidence": 0.97,
       "assignees": []
-    },
-    {
-      "number": 352310,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348434,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the session.auto_mode_resolved journal-loading failure tracked in https://github.com/microsoft/vscode/issues/348434. This adds an occurrence on Windows x64 with VS Code 1.116.0 and Chat Extension 0.44.0, rejecting the event at line 5.",
-      "reviewedAt": "2026-12-07T21:44:44.108Z",
-      "contentHash": "0226d75f7a391ca6f7e97b06e1a9f9bb411769a3a9ddeb335fb4aa7f83227f01",
-      "verifiedAt": "2026-12-07T22:20:37.566Z",
-      "confidence": 0.94,
-      "assignees": [
-        "anthonykim1"
-      ]
     },
     {
       "number": 352302,
@@ -636,20 +574,6 @@
       ]
     },
     {
-      "number": 349620,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 258281,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This shortcut collision is tracked in https://github.com/microsoft/vscode/issues/258281. Your report adds Windows 1.146.0 confirmation that repeated Ctrl+N presses discard pending edits and can advance into other modified files.",
-      "reviewedAt": "2026-11-22T19:38:49.943Z",
-      "contentHash": "2d9b2d87407bbd14557d5e110a9873104a54c0fd3e4d1b057140e6e54e749260",
-      "verifiedAt": "2026-11-22T20:20:34.356Z",
-      "confidence": 0.97,
-      "assignees": []
-    },
-    {
       "number": 349599,
       "lane": "duplicate",
       "evidence": {
@@ -681,20 +605,6 @@
       ]
     },
     {
-      "number": 349409,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 332085,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. Remote Copilot BYOK support is already tracked in https://github.com/microsoft/vscode/issues/332085. This report adds the SSH/tunnel workflow and the request for clearer guidance on switching to the Local harness, especially with its announced retirement.",
-      "reviewedAt": "2026-12-17T15:22:37.914Z",
-      "contentHash": "ef3d79161fb1d66e48acd920381112f7df0434cd23a3dd2992a509ad925abf61",
-      "verifiedAt": "2026-12-17T16:11:54.700Z",
-      "confidence": 0.94,
-      "assignees": []
-    },
-    {
       "number": 348929,
       "lane": "duplicate",
       "evidence": {
@@ -708,22 +618,6 @@
       "confidence": 0.97,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 348895,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348434,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/348434: the same session.auto_mode_resolved error at line 4 on Windows. This report also establishes that it occurs on VS Code 1.115.0 with Chat 0.43.0.",
-      "reviewedAt": "2026-11-18T17:17:24.297Z",
-      "contentHash": "8d269263e67ff23094146a7d406039d049927f38f8f250f0b04e0d298733308a",
-      "verifiedAt": "2026-11-18T17:45:48.668Z",
-      "confidence": 0.97,
-      "assignees": [
-        "bhavyaus"
       ]
     },
     {
@@ -987,22 +881,6 @@
       "confidence": 0.96,
       "assignees": [
         "lszomoru"
-      ]
-    },
-    {
-      "number": 312374,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 307073,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The same chat failure is tracked in https://github.com/microsoft/vscode/issues/307073, where the error appears as `mgt.clearMarks is not a function`. This report adds Copilot Chat 0.45.1 on VS Code 1.109.5 with Linux and Remote-SSH; the linked reports here also preserve the Linux 1.112.0 case and the trigger after re-enabling AI features.",
-      "reviewedAt": "2026-12-16T10:30:34.767Z",
-      "contentHash": "70402bc534f265eb62bf58ee27b61ee523d950db6c4cbfbc514fd4794c77070a",
-      "verifiedAt": "2026-12-16T11:01:58.840Z",
-      "confidence": 0.88,
-      "assignees": [
-        "chrmarti"
       ]
     },
     {
