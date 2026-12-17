@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-17T09:18:40.287Z",
+  "generatedAt": "2026-12-17T16:23:30.897Z",
   "skipped": {
-    "already-asked": 275,
-    "assigned": 613,
-    "closed": 1293,
+    "already-asked": 276,
+    "assigned": 612,
+    "closed": 1297,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 6,
-    "updated-since-review": 3,
-    "verdict-refuted": 225,
+    "too-young": 1,
+    "updated-since-review": 8,
+    "verdict-refuted": 227,
     "verdict-unverifiable": 68
   },
   "policy": {
@@ -147,16 +148,6 @@
       "assignees": []
     },
     {
-      "number": 284926,
-      "comment": "Thanks for the report. Please share your local and remote operating systems, the VS Code versions involved in the update, your Remote-SSH extension version, and the exact connection error. Please also include the Remote-SSH output and VS Code update logs captured during a failed connection, and describe the steps from an update becoming pending to opening a new SSH connection, including whether existing remote windows continue working. Does this still happen with the latest VS Code release?\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:23:10.809Z",
-      "verifiedAt": "2026-11-13T17:48:22.655Z",
-      "contentHash": "d51eee0a1839ce2ec3c9e74d0bd74de6e5c7d6a7be0cb0f8963662761341902d",
-      "itemCreatedAt": "2025-12-24T04:23:05Z",
-      "itemUpdatedAt": "2026-09-03T21:49:09Z",
-      "assignees": []
-    },
-    {
       "number": 286536,
       "comment": "Thanks for the report. Could you try the latest VS Code and Remote-SSH versions and provide the names of the remote extensions that fail, what you see when they fail, and one specific folder-browsing operation with its approximate delay? Please also include the Remote-SSH output and the remote server and remote extension host logs from the affected session, with credentials and private connection details removed.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-10-12T22:24:34.024Z",
@@ -217,16 +208,6 @@
       "assignees": []
     },
     {
-      "number": 316929,
-      "comment": "Thanks for the report. Could you identify the session type/provider for a failing example, the exact control you use to delete it (context-menu Delete, keyboard shortcut, or another action), and whether a confirmation dialog appears? Please include a short recording showing a successful and unsuccessful attempt, any Chat/Copilot errors logged at that time, and whether the remaining session survives a window reload. This will help distinguish an intermittent Delete failure from sessions that only support Archive. Please also include your current VS Code and Copilot versions when retesting.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T23:05:38.931Z",
-      "verifiedAt": "2026-11-13T18:11:54.844Z",
-      "contentHash": "025b2763d635888096f7e956aef639fb7fd4248d4a1c1504fb43ee330119d9cd",
-      "itemCreatedAt": "2026-05-18T02:33:12Z",
-      "itemUpdatedAt": "2026-09-03T22:51:15Z",
-      "assignees": []
-    },
-    {
       "number": 317768,
       "comment": "Thanks for the report and logs. Could you provide a short recording or the sequence leading up to a failed click on the latest VS Code, including whether the chat already contains messages, a response is still running, or edits are awaiting review? Please also note whether the New Chat command fails at the same time and include any error from the Window log or Developer Tools console when you click; the attached Copilot log does not identify the failed action.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-10-12T23:08:51.888Z",
@@ -274,16 +255,6 @@
       "contentHash": "6b5722f747468185b73754482ffd5e8bdbc52181b979568b3549bbdfcb6d6466",
       "itemCreatedAt": "2026-07-20T22:28:51Z",
       "itemUpdatedAt": "2026-09-03T23:10:28Z",
-      "assignees": []
-    },
-    {
-      "number": 327087,
-      "comment": "Thanks for the report. Could you share the SSH configuration for the target and both intermediate hosts, with identifying details redacted, and explain whether you connect using ProxyJump, ProxyCommand, or successive connections from remote windows? Please also include the Remote-SSH output from one failed attempt, redacting credentials and identifying details, and the VS Code and Remote-SSH versions used after updating.\n\nThis will help identify where the connection or server installation fails. Remote-SSH is maintained by the VS Code team in https://github.com/microsoft/vscode-remote-release; a maintainer can transfer this thread there without you re-filing it. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-13T00:00:49.049Z",
-      "verifiedAt": "2026-11-13T18:19:06.540Z",
-      "contentHash": "8f4b689a0939d837d242092676d697950e8ff9d5a9b3c4ddc94dd9249f813cd6",
-      "itemCreatedAt": "2026-07-23T04:24:42Z",
-      "itemUpdatedAt": "2026-09-03T23:10:56Z",
       "assignees": []
     },
     {
@@ -587,26 +558,6 @@
       "assignees": []
     },
     {
-      "number": 351062,
-      "comment": "Thanks for the report. Please retry the installation and paste the relevant log from `F1 > Open View... > Shared`, including the signature-verification result and any internal error code. Please also include the Russian Language Pack version, the full error details, and whether this happens when installing or updating it. Redact any personal information before posting.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-30T21:14:33.174Z",
-      "verifiedAt": "2026-11-30T21:47:47.186Z",
-      "contentHash": "9c172fa09cdf6a0fc7e67869e80b5b083b9c75db81f9ea4ff397dd7b0a8c169f",
-      "itemCreatedAt": "2026-11-29T20:32:38Z",
-      "itemUpdatedAt": "2026-11-29T20:32:38Z",
-      "assignees": []
-    },
-    {
-      "number": 351113,
-      "comment": "Thanks for the report. Please paste the Shared log from `F1 > Open View... > Shared` immediately after the failed installation, including the signature verification result and error. Please also include the Dev Containers version you tried to install and whether this happened during installation or an update. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-30T21:11:56.947Z",
-      "verifiedAt": "2026-11-30T21:48:02.578Z",
-      "contentHash": "38aa2123b2129cd3aaa1e64dabd72ced9029b378418c404df4105f61877a773d",
-      "itemCreatedAt": "2026-11-30T05:02:35Z",
-      "itemUpdatedAt": "2026-11-30T05:02:35Z",
-      "assignees": []
-    },
-    {
       "number": 351459,
       "comment": "Thanks for the report. How did you identify claude-fable-5 as the model serving the response—response details, session logs, or the assistant's own statement? Please share the steps or actions immediately before the switch, the session's agent/provider, and a screenshot of the picker alongside response details or relevant redacted request diagnostics. Please also say whether compaction or subagent activity occurred and whether you can reproduce this on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-02T05:42:55.469Z",
@@ -656,6 +607,18 @@
       "contentHash": "249ac70bb6589f4af912de699abbae56ca68d1946baa2c6a12ce47d287385efe",
       "itemCreatedAt": "2026-06-13T00:41:00Z",
       "itemUpdatedAt": "2026-12-15T08:43:18Z",
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 313760,
+      "comment": "Thanks for the report. Following up on the earlier request: please share **Git: Show Git Output** covering a slow refresh, with sensitive paths and remote URLs removed. Please also include the action that triggers the delay, approximate repository and changed-file counts, any submodules, and the exact command-line Git command you compared against. Does it still happen on the current VS Code release?\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-17T15:26:56.783Z",
+      "verifiedAt": "2026-12-17T16:10:56.937Z",
+      "contentHash": "303916b22c81944b7a2b297a6da792e3a38263ea718741aa39c63157c217112e",
+      "itemCreatedAt": "2026-05-01T17:55:08Z",
+      "itemUpdatedAt": "2026-12-15T08:59:12Z",
       "assignees": [
         "lszomoru"
       ]
@@ -752,6 +715,18 @@
       "contentHash": "6ce0a7795754b6a524c95ac152104f2d28d46c47dbcfc59c9fbf25f3cbeafef5",
       "itemCreatedAt": "2026-04-03T08:02:06Z",
       "itemUpdatedAt": "2026-12-15T10:07:12Z",
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 307464,
+      "comment": "Thanks for the report and screenshot. Could you share the initial prompt, the context attached to that request, and a small repository example that produces the nonexistent references? A redacted transcript including the search/tool results would help distinguish incorrect search context from an unsupported answer. Please also check whether this still happens on the latest VS Code version.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-17T15:32:55.624Z",
+      "verifiedAt": "2026-12-17T16:10:51.273Z",
+      "contentHash": "bc85bb2086f8a5b2550da805545b2be89d1adfa52a63f9e951b9a410da9a759f",
+      "itemCreatedAt": "2026-04-02T17:22:35Z",
+      "itemUpdatedAt": "2026-12-15T10:09:22Z",
       "assignees": [
         "lszomoru"
       ]

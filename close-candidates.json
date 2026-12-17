@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-17T09:18:39.157Z",
+  "generatedAt": "2026-12-17T16:23:29.352Z",
   "skipped": {
     "canonical-is-candidate": 5,
     "canonical-kind": 14,
-    "canonical-less-tracked": 18,
+    "canonical-less-tracked": 17,
     "canonical-meta-quiet": 1,
-    "closed": 2700,
+    "closed": 2712,
     "cross-repo-canonical": 1,
     "dismissed": 13,
-    "linked-pr": 1,
+    "fix-predates-issue": 1,
     "opted-out": 5,
-    "out-of-lane": 233,
+    "out-of-lane": 229,
     "release-too-fresh": 3,
-    "reopened": 13,
+    "reopened": 12,
     "reporter-commented-after-fix": 6,
     "unreleased": 6,
-    "updated-since-review": 6,
+    "updated-since-review": 9,
     "verdict-refuted": 200,
-    "verdict-unverifiable": 68
+    "verdict-unverifiable": 67
   },
   "policy": {
     "lanes": [
@@ -33,6 +33,70 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 354029,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 341514,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the additional reproduction results. This matches https://github.com/microsoft/vscode/issues/341514, which already tracks the same Azure Foundry Claude Messages API thinking-signature failure in Agent Mode. This report adds confirmation on Windows with VS Code 1.151.0 for both Opus 5.5 and Sonnet 5.5, including failure after five retries.",
+      "reviewedAt": "2026-12-17T15:10:02.692Z",
+      "contentHash": "84927eb1b51078f3f9b54b7c013f54344d2e901876dca7404627305c459476d8",
+      "verifiedAt": "2026-12-17T16:12:40.524Z",
+      "confidence": 0.96,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
+      "number": 354015,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 316712,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This is tracked in https://github.com/microsoft/vscode/issues/316712, where your Windows Server 2025 / PowerShell 7 reproduction on VS Code 1.151.0 is already recorded. We'll consolidate the Windows SSH connection issue there; the possible Computer Use connection is not yet confirmed.",
+      "reviewedAt": "2026-12-17T15:09:19.679Z",
+      "contentHash": "561198db1855f4f6246c4f755ca346b54c73f032ff6bbfbd71c010f220d868c7",
+      "verifiedAt": "2026-12-17T16:12:38.803Z",
+      "confidence": 0.99,
+      "assignees": [
+        "aeschli"
+      ]
+    },
+    {
+      "number": 354014,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 329089,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. This is already tracked in https://github.com/microsoft/vscode/issues/329089, which covers default-profile inheritance or sharing chatLanguageModels.json across profiles. This report adds useful context about endpoint configuration drifting between profiles and secret references being separate from that configuration.",
+      "reviewedAt": "2026-12-17T15:09:32.332Z",
+      "contentHash": "70cfb2e68a005bb7880a40acbb59d3355d646acfbb161dc8e1ce44dea7fb62b4",
+      "verifiedAt": "2026-12-17T16:12:35.925Z",
+      "confidence": 0.96,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
+      "number": 353951,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 25986,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Independent syntax and workbench theme selection is already tracked in https://github.com/microsoft/vscode/issues/25986, including combining syntax colors from one theme with another theme's interface colors.",
+      "reviewedAt": "2026-12-17T15:14:22.387Z",
+      "contentHash": "2df3032d6f5eaf4b68f77417d43aee7bf10a3417f99f4e9927c859d72274b0c1",
+      "verifiedAt": "2026-12-17T16:12:28.439Z",
+      "confidence": 0.98,
+      "assignees": [
+        "mrleemurray"
+      ]
+    },
     {
       "number": 353865,
       "lane": "duplicate",
@@ -63,6 +127,22 @@
       "confidence": 0.94,
       "assignees": [
         "aeschli"
+      ]
+    },
+    {
+      "number": 353796,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 353668,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/353668, which tracks GitHub Environment connections becoming read-only while local sessions still work. Additional evidence here includes the macOS reproduction, enterprise-managed accounts, passive-lane logs, and confirmation on a Windows host running 1.149.1; the administrator-policy check is still pending.",
+      "reviewedAt": "2026-12-17T15:17:59.415Z",
+      "contentHash": "2bb6c65a0bc46dc3c598bd9104d09bd7840b743f27b08c3c338e8b3b0ea7bb6f",
+      "verifiedAt": "2026-12-17T16:12:34.342Z",
+      "confidence": 0.92,
+      "assignees": [
+        "chrmarti"
       ]
     },
     {
@@ -294,11 +374,11 @@
         "canonical": 350518,
         "kind": "peer"
       },
-      "comment": "Thanks for the report and confirmations. This matches https://github.com/microsoft/vscode/issues/350518, which tracks the same macOS custom-title-bar dragging failure and native-title-bar workaround. This thread adds confirmations on M5, M3 Pro, and M1 machines, with resizing still working; those details are useful for the ongoing investigation.",
-      "reviewedAt": "2026-12-15T04:55:35.228Z",
-      "contentHash": "916d14cd3ad1e624cc3f987f706559c7ed21d0789c9d9d848d06f0ec8b218f73",
-      "verifiedAt": "2026-12-15T05:22:49.962Z",
-      "confidence": 0.94,
+      "comment": "Thanks for the report. This matches the custom-title-bar dragging failure tracked in https://github.com/microsoft/vscode/issues/350518, including the native-title-bar workaround. This thread adds confirmations across M5, M3 Pro, and M1 machines, plus one report that updating to macOS 27.3 restored dragging; those details are useful for the investigation there.",
+      "reviewedAt": "2026-12-17T15:19:31.283Z",
+      "contentHash": "e9784137c41a168b12c6462d9b42d8326cc4b5df1211764ed67f3e0e88a8fb53",
+      "verifiedAt": "2026-12-17T16:12:20.715Z",
+      "confidence": 0.96,
       "assignees": []
     },
     {
@@ -494,6 +574,22 @@
       ]
     },
     {
+      "number": 350538,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 341326,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. The same account-detection failure is tracked in Problem 2 of https://github.com/microsoft/vscode/issues/341326: a valid claude.ai subscription login is rejected when the SDK omits tokenSource and apiKeySource. This report adds Debian 13 confirmation, voice-dictation disruption from the token workaround, and an organization where token authentication is not supported; those constraints belong with the fix discussion there.",
+      "reviewedAt": "2026-12-17T15:21:23.882Z",
+      "contentHash": "2f9cda43c71c4aff753c97bddc26246bec799ed84c6c0cc74f58906088c4b44c",
+      "verifiedAt": "2026-12-17T16:12:13.760Z",
+      "confidence": 0.97,
+      "assignees": [
+        "TylerLeonhardt"
+      ]
+    },
+    {
       "number": 350303,
       "lane": "duplicate",
       "evidence": {
@@ -524,20 +620,6 @@
       "assignees": []
     },
     {
-      "number": 350089,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 347909,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed logs and retest. This matches the double-rebuild response stall tracked in https://github.com/microsoft/vscode/issues/347909. Please retain this report's additional evidence there: Windows 11 reproduction on 1.148.0 with MCP disabled, plugin-cache .in_use marker deletion and the suspected loading-to-loaded transition, plus steering releasing the stalled response; disabling plugins avoids the severe stall but not the rebinds.",
-      "reviewedAt": "2026-11-26T18:26:15.958Z",
-      "contentHash": "4f7ca387c0dc52d75187854170954a81ecd103d855ccb32a3ce69efc33660f9c",
-      "verifiedAt": "2026-11-26T18:58:15.144Z",
-      "confidence": 0.94,
-      "assignees": []
-    },
-    {
       "number": 349644,
       "lane": "duplicate",
       "evidence": {
@@ -552,35 +634,6 @@
       "assignees": [
         "TylerLeonhardt"
       ]
-    },
-    {
-      "number": 349634,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "4c0ee7b9b28f18c6157c577aa64f3cbea9fb2f6e",
-        "fixedRelease": "1.149.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/4c0ee7b9b28f18c6157c577aa64f3cbea9fb2f6e"
-      },
-      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/4c0ee7b9b28f18c6157c577aa64f3cbea9fb2f6e: provider-reported `prompt_tokens_details.cached_tokens` now passes through the BYOK bridge into Responses usage instead of being replaced with zero. The fix shipped in 1.149.0.",
-      "reviewedAt": "2026-11-25T18:47:51.954Z",
-      "contentHash": "cfdfc332da046f46c9b29f24324600b7e99a6cdc4d98791f238d9a117bec767f",
-      "verifiedAt": "2026-11-25T19:21:32.512Z",
-      "confidence": 0.96,
-      "assignees": []
-    },
-    {
-      "number": 349633,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 327815,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed investigation. The same Windows Extension Host startup failure with numeric environment-variable names is tracked in https://github.com/microsoft/vscode/issues/327815. Your report adds a concrete reproduction on VS Code 1.147.0 with `1=C:\\Program Files\\VMware\\VMware Workstation`, plus confirmation that removing it from the process environment restores extension loading.",
-      "reviewedAt": "2026-11-22T19:38:41.028Z",
-      "contentHash": "8335b4cfde4b9ed631609abdc89aa79d2b9e2462467a0b47a19ba4fbe5f5afc9",
-      "verifiedAt": "2026-11-22T20:20:34.633Z",
-      "confidence": 0.96,
-      "assignees": []
     },
     {
       "number": 349620,
@@ -628,32 +681,17 @@
       ]
     },
     {
-      "number": 349481,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "d2b5719d73f7ca4735d6ef8b3ac7ddefed4371b2",
-        "fixedRelease": "1.148.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/d2b5719d73f7ca4735d6ef8b3ac7ddefed4371b2"
-      },
-      "comment": "Thanks for the detailed samples. The repeated configuration inspection in this stack was removed in https://github.com/microsoft/vscode/commit/d2b5719d73f7ca4735d6ef8b3ac7ddefed4371b2: tool policy checks now reuse a cached value, refreshed when configuration changes, rather than inspecting configuration for each tool during disposal. This addresses the reported hotspot. The fix shipped in 1.148.0.",
-      "reviewedAt": "2026-11-21T16:07:41.344Z",
-      "contentHash": "815997a18f1834f38ea587626c782cf0233eccc2a0a70f0ee41edaed23701030",
-      "verifiedAt": "2026-11-21T16:38:01.940Z",
-      "confidence": 0.9,
-      "assignees": []
-    },
-    {
-      "number": 349437,
+      "number": 349409,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 345237,
+        "canonical": 332085,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed deployment context. This is covered by https://github.com/microsoft/vscode/issues/345237, which requests serving the dedicated Agents interface through code serve-web or a separate command. Your restricted-network and LAN/VPN scenarios add useful requirements: locally served frontend assets, direct Agent Host connectivity without cloud relays, and connection-token protection.",
-      "reviewedAt": "2026-11-20T16:57:33.763Z",
-      "contentHash": "5c175001ef01fb801b362f122247a5b54fb5c6e979b1878ee9e6120485af1004",
-      "verifiedAt": "2026-11-20T17:23:11.822Z",
-      "confidence": 0.95,
+      "comment": "Thanks for the request. Remote Copilot BYOK support is already tracked in https://github.com/microsoft/vscode/issues/332085. This report adds the SSH/tunnel workflow and the request for clearer guidance on switching to the Local harness, especially with its announced retirement.",
+      "reviewedAt": "2026-12-17T15:22:37.914Z",
+      "contentHash": "ef3d79161fb1d66e48acd920381112f7df0434cd23a3dd2992a509ad925abf61",
+      "verifiedAt": "2026-12-17T16:11:54.700Z",
+      "confidence": 0.94,
       "assignees": []
     },
     {
@@ -703,21 +741,6 @@
       "assignees": [
         "Yoyokrazy"
       ]
-    },
-    {
-      "number": 348135,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "d53200b67b0f74c8e6129e4a30cbbfb8bf4ec480",
-        "fixedRelease": "1.147.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/d53200b67b0f74c8e6129e4a30cbbfb8bf4ec480"
-      },
-      "comment": "Thanks for the detailed report. This quadratic reassembly was fixed in https://github.com/microsoft/vscode/commit/d53200b67b0f74c8e6129e4a30cbbfb8bf4ec480: channel fragments are now collected and joined once, rather than repeatedly copying the accumulated snapshot. This resolves the reported channel bottleneck; other contributors to total restoration time remain separate. The fix shipped in 1.147.0.",
-      "reviewedAt": "2026-11-13T16:06:19.655Z",
-      "contentHash": "847bbe1a809dbd581ea1cfc8a72da4f684856fa6dae3efe75f963265670d1fe1",
-      "verifiedAt": "2026-11-13T16:39:40.669Z",
-      "confidence": 0.96,
-      "assignees": []
     },
     {
       "number": 347581,
@@ -851,6 +874,38 @@
       ]
     },
     {
+      "number": 343412,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352922,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/issues/352922 explicitly tracks bringing the existing Source Control Graph into the Agents Window's secondary sidebar, alongside the other Source Control views. Consolidating there; this report adds concrete requirements for commit and merge visualization, branch/tag visibility, commit details and file diffs, branch switching, and history filtering without leaving the Agents Window.",
+      "reviewedAt": "2026-12-17T15:33:15.173Z",
+      "contentHash": "5da993551444bd3f7c9fc0762ced2bd3813349e1edd3aef40e9e5b6e4bb207b9",
+      "verifiedAt": "2026-12-17T16:11:39.500Z",
+      "confidence": 0.9,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 343187,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 309581,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the missing cross-worktree changes tracked in https://github.com/microsoft/vscode/issues/309581, where edits in a sibling worktree also leave Changes empty. This report adds the Windows case of creating the worktree mid-session and seeing an empty multi-file diff list.",
+      "reviewedAt": "2026-12-17T15:37:01.618Z",
+      "contentHash": "6e7020c2f52e33a0f4e3efc69c8c649213578ec41f9c901d620c89469d7ce34f",
+      "verifiedAt": "2026-12-17T16:11:35.670Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
       "number": 329257,
       "lane": "implemented",
       "evidence": {
@@ -868,6 +923,23 @@
       ]
     },
     {
+      "number": 327261,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "f9b22a6129e173c8c24ebf61ace921781cc643df",
+        "fixedRelease": "1.144.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/f9b22a6129e173c8c24ebf61ace921781cc643df"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/f9b22a6129e173c8c24ebf61ace921781cc643df added cleanup failure details and retries to the worktree management UI. Run **Chat: Open Worktree Cleanup** (`sessions.chat.manageAgentSessionWorktrees`) to inspect failed cleanup for sessions marked Done; the error is now visible there rather than only in logs. The fix shipped in 1.144.0.",
+      "reviewedAt": "2026-12-17T15:33:50.205Z",
+      "contentHash": "e74a5983339ee7262784932ebe55e940befec1b3c5b3c19363032ab3ad341a5d",
+      "verifiedAt": "2026-12-17T16:11:32.655Z",
+      "confidence": 0.92,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
       "number": 326082,
       "lane": "duplicate",
       "evidence": {
@@ -881,6 +953,23 @@
       "confidence": 0.94,
       "assignees": [
         "DonJayamanne"
+      ]
+    },
+    {
+      "number": 324529,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "ba2a14cc6b031e2bfdd0531fb2ca1c8d60ff123e",
+        "fixedRelease": "1.129.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/ba2a14cc6b031e2bfdd0531fb2ca1c8d60ff123e"
+      },
+      "comment": "Thanks for the report. This was addressed in https://github.com/microsoft/vscode/commit/ba2a14cc6b031e2bfdd0531fb2ca1c8d60ff123e: marking a file as unreviewed now expands its diff, while marking it reviewed collapses it. The fix shipped in 1.129.0.",
+      "reviewedAt": "2026-12-17T15:38:28.749Z",
+      "contentHash": "08cb93c4e05c3c23588317eadf01ca668467b41ac6a4dfb0fe7b3f6a53a8b9e1",
+      "verifiedAt": "2026-12-17T16:11:26.493Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
       ]
     },
     {
@@ -1012,6 +1101,23 @@
       "confidence": 0.93,
       "assignees": [
         "lszomoru"
+      ]
+    },
+    {
+      "number": 90900,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "fb8bf974856c730b014a5acbfacf1d7783509791",
+        "fixedRelease": "1.79.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/fb8bf974856c730b014a5acbfacf1d7783509791"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/fb8bf974856c730b014a5acbfacf1d7783509791: relative extension icons no longer trigger the HTTPS-repository warning. The fix shipped in 1.79.0.",
+      "reviewedAt": "2026-12-17T15:34:00.303Z",
+      "contentHash": "0b566e815f80a99f29b687c18dc60bbe3ef99b98336cba171dd58a17cc9803a4",
+      "verifiedAt": "2026-12-17T16:10:30.679Z",
+      "confidence": 0.98,
+      "assignees": [
+        "chrmarti"
       ]
     }
   ]
