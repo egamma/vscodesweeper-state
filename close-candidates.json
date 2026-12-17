@@ -1,24 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T21:13:04.558Z",
+  "generatedAt": "2026-12-17T09:18:39.157Z",
   "skipped": {
-    "canonical-is-candidate": 6,
+    "canonical-is-candidate": 5,
     "canonical-kind": 14,
-    "canonical-less-tracked": 20,
+    "canonical-less-tracked": 18,
     "canonical-meta-quiet": 1,
-    "closed": 2681,
+    "closed": 2700,
     "cross-repo-canonical": 1,
     "dismissed": 13,
+    "linked-pr": 1,
     "opted-out": 5,
-    "out-of-lane": 243,
+    "out-of-lane": 233,
     "release-too-fresh": 3,
     "reopened": 13,
     "reporter-commented-after-fix": 6,
     "unreleased": 6,
-    "updated-since-review": 3,
-    "verdict-refuted": 204,
-    "verdict-unverifiable": 73
+    "updated-since-review": 6,
+    "verdict-refuted": 200,
+    "verdict-unverifiable": 68
   },
   "policy": {
     "lanes": [
@@ -62,22 +63,6 @@
       "confidence": 0.94,
       "assignees": [
         "aeschli"
-      ]
-    },
-    {
-      "number": 353796,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 353668,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed logs. This matches https://github.com/microsoft/vscode/issues/353668, which tracks GitHub Environment connections becoming read-only while host-local chats still work. Please retain this report's macOS/iPhone coverage, enterprise-managed account confirmations, passive-lane logs, and the Windows participant's corrected 1.149.1 version in that investigation; the administrator-policy and connected-client questions above remain unresolved.",
-      "reviewedAt": "2026-12-16T18:59:45.902Z",
-      "contentHash": "620a12b9ee387dbcc41abf582bbefbe5dee55ad4b0c8bfba3e878184ac963ae1",
-      "verifiedAt": "2026-12-16T19:54:12.759Z",
-      "confidence": 0.94,
-      "assignees": [
-        "chrmarti"
       ]
     },
     {
@@ -509,22 +494,6 @@
       ]
     },
     {
-      "number": 350538,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 341326,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. The same subscription-login rejection is tracked in https://github.com/microsoft/vscode/issues/341326, including Linux/Claude Team confirmations. Your Debian 13 reproduction and the voice-dictation consequence add useful context to that thread. Maintainer clarification in https://github.com/microsoft/vscode/issues/333738#issuecomment-5737308066 explains why subscription login is currently excluded; recognizing it is not merely an account-check correction.",
-      "reviewedAt": "2026-11-26T18:20:07.706Z",
-      "contentHash": "797b0f8710e406a9c86dc17358c58b6a0141d7303cf3a70889f00c8b42c8a6ea",
-      "verifiedAt": "2026-11-26T18:58:32.565Z",
-      "confidence": 0.96,
-      "assignees": [
-        "TylerLeonhardt"
-      ]
-    },
-    {
       "number": 350303,
       "lane": "duplicate",
       "evidence": {
@@ -882,22 +851,6 @@
       ]
     },
     {
-      "number": 332166,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 326268,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the context. https://github.com/microsoft/vscode/issues/326268 already tracks retaining chats after project moves or renames, importing into another workspace, and continuing across machines. Consolidating there also preserves this report's suggestions for a supported move command, stable project identity, and orphaned-session relinking. The December 14 export/import workaround is useful, but continuation against the new folder still needs verification.",
-      "reviewedAt": "2026-12-16T19:21:09.059Z",
-      "contentHash": "485c12c07b87eff971a697f501f2f06b56b0752af385180fbb705f34d075ccbb",
-      "verifiedAt": "2026-12-16T19:53:03.705Z",
-      "confidence": 0.91,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 329257,
       "lane": "implemented",
       "evidence": {
@@ -991,6 +944,22 @@
       "contentHash": "a2107a22497ba43a9e5271a3bf8b386e5ba6621d4bd9bf19d6b1c175cdab4fa9",
       "verifiedAt": "2026-12-11T02:03:05.045Z",
       "confidence": 0.94,
+      "assignees": [
+        "Yoyokrazy"
+      ]
+    },
+    {
+      "number": 236416,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 236291,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction and recent update. This matches https://github.com/microsoft/vscode/issues/236291, which already tracks newly added cells showing incomplete or wrong-cell-type toolbars until focus changes. Please retain this report's Linux confirmation on 1.144.0, the workaround requiring another code cell, and the additional run/debug and Restart observations in that investigation.",
+      "reviewedAt": "2026-11-12T19:53:19.529Z",
+      "contentHash": "2fd256cc7aaf0c7d751ba27929be9542ef5c3a008af517c416695c748a0aa849",
+      "verifiedAt": "2026-11-12T19:58:08.434Z",
+      "confidence": 0.96,
       "assignees": [
         "Yoyokrazy"
       ]

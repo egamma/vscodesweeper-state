@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-16T21:13:06.238Z",
+  "generatedAt": "2026-12-17T09:18:40.287Z",
   "skipped": {
-    "already-asked": 273,
-    "assigned": 655,
-    "closed": 1237,
-    "closed-live": 1,
+    "already-asked": 275,
+    "assigned": 613,
+    "closed": 1293,
+    "dismissed": 1,
     "milestone": 41,
     "reopened": 6,
-    "too-young": 1,
-    "updated-since-review": 1,
-    "verdict-refuted": 235,
-    "verdict-unverifiable": 73
+    "updated-since-review": 3,
+    "verdict-refuted": 225,
+    "verdict-unverifiable": 68
   },
   "policy": {
     "label": "info-needed",
@@ -638,18 +637,6 @@
       "assignees": []
     },
     {
-      "number": 352369,
-      "comment": "Thanks for the report. Which agent/provider were you using, and was the session working in a local folder or a worktree? Please share a minimal Markdown example and the sequence of agent edits that leaves Session Changes out of sync, including whether the agent used an editing tool or a terminal command. The restart behavior and recovery after another edit are helpful clues.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-15T04:54:27.736Z",
-      "verifiedAt": "2026-12-15T05:22:53.066Z",
-      "contentHash": "913ae9efd6c9efc6ec69d04d370a55c47d465d58ae10cba54611c846c8a892de",
-      "itemCreatedAt": "2026-12-07T14:10:21Z",
-      "itemUpdatedAt": "2026-12-14T21:32:41Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
       "number": 351075,
       "comment": "Thanks for the report. Could you share which agent/session type you selected, whether its worktree is in WSL, and a screenshot showing the session and Changes view when the button is missing? Please also include the worktree's `git status -sb`, whether its remote is on GitHub, and whether that branch already has a PR; redact private details. These determine which publishing actions should appear. Please try the same steps on the latest build as well.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-16T03:53:33.008Z",
@@ -657,18 +644,6 @@
       "contentHash": "e2e663affe92ac256bacc66da553ff12a96a964709e12baafb8bdeb145221cac",
       "itemCreatedAt": "2026-11-29T21:43:25Z",
       "itemUpdatedAt": "2026-12-15T08:37:15Z",
-      "assignees": [
-        "lszomoru"
-      ]
-    },
-    {
-      "number": 351217,
-      "comment": "Thanks for the report. Could you share the selected agent and model, the exact push request and refusal replies, and the enabled tools and approval mode? A sanitized transcript showing the preceding Git tool calls would help distinguish a capability-reporting error from a session restriction; please remove credentials and private repository details. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-16T03:53:15.545Z",
-      "verifiedAt": "2026-12-16T04:31:01.257Z",
-      "contentHash": "0a292f9b6f47cb03d0062ea65f48ed435dd268e2ac979389a0ca1c8535bc7352",
-      "itemCreatedAt": "2026-11-30T14:54:25Z",
-      "itemUpdatedAt": "2026-12-15T08:37:40Z",
       "assignees": [
         "lszomoru"
       ]
