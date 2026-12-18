@@ -1,27 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-18T11:31:33.024Z",
+  "generatedAt": "2026-12-18T12:06:07.833Z",
   "skipped": {
-    "canonical-closed": 4,
     "canonical-is-candidate": 5,
-    "canonical-kind": 14,
+    "canonical-kind": 12,
     "canonical-less-tracked": 14,
     "canonical-meta-quiet": 1,
-    "closed": 2721,
+    "closed": 2775,
     "cross-repo-canonical": 1,
-    "dismissed": 13,
-    "dismissed-pending": 3,
+    "dismissed": 14,
     "fix-predates-issue": 1,
     "opted-out": 5,
-    "out-of-lane": 229,
-    "release-too-fresh": 3,
+    "out-of-lane": 202,
+    "release-too-fresh": 2,
     "reopened": 11,
     "reporter-commented-after-fix": 6,
-    "unreleased": 6,
-    "updated-since-review": 9,
-    "verdict-refuted": 197,
-    "verdict-unverifiable": 67
+    "unreleased": 5,
+    "updated-since-review": 8,
+    "verdict-refuted": 184,
+    "verdict-unverifiable": 65
   },
   "policy": {
     "lanes": [
