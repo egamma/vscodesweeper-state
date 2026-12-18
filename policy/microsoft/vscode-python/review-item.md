@@ -3,7 +3,7 @@
 > publish. This file is a generated artifact: do not edit it here.
 > Policy hash `e642e73fb524432c` — every verdict record carries the hash of the
 > policy that produced it, so a record bearing this hash was judged by
-> exactly this text. Published 2026-12-18 16:17 UTC.
+> exactly this text. Published 2026-12-18 17:02 UTC.
 
 ---
 
