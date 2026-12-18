@@ -1,25 +1,23 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-18T12:06:07.833Z",
+  "generatedAt": "2026-12-18T16:17:20.712Z",
   "skipped": {
-    "canonical-is-candidate": 5,
-    "canonical-kind": 12,
-    "canonical-less-tracked": 14,
+    "canonical-is-candidate": 4,
+    "canonical-kind": 8,
+    "canonical-less-tracked": 9,
     "canonical-meta-quiet": 1,
-    "closed": 2775,
-    "cross-repo-canonical": 1,
+    "closed": 2793,
     "dismissed": 14,
-    "fix-predates-issue": 1,
     "opted-out": 5,
-    "out-of-lane": 202,
+    "out-of-lane": 199,
     "release-too-fresh": 2,
-    "reopened": 11,
-    "reporter-commented-after-fix": 6,
-    "unreleased": 5,
-    "updated-since-review": 8,
+    "reopened": 10,
+    "reporter-commented-after-fix": 5,
+    "unreleased": 4,
+    "updated-since-review": 10,
     "verdict-refuted": 184,
-    "verdict-unverifiable": 65
+    "verdict-unverifiable": 64
   },
   "policy": {
     "lanes": [
@@ -33,6 +31,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 354200,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 296414,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Personal skill-folder synchronization is already tracked in https://github.com/microsoft/vscode/issues/296414. Consolidating there, including your requirements to sync SKILL.md and supporting files, make syncing opt-in, allow individual exclusions, handle conflicts, and review synced skills before use.",
+      "reviewedAt": "2026-12-18T15:01:06.713Z",
+      "contentHash": "8200b27f5e627d8127a2db37f38bd33a56bec92187940d38765a69a779e70f34",
+      "verifiedAt": "2026-12-18T16:02:02.939Z",
+      "confidence": 0.96,
+      "assignees": [
+        "aeschli"
+      ]
+    },
     {
       "number": 354029,
       "lane": "duplicate",
@@ -79,6 +93,22 @@
       "confidence": 0.96,
       "assignees": [
         "vritant24"
+      ]
+    },
+    {
+      "number": 353983,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 326838,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. This is covered by https://github.com/microsoft/vscode/issues/326838, which requests path-based exclusions from Chat's changed files and review workflow. This report adds useful requirements: matching `/tmp/**` and other non-workspace scratch paths, preserving agent writes, and suppressing inline Keep/Undo highlighting for excluded files.",
+      "reviewedAt": "2026-12-18T15:08:47.931Z",
+      "contentHash": "35d49a4d8c6249d236918936d28d08b9256e3d2af41f3b21e779337223f8e399",
+      "verifiedAt": "2026-12-18T16:01:47.524Z",
+      "confidence": 0.92,
+      "assignees": [
+        "lszomoru"
       ]
     },
     {
@@ -258,18 +288,36 @@
       ]
     },
     {
-      "number": 352549,
+      "number": 352582,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 253136,
-        "kind": "meta"
+        "canonical": 348895,
+        "kind": "peer"
       },
-      "comment": "Thanks for the report. We're tracking this failed-request scenario in https://github.com/microsoft/vscode/issues/253136. This report adds an HTTP 400 `model_not_supported` response on Windows with VS Code 1.102.3 and Copilot Chat 0.29.1. The tracking issue includes troubleshooting steps; if the failure persists, please share the selected model and relevant Copilot Chat output logs there, removing sensitive information.",
-      "reviewedAt": "2026-12-08T20:15:54.982Z",
-      "contentHash": "385766f85d95249d2895e0f003a9afea35a2f122fbac1ffbff6bee5d9a6ba403",
-      "verifiedAt": "2026-12-08T20:49:40.089Z",
-      "confidence": 0.97,
-      "assignees": []
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/348895: loading a Copilot CLI session fails on the unknown event type `session.auto_mode_resolved`. This report additionally confirms the failure on linux-x64 with VS Code 1.113.0 and Chat Extension 0.42.3.",
+      "reviewedAt": "2026-12-18T16:04:48.426Z",
+      "contentHash": "0c7da58a9ca2b65763c871ed9db6f7994d9b291f239c24b919e70c5cbfd8e7c3",
+      "verifiedAt": "2026-12-18T16:08:31.464Z",
+      "confidence": 0.95,
+      "assignees": [
+        "anthonykim1"
+      ]
+    },
+    {
+      "number": 352310,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348895,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/348895: loading a Copilot CLI chat fails because `session.auto_mode_resolved` is rejected. This report additionally confirms the error on Windows with VS Code 1.116.0 and Chat 0.44.0, at journal line 5.",
+      "reviewedAt": "2026-12-18T16:04:49.038Z",
+      "contentHash": "0226d75f7a391ca6f7e97b06e1a9f9bb411769a3a9ddeb335fb4aa7f83227f01",
+      "verifiedAt": "2026-12-18T16:08:31.520Z",
+      "confidence": 0.96,
+      "assignees": [
+        "anthonykim1"
+      ]
     },
     {
       "number": 352302,
@@ -526,6 +574,22 @@
       ]
     },
     {
+      "number": 350372,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349436,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same Welcome-screen blue border is tracked in https://github.com/microsoft/vscode/issues/349436. Please retain the comparison with ordinary editors there, including whether the border changes with keyboard focus; any resolution should preserve appropriate keyboard focus indicators.",
+      "reviewedAt": "2026-12-18T15:12:50.991Z",
+      "contentHash": "07758dd1b5ae8dfdb1d40744e3f5e1424fa3aeaf27c6962276257e972321611e",
+      "verifiedAt": "2026-12-18T16:01:40.255Z",
+      "confidence": 0.88,
+      "assignees": [
+        "mrleemurray"
+      ]
+    },
+    {
       "number": 350303,
       "lane": "duplicate",
       "evidence": {
@@ -542,20 +606,6 @@
       ]
     },
     {
-      "number": 350114,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 349895,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/349895: Agent Host OAuth discovery fails with ERR_SSL_CLIENT_AUTH_CERT_NEEDED, while authenticating through Local first allows the server to work. This report adds another affected server behind Zscaler, persistence across restarts that still requires Local initialization, and confirmation that changing the Copilot fetcher does not resolve it.",
-      "reviewedAt": "2026-11-24T19:34:44.011Z",
-      "contentHash": "30419ab92f53d0d6a449e0a4c9b45da180c823daba481f0c82e4d1b3dc44e408",
-      "verifiedAt": "2026-11-24T20:18:41.803Z",
-      "confidence": 0.94,
-      "assignees": []
-    },
-    {
       "number": 349644,
       "lane": "duplicate",
       "evidence": {
@@ -570,6 +620,20 @@
       "assignees": [
         "TylerLeonhardt"
       ]
+    },
+    {
+      "number": 349507,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 295322,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. Image paste in follow-up answers is already requested in https://github.com/microsoft/vscode/issues/295322. This report adds a concrete Windows example where pasting a screenshot into the Answer field inserts image.png rather than an image attachment.",
+      "reviewedAt": "2026-12-18T15:13:38.056Z",
+      "contentHash": "4dcbb12c8c918b12a92470478ec92ba12b8b086106dcbe0ba4f8749b491f945b",
+      "verifiedAt": "2026-12-18T16:01:26.683Z",
+      "confidence": 0.94,
+      "assignees": []
     },
     {
       "number": 349504,
@@ -618,6 +682,23 @@
       "confidence": 0.95,
       "assignees": [
         "Yoyokrazy"
+      ]
+    },
+    {
+      "number": 347583,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "c37c86bfa1cdf13745aef68f67ed272705ac84c2",
+        "fixedRelease": "1.148.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/c37c86bfa1cdf13745aef68f67ed272705ac84c2"
+      },
+      "comment": "Thanks for the request. This was implemented in https://github.com/microsoft/vscode/commit/c37c86bfa1cdf13745aef68f67ed272705ac84c2: the Agents window has a compact application menu, including Help, at the start of its title bar on Windows and Linux. Enable `sessions.showApplicationMenu` with `window.titleBarStyle` set to `custom` to show it. The fix shipped in 1.148.0.",
+      "reviewedAt": "2026-12-18T15:26:00.777Z",
+      "contentHash": "9b0c72fc7df92939a9e9dcf0a7e8862292b2d56a7e073230a8ca84c1de90a9a2",
+      "verifiedAt": "2026-12-18T16:01:37.873Z",
+      "confidence": 0.96,
+      "assignees": [
+        "benibenj"
       ]
     },
     {
@@ -784,6 +865,22 @@
       ]
     },
     {
+      "number": 332780,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 203288,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Choosing the default secondary-sidebar view is covered by https://github.com/microsoft/vscode/issues/203288. This includes your case of keeping multiple views available while choosing which opens first; `workbench.secondarySideBar.defaultVisibility` only controls visibility, not that choice.",
+      "reviewedAt": "2026-12-18T15:27:00.260Z",
+      "contentHash": "069ad6200ddddde67d651a7eaccedc1a199a94eb0579fcccb3382800257cae8d",
+      "verifiedAt": "2026-12-18T16:01:07.203Z",
+      "confidence": 0.97,
+      "assignees": [
+        "benibenj"
+      ]
+    },
+    {
       "number": 329257,
       "lane": "implemented",
       "evidence": {
@@ -798,6 +895,23 @@
       "confidence": 0.93,
       "assignees": [
         "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 328839,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "494b970d27b2407ddb018aa3fa4ceb3f5d08478d",
+        "fixedRelease": "1.137.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/494b970d27b2407ddb018aa3fa4ceb3f5d08478d"
+      },
+      "comment": "Thanks for the report. Fixed in https://github.com/microsoft/vscode/commit/494b970d27b2407ddb018aa3fa4ceb3f5d08478d: the workflow fetches 150 commits and, if the common ancestor is still unavailable, warns and skips screenshot comparison instead of failing the job. The fix shipped in 1.137.0.",
+      "reviewedAt": "2026-12-18T15:22:50.820Z",
+      "contentHash": "46508aeb642381436076489af1df4fdbcea427095545ece877c557576dd2569a",
+      "verifiedAt": "2026-12-18T16:01:13.594Z",
+      "confidence": 0.96,
+      "assignees": [
+        "hediet"
       ]
     },
     {
@@ -900,6 +1014,23 @@
       ]
     },
     {
+      "number": 288259,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "b8d3949c099aa431b6e07ed60cd50e2307db854a",
+        "fixedRelease": "1.149.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/b8d3949c099aa431b6e07ed60cd50e2307db854a"
+      },
+      "comment": "Thanks for the report. The special hiding of Copilot-created worktrees was removed in https://github.com/microsoft/vscode/commit/b8d3949c099aa431b6e07ed60cd50e2307db854a, allowing opened worktrees to appear under their main repository in Source Control. Enable `git.detectWorktrees` if you also want automatic worktree discovery. The fix shipped in 1.149.0.",
+      "reviewedAt": "2026-12-18T15:21:21.807Z",
+      "contentHash": "878da4311cb21dcf339a763aa06f26bb09f7f5f06d447a1571557495403198d0",
+      "verifiedAt": "2026-12-18T16:00:38.093Z",
+      "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
       "number": 236416,
       "lane": "duplicate",
       "evidence": {
@@ -963,23 +1094,6 @@
       "confidence": 0.93,
       "assignees": [
         "lszomoru"
-      ]
-    },
-    {
-      "number": 90900,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "fb8bf974856c730b014a5acbfacf1d7783509791",
-        "fixedRelease": "1.79.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/fb8bf974856c730b014a5acbfacf1d7783509791"
-      },
-      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/fb8bf974856c730b014a5acbfacf1d7783509791: relative extension icons no longer trigger the HTTPS-repository warning. The fix shipped in 1.79.0.",
-      "reviewedAt": "2026-12-17T15:34:00.303Z",
-      "contentHash": "0b566e815f80a99f29b687c18dc60bbe3ef99b98336cba171dd58a17cc9803a4",
-      "verifiedAt": "2026-12-17T16:10:30.679Z",
-      "confidence": 0.98,
-      "assignees": [
-        "chrmarti"
       ]
     }
   ]

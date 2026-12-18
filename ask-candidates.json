@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-18T12:06:09.520Z",
+  "generatedAt": "2026-12-18T16:17:22.303Z",
   "skipped": {
     "already-asked": 235,
-    "assigned": 536,
-    "closed": 1448,
+    "assigned": 535,
+    "closed": 1449,
     "milestone": 40,
-    "reopened": 5,
-    "updated-since-review": 8,
+    "reopened": 4,
+    "too-young": 3,
+    "updated-since-review": 56,
     "verdict-refuted": 207,
     "verdict-unverifiable": 64
   },
@@ -24,16 +25,6 @@
   },
   "candidates": [
     {
-      "number": 353346,
-      "comment": "Thanks for the report. I'm sorry you lost your work. Please describe the actions immediately before the files changed, including the Copilot mode/model, the relevant prompts, and any tool or terminal output. Were existing files deleted, overwritten with empty contents, or were expected files never created? Please share only sanitized excerpts without private code or credentials, in English if possible; do not repeat destructive actions on your original project. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-12T23:55:31.527Z",
-      "verifiedAt": "2026-12-13T00:19:07.797Z",
-      "contentHash": "f065aad4c03d1defe4095d26694b0af68c012bebbcc977249b31ce7395442a37",
-      "itemCreatedAt": "2026-12-12T15:13:07Z",
-      "itemUpdatedAt": "2026-12-12T15:13:40Z",
-      "assignees": []
-    },
-    {
       "number": 353355,
       "comment": "Thanks for raising your concern. Which VS Code feature or published code are you referring to, and what specifically did you observe? Please provide public links or a non-confidential example; do not post private source code or sensitive information. Issues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-12T23:55:37.963Z",
@@ -41,36 +32,6 @@
       "contentHash": "4042f3c6753401c48ea3f899cf79c3b67e7713d29520d512ea87f63f161f82ae",
       "itemCreatedAt": "2026-12-12T18:26:30Z",
       "itemUpdatedAt": "2026-12-12T18:26:30Z",
-      "assignees": []
-    },
-    {
-      "number": 353361,
-      "comment": "Thanks for the report. Please provide the description in English, explain where `MandatoryBPS` is defined, and include the prompt, a minimal dashboard example, and the expected versus actual changes.",
-      "reviewedAt": "2026-12-12T23:55:35.056Z",
-      "verifiedAt": "2026-12-13T00:19:17.225Z",
-      "contentHash": "793fb6f30a3ef2b1fd9df5e81f80ccee7e5eea2f14e700c01157e960c8b9dd5e",
-      "itemCreatedAt": "2026-12-12T22:39:37Z",
-      "itemUpdatedAt": "2026-12-12T22:39:37Z",
-      "assignees": []
-    },
-    {
-      "number": 353932,
-      "comment": "Thanks for the report. Please share a minimal, sanitized example containing the exact earlier scheduling preference, the later edit request, and the agent's refusal and final response. Please also include your VS Code/Copilot versions, selected model, agent and permission mode, and whether the preference was saved in memory or an instructions file; this will help distinguish an agent response from a tool-permission denial. Please omit credentials and private repository content.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-17T15:15:37.998Z",
-      "verifiedAt": "2026-12-17T16:12:29.992Z",
-      "contentHash": "b6bcf386936e7ddb2b9ac3c0f301700c56b7aa154f8b0fdc4a9b5e81e71d8e59",
-      "itemCreatedAt": "2026-12-16T23:00:04Z",
-      "itemUpdatedAt": "2026-12-16T23:00:04Z",
-      "assignees": []
-    },
-    {
-      "number": 188507,
-      "comment": "Thanks for the report. Please provide a minimal code sample, the exact command or button you use to run it, the expected output, and whether you are looking in the Terminal, Output panel (including the selected channel), or Debug Console. Please also check on the latest VS Code and tell us whether the same program produces output when run directly in an external terminal.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T14:54:13.834Z",
-      "verifiedAt": "2026-11-13T17:39:48.759Z",
-      "contentHash": "c2ccec3be20c9f925e5a4c980ecc299207176ee277e4476fe090b330b0120b14",
-      "itemCreatedAt": "2023-07-21T15:14:29Z",
-      "itemUpdatedAt": "2023-07-21T15:14:29Z",
       "assignees": []
     },
     {
@@ -106,156 +67,6 @@
       "assignees": []
     },
     {
-      "number": 323727,
-      "comment": "Thanks for the report. Which command or setting did you use to turn the helper off, and was it applied in User or Workspace settings? Please share a short HTML example and the typing steps that still trigger it, plus a screenshot or recording showing whether it is ghost-text completion, a next-edit suggestion, a suggestion popup, or automatic tag editing.\n\nFor reference, `github.copilot.enable` controls automatic Copilot completions by language, `github.copilot.nextEditSuggestions.enabled` controls next-edit suggestions, and `chat.disableAIFeatures` disables built-in Copilot features altogether. Please include the effective values of these settings and whether the same behavior occurs in the latest VS Code. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T21:45:15.073Z",
-      "verifiedAt": "2026-11-13T18:16:42.908Z",
-      "contentHash": "19690d229c148e9e71cf15d582bfcf2e092b7142c7266b00feb1a451f1cf9242",
-      "itemCreatedAt": "2026-06-30T14:11:10Z",
-      "itemUpdatedAt": "2026-06-30T14:13:06Z",
-      "assignees": []
-    },
-    {
-      "number": 329434,
-      "comment": "Thanks for the report. Could you describe what went wrong with `int sum = 0;`, what you expected instead, and the steps that produced the suggestion? Please include a minimal surrounding code sample with the cursor position and your language mode, and let us know whether it still happens on the latest VS Code version.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T21:52:38.381Z",
-      "verifiedAt": "2026-11-13T18:20:51.883Z",
-      "contentHash": "e04da572f22b8a03aff497700a2890b10e3b1f4895b6b5129e350f435e64a001",
-      "itemCreatedAt": "2026-08-06T15:33:00Z",
-      "itemUpdatedAt": "2026-08-06T15:33:00Z",
-      "assignees": []
-    },
-    {
-      "number": 329445,
-      "comment": "Thanks for the report. Which tools or views disappeared, and which destination did you select under Move To? Please include the exact steps and a screenshot of the window after the move, and let us know whether those steps still cause the problem on the latest VS Code version.\n\nYou can try View: Reset View Locations from the Command Palette to restore the default view locations. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T21:52:41.355Z",
-      "verifiedAt": "2026-11-13T18:20:59.100Z",
-      "contentHash": "6f563fa63e385b609595125808a5ae051c98d09ddff3f6be20b2b0b81c9a31cf",
-      "itemCreatedAt": "2026-08-06T15:48:51Z",
-      "itemUpdatedAt": "2026-08-06T15:48:51Z",
-      "assignees": []
-    },
-    {
-      "number": 281953,
-      "comment": "Thanks for the report. Please share the exact prompt and response, whether you used Ask, Edit, or Agent mode, and any preceding conversation or workspace context that influenced the answer. If tools ran, please include their relevant output, with sensitive information removed. Please also retry in a fresh conversation on the latest VS Code build and include the selected model and Copilot version. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:19:01.829Z",
-      "verifiedAt": "2026-11-13T17:47:37.359Z",
-      "contentHash": "754c0bbd418c0dbbabef76b33de2e267e2f39d606e75bd68c86754754f06fbba",
-      "itemCreatedAt": "2025-12-08T13:08:45Z",
-      "itemUpdatedAt": "2026-09-03T21:42:10Z",
-      "assignees": []
-    },
-    {
-      "number": 286536,
-      "comment": "Thanks for the report. Could you try the latest VS Code and Remote-SSH versions and provide the names of the remote extensions that fail, what you see when they fail, and one specific folder-browsing operation with its approximate delay? Please also include the Remote-SSH output and the remote server and remote extension host logs from the affected session, with credentials and private connection details removed.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:24:34.024Z",
-      "verifiedAt": "2026-11-13T17:49:00.470Z",
-      "contentHash": "2be352fa68f350ea5b73967839f38b6d19421e5e7da9d3a463b58932b991261b",
-      "itemCreatedAt": "2026-01-08T13:24:13Z",
-      "itemUpdatedAt": "2026-09-03T21:53:37Z",
-      "assignees": []
-    },
-    {
-      "number": 296289,
-      "comment": "Thanks for the report. Could you share the exact steps, the source agent and handoff target (another local custom agent, Background/Copilot CLI, or Cloud), and the relevant `handoffs` definition if you use a custom agent? Please include an example of context the receiving agent loses and clarify whether the original conversation is missing from chat history or only disappears from the current panel. The follow-up shows a summary being passed to Copilot CLI, which does not establish that the original history was deleted. Please include your current VS Code and Copilot versions when retrying these steps. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T08:56:41.710Z",
-      "verifiedAt": "2026-11-13T17:56:33.898Z",
-      "contentHash": "b31ecc60e0d015a010eadaa7b117a2bbb50fffd924fa2680560666fb8c2385cc",
-      "itemCreatedAt": "2026-02-19T14:28:23Z",
-      "itemUpdatedAt": "2026-09-03T22:21:40Z",
-      "assignees": []
-    },
-    {
-      "number": 296749,
-      "comment": "Thanks for the report. Please share the exact steps you use to reopen the conversation, whether it still appears in the sessions list, and what happens when you select it—for example, an error message, a blank chat, or nothing. Please also say whether this was a local or background-agent session, check whether it still happens on the latest VS Code, and include any error logged at the time of reopening, with private information removed.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:39:52.389Z",
-      "verifiedAt": "2026-11-13T17:56:53.055Z",
-      "contentHash": "2f776f300ad4ba1290058b258c310016fbf8d3de25b5577542f8b185c8e02ddd",
-      "itemCreatedAt": "2026-02-21T19:55:24Z",
-      "itemUpdatedAt": "2026-09-03T22:22:34Z",
-      "assignees": []
-    },
-    {
-      "number": 296929,
-      "comment": "Thanks for the report. What stops responding: the whole VS Code window, the SSH connection, or a particular extension or command? Please provide the extension's name and identifier, the steps that trigger the problem, what you expected and what happened, and relevant Output logs with sensitive details removed. Please also include whether those steps still fail on the latest VS Code version.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:40:13.032Z",
-      "verifiedAt": "2026-11-13T17:57:10.556Z",
-      "contentHash": "ff46ae2261f84ff2627589ab0696c4951f43e35c62aad1e1eed89e1092e1f461",
-      "itemCreatedAt": "2026-02-23T08:43:22Z",
-      "itemUpdatedAt": "2026-09-03T22:23:27Z",
-      "assignees": []
-    },
-    {
-      "number": 302120,
-      "comment": "Thanks for the report. If this still happens on the current version, please share the steps and development-container configuration needed to reproduce it, the Codespace creation/startup logs around the remote-server failure, and whether it affects only this Codespace or also a newly created one. Please remove secrets from any logs or configuration you share.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:47:44.639Z",
-      "verifiedAt": "2026-11-13T18:01:17.892Z",
-      "contentHash": "bcac94f3487674b93e595e0316d0dbaaeb2a6cdcaf2bcdf35a043065cb2b9b71",
-      "itemCreatedAt": "2026-03-16T14:49:15Z",
-      "itemUpdatedAt": "2026-09-03T22:33:53Z",
-      "assignees": []
-    },
-    {
-      "number": 307586,
-      "comment": "Thanks for the report. Please retry on the latest VS Code and Copilot versions and share the selected model and chat mode, a prompt or sequence of steps that triggers this, how long “Preparing” lasts, and whether a response eventually arrives. Please also say whether it happens in a local window or only over SSH, and include the relevant Copilot logs around an affected request with sensitive information removed.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T22:51:18.070Z",
-      "verifiedAt": "2026-11-13T18:05:31.844Z",
-      "contentHash": "56e3f36c9c7dc52e4c83f2300f6160fbaa19a995c3e24547272e9dec70c8db38",
-      "itemCreatedAt": "2026-04-03T06:50:28Z",
-      "itemUpdatedAt": "2026-09-03T22:37:21Z",
-      "assignees": []
-    },
-    {
-      "number": 317768,
-      "comment": "Thanks for the report and logs. Could you provide a short recording or the sequence leading up to a failed click on the latest VS Code, including whether the chat already contains messages, a response is still running, or edits are awaiting review? Please also note whether the New Chat command fails at the same time and include any error from the Window log or Developer Tools console when you click; the attached Copilot log does not identify the failed action.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T23:08:51.888Z",
-      "verifiedAt": "2026-11-13T18:12:34.253Z",
-      "contentHash": "6935087cd596c92d80385735373d8e0351a52b0e407338f72882e9aa082ff5a8",
-      "itemCreatedAt": "2026-05-21T12:38:55Z",
-      "itemUpdatedAt": "2026-09-03T22:53:11Z",
-      "assignees": []
-    },
-    {
-      "number": 317963,
-      "comment": "Thanks for the report. Could you describe which project information disappeared, which session type/provider the affected conversations use, and where the missing skills were stored? Please include the steps to create an affected conversation and reopen it after updating, and clarify whether the skill files still exist on disk or are only missing from the Agents window. The description mentions 1.119 → 1.120, while the diagnostics show 1.121.0; please clarify the versions involved and whether this still happens on the latest build.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T23:08:25.067Z",
-      "verifiedAt": "2026-11-13T18:12:47.008Z",
-      "contentHash": "8953d904b6daab60bfb7b7d3a2d3382e33fb9bf18ce4b19fc44559d996dd1591",
-      "itemCreatedAt": "2026-05-22T09:47:47Z",
-      "itemUpdatedAt": "2026-09-03T22:53:47Z",
-      "assignees": []
-    },
-    {
-      "number": 320579,
-      "comment": "Thanks for the report. Which agent interface are you using: VS Code's built-in Chat, the Claude Code extension, or something else? Please include a screenshot showing where the project path appears as '/', the steps or command used to open the project, whether it is a local folder, remote folder, or .code-workspace file, and where you expect the previous conversations to appear. Please also include the result on the latest VS Code version.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T23:32:16.838Z",
-      "verifiedAt": "2026-11-13T18:14:12.350Z",
-      "contentHash": "1764c1e1366f4281296befc272b6db9c352312657ad0e10192f7f72e630dec1e",
-      "itemCreatedAt": "2026-06-09T10:08:05Z",
-      "itemUpdatedAt": "2026-09-03T22:59:48Z",
-      "assignees": []
-    },
-    {
-      "number": 322884,
-      "comment": "Thanks for the report. Could you share the affected session type/provider, whether clicking leaves the previous conversation visible or shows an empty view, and the steps leading up to a session becoming unavailable? Please also include any relevant Chat Output or Developer Tools Console errors captured immediately after a failed click, with sensitive content removed, and your current VS Code version. Please do not delete chat storage while collecting this information.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T23:52:27.395Z",
-      "verifiedAt": "2026-11-13T18:16:11.455Z",
-      "contentHash": "1f420b88cdc3220d09b4d912a228cc980edf832abb68a491d97bff6379e5a6b2",
-      "itemCreatedAt": "2026-06-25T07:33:59Z",
-      "itemUpdatedAt": "2026-09-03T23:03:46Z",
-      "assignees": []
-    },
-    {
-      "number": 326732,
-      "comment": "Thanks for the report. Could you share your VS Code version and operating system, which cloud service or session type you are importing, the command or UI action you used, and the steps leading to the failure? Please include the full error message and any relevant logs with sensitive information removed, and let us know whether it still happens on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-13T00:01:05.100Z",
-      "verifiedAt": "2026-11-13T18:18:51.216Z",
-      "contentHash": "6b5722f747468185b73754482ffd5e8bdbc52181b979568b3549bbdfcb6d6466",
-      "itemCreatedAt": "2026-07-20T22:28:51Z",
-      "itemUpdatedAt": "2026-09-03T23:10:28Z",
-      "assignees": []
-    },
-    {
       "number": 327453,
       "comment": "Thanks for the report. A fork should inherit the conversation up to the fork point, but subsequent messages in the two chats should remain separate. Could you identify the chat surface, selected provider/model, and exact action used to fork, then share a minimal sequence of prompts and responses showing one chat answering a question sent only to the other after the fork? Please also note whether both chats were generating responses simultaneously and whether this still happens on the latest VS Code version. Remove any private content from the examples.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
       "reviewedAt": "2026-10-12T12:57:58.228Z",
@@ -263,46 +74,6 @@
       "contentHash": "8bb5aa2f1cba0164cec5b2c826d9ce36b36a4bedfa380b523fb226067e8f7878",
       "itemCreatedAt": "2026-07-25T08:31:10Z",
       "itemUpdatedAt": "2026-09-03T23:11:41Z",
-      "assignees": []
-    },
-    {
-      "number": 327863,
-      "comment": "Thanks for the report. Could you confirm on the latest VS Code and Remote-SSH versions and provide the exact disconnect steps—Close Remote Connection, closing the window, canceling a connection, or a network interruption? Please include the remote process tree before and after disconnecting, how long the same processes remain, whether any other VS Code sessions are connected to that host, and the Remote-SSH output log for that sequence. Servers and extension hosts can remain available for reconnection, so this will help identify which processes are not being cleaned up as expected.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-13T00:03:17.773Z",
-      "verifiedAt": "2026-11-13T18:19:55.527Z",
-      "contentHash": "a48b3630a1d49a5c0e29d19b0b1d9d39ae1833718f346a68b3bccee0f8b3794e",
-      "itemCreatedAt": "2026-07-28T16:58:18Z",
-      "itemUpdatedAt": "2026-09-03T23:12:18Z",
-      "assignees": []
-    },
-    {
-      "number": 329401,
-      "comment": "Thanks for the report. Could you provide the steps that lead to this problem and the exact status or error shown on the Go extension's details page? Please also say whether Go is installed locally or on the SSH host, whether it works in a local folder without SSH, and whether the SSH connection itself succeeds. If connection or activation fails, include the relevant Remote - SSH or extension-host log excerpt, with sensitive details removed, and note whether the same steps still fail on the latest VS Code.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-13T00:05:27.630Z",
-      "verifiedAt": "2026-11-13T18:20:50.039Z",
-      "contentHash": "0d09a7df82997c07c1f34f951a7e49b5b3dde5d5c9495dcade29cbac8c31affc",
-      "itemCreatedAt": "2026-08-06T12:26:26Z",
-      "itemUpdatedAt": "2026-09-03T23:14:33Z",
-      "assignees": []
-    },
-    {
-      "number": 331613,
-      "comment": "Thanks for the report and for clarifying that WSL, tunnels and Dev Containers are affected too. Could you provide the Main, Window, and local/remote Extension Host logs covering one crash and the subsequent reconnection attempt, plus any crash ID or dump? Please also describe the smallest repeatable sequence after connecting—whether it happens while idle or during a particular action—and which host the logs identify as terminating. If possible, repeat that sequence on the latest stable build with only the required remote extension enabled; the missing socket factory message alone does not identify the cause of the abort.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-12T13:13:48.113Z",
-      "verifiedAt": "2026-11-13T18:22:28.413Z",
-      "contentHash": "1a11a0b15dbf95ac308b9026f0e8c3c38907b4241d86203bc8613fba88528988",
-      "itemCreatedAt": "2026-08-19T08:04:31Z",
-      "itemUpdatedAt": "2026-09-03T23:18:08Z",
-      "assignees": []
-    },
-    {
-      "number": 334012,
-      "comment": "Thanks for the report. Please attach a screenshot showing where the icon is missing, explain what you mean by “remoteTool” (the extension name and identifier, or the command you use), and list the steps to reproduce with the expected and actual result. Please also confirm whether this still happens on the latest VS Code version. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-10-13T00:26:20.209Z",
-      "verifiedAt": "2026-11-13T18:24:35.788Z",
-      "contentHash": "846f7ee8c18898feb50c174236906b3197472463c494acfe4b591adb9150c65a",
-      "itemCreatedAt": "2026-09-02T15:17:15Z",
-      "itemUpdatedAt": "2026-09-14T21:26:28Z",
       "assignees": []
     },
     {
@@ -316,96 +87,6 @@
       "assignees": []
     },
     {
-      "number": 343411,
-      "comment": "Thanks for the report. The screenshot shows substantial memory pressure, but we need more detail to identify where it originates. What workspace, files, terminals, or background tasks were open overnight? If it happens again, please capture Developer: Open Process Explorer while memory is growing, before the system becomes unresponsive, and report whether it also occurs with all extensions disabled (`code --disable-extensions`) on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-04T16:24:29.379Z",
-      "verifiedAt": "2026-11-04T16:43:54.054Z",
-      "contentHash": "d1cb6e4400989621b89e6863865a6cc73fa281b80d2ed2d658bdd8b8e5eec7a6",
-      "itemCreatedAt": "2026-10-22T02:52:51Z",
-      "itemUpdatedAt": "2026-11-02T20:37:37Z",
-      "assignees": []
-    },
-    {
-      "number": 344693,
-      "comment": "Thanks for the report. Could you share a small example task that triggers the crash, the selected agent/model, and whether this happens in the regular Chat view or the separate Agents window? Please also include any crash message and the relevant main/window log entries around the crash, with sensitive content removed, and let us know whether it still occurs on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-10T16:44:41.168Z",
-      "verifiedAt": "2026-11-10T16:54:36.982Z",
-      "contentHash": "6615f91d62baf88d7c2a2f362bca699241634e5b86385983bed0833282de29a0",
-      "itemCreatedAt": "2026-10-28T07:09:05Z",
-      "itemUpdatedAt": "2026-11-09T12:21:15Z",
-      "assignees": []
-    },
-    {
-      "number": 348997,
-      "comment": "Thanks for the report. Please share a small sample showing the code before and after saving, the file's language, and the exact steps that cause the deletion. Include your `editor.formatOnSave` and `editor.codeActionsOnSave` settings, whether a Copilot edit or agent session is active, and whether it still happens on the latest VS Code version with Copilot disabled.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-18T17:14:12.948Z",
-      "verifiedAt": "2026-11-18T17:45:58.893Z",
-      "contentHash": "73641106310664cfcb69f2f95a5e7adb27712de1318b372526f0456ae9ad32d1",
-      "itemCreatedAt": "2026-11-18T07:11:29Z",
-      "itemUpdatedAt": "2026-11-18T13:56:34Z",
-      "assignees": []
-    },
-    {
-      "number": 349384,
-      "comment": "Thanks for the report. Please try the latest stable VS Code and tell us whether you are signing in with GitHub or Microsoft, which command or feature starts sign-in, the steps you follow, and the complete error message. Please also describe whether the browser opens and returns to VS Code, and include relevant authentication Output logs with tokens and personal information removed.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-20T16:58:02.839Z",
-      "verifiedAt": "2026-11-20T17:23:03.475Z",
-      "contentHash": "18cf62b568eefbda1eafee0ebdf47d0a47517b0e0848bfda5266a7ea060e0ee8",
-      "itemCreatedAt": "2026-11-20T06:52:17Z",
-      "itemUpdatedAt": "2026-11-20T06:52:17Z",
-      "assignees": []
-    },
-    {
-      "number": 349393,
-      "comment": "Thanks for the report. `git.scanRepositories` adds paths to the normal scan; it does not restrict scanning to those paths, and `git.autoRepositoryDetection: \"subFolders\"` still scans other subfolders.\n\nCould you provide an approximate folder count and a minimal directory layout showing where the repositories are, your `git.repositoryScanMaxDepth` and `git.repositoryScanIgnoredFolders` values, and the Git Output log covering the failure? Please clarify whether repositories stop appearing, the Git extension stops responding, or a VS Code process actually exits, and include any error shown. Please also confirm the behavior on the latest Insiders build and whether it occurs with third-party extensions disabled while built-in Git remains enabled.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-20T16:58:10.647Z",
-      "verifiedAt": "2026-11-20T17:23:08.302Z",
-      "contentHash": "eba3e466126ce536b12aff3983087ca4c973da5a91ae0f8e623a44a5b80b2a85",
-      "itemCreatedAt": "2026-11-20T08:20:13Z",
-      "itemUpdatedAt": "2026-11-20T08:20:13Z",
-      "assignees": []
-    },
-    {
-      "number": 349422,
-      "comment": "Thanks for the report and the comparison with 1.146. Please provide the HiSpark Studio extension ID and version, the command you use to open the monitor, and screenshots from both VS Code versions using the same profile and configuration. Please also include your terminal.integrated.fontSize, terminal.integrated.fontFamily, and window.zoomLevel settings, and say whether an ordinary integrated terminal has the same problem in 1.147.\n\nIssues labeled info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-20T16:57:05.156Z",
-      "verifiedAt": "2026-11-20T17:23:12.189Z",
-      "contentHash": "0aaea69104ec1fc77b4f129a35c810d07205768f99eec7c886042463242f56b8",
-      "itemCreatedAt": "2026-11-20T11:33:05Z",
-      "itemUpdatedAt": "2026-11-20T11:34:48Z",
-      "assignees": []
-    },
-    {
-      "number": 349445,
-      "comment": "Thanks for the report. You mentioned that Fusion is not in use; could you describe the sequence before the mismatch, including whether this was a new or existing chat, when GPT-6 Luna was selected, and whether Opus appeared on the main response, a subagent, or in the response text? Please also say whether the picker remained on GPT-6 Luna afterward and whether a new chat with a harmless prompt reproduces it. You do not need to share private prompts or full logs.\n\nIssues labeled `info-needed` auto-close after 7 days without a reply.",
-      "reviewedAt": "2026-11-20T16:57:24.853Z",
-      "verifiedAt": "2026-11-20T17:23:18.502Z",
-      "contentHash": "07261c215444328d6c1e37944aabfe7b1367c17983ded94ecc0e52533e0baf6c",
-      "itemCreatedAt": "2026-11-20T14:12:01Z",
-      "itemUpdatedAt": "2026-11-20T14:12:01Z",
-      "assignees": []
-    },
-    {
-      "number": 349446,
-      "comment": "Thanks for the report. Please provide your VS Code version, OS and installation method, which chat surface or mode fails, and the steps that trigger the error. Please also include the complete error text after \"Unable to load your organization's managed settings\" and relevant GitHub Copilot Chat or Agent Host logs, with tokens and sensitive information removed. Does it still occur after reloading the window on the latest build?\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-20T16:57:08.435Z",
-      "verifiedAt": "2026-11-20T17:23:25.784Z",
-      "contentHash": "e96e134fc5d25455a312ab3e26f37da14cceb56ca3cebc086e295d617c4ae018",
-      "itemCreatedAt": "2026-11-20T14:14:32Z",
-      "itemUpdatedAt": "2026-11-20T14:14:32Z",
-      "assignees": []
-    },
-    {
-      "number": 349590,
-      "comment": "Thanks for the report. Do you mean opening a local folder with File > Open Folder, uploading through VS Code in a browser, or transferring a folder to a remote workspace? Please provide the exact steps, what you expected, and what happens instead, including any error message or a screenshot. Please also confirm whether it still happens on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-21T16:03:40.329Z",
-      "verifiedAt": "2026-11-21T16:38:03.068Z",
-      "contentHash": "cf7a8e22e9e2564774d27b15d5a15930c6620d019c25cb5e0d68dba7fcb23b2b",
-      "itemCreatedAt": "2026-11-21T05:39:53Z",
-      "itemUpdatedAt": "2026-11-21T05:39:53Z",
-      "assignees": []
-    },
-    {
       "number": 349614,
       "comment": "Thanks for the report. Please describe what goes wrong, what you expected, and the exact steps to reproduce it. Include your VS Code and OS versions and whether it happens with all extensions disabled on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-11-21T16:02:42.412Z",
@@ -413,46 +94,6 @@
       "contentHash": "6a293626820ecd1356bc03b9db206d41a734e299c18cba57505aa07c73f08828",
       "itemCreatedAt": "2026-11-21T12:13:19Z",
       "itemUpdatedAt": "2026-11-21T12:13:19Z",
-      "assignees": []
-    },
-    {
-      "number": 349623,
-      "comment": "Thanks for the report. The screenshot shows unanswered messages, but we need a few details to investigate: which model and chat mode are selected, how long the request remains pending, and the steps that trigger it. Does it happen in a fresh chat immediately, or only after leaving a conversation idle? Does stopping the request and sending it again help?\n\nPlease include any relevant errors from the GitHub Copilot Chat output channel, removing sensitive information. These details will also help determine whether this matches https://github.com/microsoft/vscode/issues/348540. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-23T10:11:56.388Z",
-      "verifiedAt": "2026-11-23T10:44:38.738Z",
-      "contentHash": "2b3fa7767f5660189054e57625587020798910069c1fe3d82237e883abe931e0",
-      "itemCreatedAt": "2026-11-21T16:52:59Z",
-      "itemUpdatedAt": "2026-11-23T08:32:19Z",
-      "assignees": []
-    },
-    {
-      "number": 349627,
-      "comment": "Thanks for the report. Please provide your OS and Copilot Chat version, whether you are using sidebar chat or the Agents Window, and exact steps with a minimal prompt. Does it stall on the first request in a fresh conversation, or only after a pause, and does cancelling and retrying recover? Please attach Copilot Chat logs for one stalled request, with sensitive information removed.\n\nhttps://github.com/microsoft/vscode/issues/348540 describes a stall after inactivity; these details will help determine whether this is the same issue. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-23T10:10:26.085Z",
-      "verifiedAt": "2026-11-23T10:44:35.448Z",
-      "contentHash": "62ee0a94037612b8a4f5c776152ace812950e73f8473f2b62595381d8cbc9320",
-      "itemCreatedAt": "2026-11-21T20:18:16Z",
-      "itemUpdatedAt": "2026-11-23T08:33:50Z",
-      "assignees": []
-    },
-    {
-      "number": 349624,
-      "comment": "Thanks for the report. Could you describe what you were doing immediately before the failure and whether VS Code exits, the whole window stops responding, or only a chat request stops responding? Please include steps to reproduce, any error dialog text, and logs or a macOS crash report from the same occurrence, with its timestamp. Also let us know whether it happens on the latest build with extensions disabled.\n\nThe linked chat-response issue is not yet a confirmed match. Issues marked `info-needed` auto-close after 7 days without a reply.",
-      "reviewedAt": "2026-11-23T10:10:39.035Z",
-      "verifiedAt": "2026-11-23T10:44:34.524Z",
-      "contentHash": "0bdafd6c55969af7e8c2b65abf74d2e7fa093adffd097243873b5e248a15221e",
-      "itemCreatedAt": "2026-11-21T18:12:01Z",
-      "itemUpdatedAt": "2026-11-23T08:35:11Z",
-      "assignees": []
-    },
-    {
-      "number": 349823,
-      "comment": "Thanks for the report. Could you share a short recording or exact steps showing how you open the earlier prompt for editing and submit it? Please include the chat mode and selected agent/model, whether a response is still running, and whether both the original and edited prompts remain visible afterward. Please also check whether this happens on the latest VS Code build.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-23T20:08:32.506Z",
-      "verifiedAt": "2026-11-23T20:46:47.618Z",
-      "contentHash": "2e8624b9bb02d4e4688669e69933661de6db4afa8bd041d192f02db4c517deab",
-      "itemCreatedAt": "2026-11-23T12:15:12Z",
-      "itemUpdatedAt": "2026-11-23T12:16:35Z",
       "assignees": []
     },
     {
@@ -466,26 +107,6 @@
       "assignees": []
     },
     {
-      "number": 350069,
-      "comment": "Thanks for the report. What exact action triggers this error—sending a chat message, applying an edit, or something else—and which model and mode are selected? Please try the latest VS Code and Copilot versions, then share the steps and the GitHub Copilot/Copilot Chat Output entries around the failure, including any error reason or status code, with credentials and private content removed. Issues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:36:13.668Z",
-      "verifiedAt": "2026-11-24T20:18:22.207Z",
-      "contentHash": "edf85b5ba89cf497075730ffed00f52b151d4a6b507e5ed7138192ad1c6aa68b",
-      "itemCreatedAt": "2026-11-24T06:38:32Z",
-      "itemUpdatedAt": "2026-11-24T06:38:32Z",
-      "assignees": []
-    },
-    {
-      "number": 350070,
-      "comment": "Thanks for the report and screenshots. Explorer shows Outline and Timeline, but the Folders view appears to be missing. Please try **View: Reset View Locations** from the Command Palette; this resets customized view placement. Does the file tree return?\n\nIf not, please provide the exact steps from opening a new window to the missing tree, whether it also happens with a small local folder in a Temporary Profile, and any errors shown in **Developer: Toggle Developer Tools** → Console. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:36:42.989Z",
-      "verifiedAt": "2026-11-24T20:18:27.826Z",
-      "contentHash": "0fe6e10fd0c49c73253299067d2b132c323facecc75fdc18325a8f2986ba49bb",
-      "itemCreatedAt": "2026-11-24T06:41:58Z",
-      "itemUpdatedAt": "2026-11-24T06:42:51Z",
-      "assignees": []
-    },
-    {
       "number": 350102,
       "comment": "Thanks for the report. Which language and feature are affected, and which extension is version 0.35.3? Please provide the exact error message or a screenshot, steps to reproduce, and what you expected to happen, and check whether it still occurs in the latest VS Code version. Issues labeled info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-11-29T17:46:31.591Z",
@@ -493,106 +114,6 @@
       "contentHash": "3a3453fe04c9b167a107f5256617b327e736260882bfdc31cf003fe65c86253c",
       "itemCreatedAt": "2026-11-24T09:45:58Z",
       "itemUpdatedAt": "2026-11-24T10:12:20Z",
-      "assignees": []
-    },
-    {
-      "number": 350196,
-      "comment": "Thanks for the report. Which agent/session type and model are you using, and how are you checking what reaches the model? Please share one minimal instruction file, its exact location relative to the open workspace or home directory, the steps used to start the session, and a sanitized request excerpt showing the omission. Does this happen in a new session created after saving the file?\n\nhttps://github.com/microsoft/vscode/issues/339832 describes a similar problem specifically in Copilot agent-host sessions on macOS; identifying the session type will help determine whether these are the same issue. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:32:09.466Z",
-      "verifiedAt": "2026-11-24T20:18:52.014Z",
-      "contentHash": "23a425a9c11d9f96119213c8577bd1b375b362d5b15f91fb59db4372867b3bdf",
-      "itemCreatedAt": "2026-11-24T16:19:04Z",
-      "itemUpdatedAt": "2026-11-24T16:24:13Z",
-      "assignees": []
-    },
-    {
-      "number": 350218,
-      "comment": "Thanks for the report. Does the entire application quit, does a window show a crash message, or does only the SSH connection disconnect? Please share any error text or exit code, the actions leading up to a crash, and a macOS crash report or VS Code logs from that time, with sensitive details removed. Does it also happen in a local window without an SSH connection?\n\nPlease also check whether it persists on the latest available build. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:31:08.214Z",
-      "verifiedAt": "2026-11-24T20:18:51.554Z",
-      "contentHash": "dba2b73bcdaef284dea2f442375f3269e5f7cec779940f5a0ffddcf8f053ebdb",
-      "itemCreatedAt": "2026-11-24T17:35:54Z",
-      "itemUpdatedAt": "2026-11-24T17:35:54Z",
-      "assignees": []
-    },
-    {
-      "number": 350221,
-      "comment": "Thanks for the report. Please provide your VS Code and OS versions, which feature or agent makes the connection, the exact command or steps that fail, and the full error output. Please also show where local-network access is reported as allowed; if this is an agent session, include its /sandbox output with sensitive information removed. A similar Agents Window report is tracked at https://github.com/microsoft/vscode/issues/349281, but we need these details to establish whether it is the same problem.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:31:13.071Z",
-      "verifiedAt": "2026-11-24T20:18:57.337Z",
-      "contentHash": "5a58d9af2b54387515b56dffb97ea559a70bb125c619678c7b5b7155596bb1e5",
-      "itemCreatedAt": "2026-11-24T18:27:50Z",
-      "itemUpdatedAt": "2026-11-24T18:27:50Z",
-      "assignees": []
-    },
-    {
-      "number": 349754,
-      "comment": "Thanks for the report. Could you share the prompt and steps that triggered the edits, the selected session provider and model, and whether you switched from Agent to Ask within the same conversation? Please include a sanitized Chat Debug transcript showing the file-writing tool calls, if available, and note any additional tools configured for Ask. Review any logs for sensitive content before sharing.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-25T18:46:31.541Z",
-      "verifiedAt": "2026-11-25T19:21:56.659Z",
-      "contentHash": "04dbb2b9e4ed6196dfce8641d04cf0c68dcbf3e14477f3653c8f19151b8f44d8",
-      "itemCreatedAt": "2026-11-23T08:54:02Z",
-      "itemUpdatedAt": "2026-11-24T22:09:11Z",
-      "assignees": []
-    },
-    {
-      "number": 349883,
-      "comment": "Thanks for the report. Please share the steps or a sample prompt that triggers this, whether it happens in a fresh Gemini Carbon conversation or only a long-running one, and whether the turn eventually completes or ends with another error. Please also include the relevant GitHub Copilot Chat output around a failure, including any error and request ID, with sensitive content removed, and confirm whether it still happens on the latest VS Code build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-25T18:44:28.405Z",
-      "verifiedAt": "2026-11-25T19:22:01.093Z",
-      "contentHash": "8614b03031f502f6590601a4de7b15bcd159978c1eb0bd6b95944b8e8feecff5",
-      "itemCreatedAt": "2026-11-23T15:57:22Z",
-      "itemUpdatedAt": "2026-11-24T22:23:18Z",
-      "assignees": []
-    },
-    {
-      "number": 349728,
-      "comment": "Thanks for the report. What is failing to sync—VS Code settings/extensions, Git changes, or something else? Please share the steps that trigger the problem, what you expected, and the exact error or a screenshot. If this is Settings Sync, please include the relevant output from “Settings Sync: Show Log,” removing any sensitive information. Does it still happen on the latest VS Code version?\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-25T18:46:10.302Z",
-      "verifiedAt": "2026-11-25T19:21:45.499Z",
-      "contentHash": "521f3e63aafc17715d2557bf9debeae4fd704342e42b023c6d64d794dfc1648a",
-      "itemCreatedAt": "2026-11-23T02:37:19Z",
-      "itemUpdatedAt": "2026-11-24T22:25:14Z",
-      "assignees": []
-    },
-    {
-      "number": 351459,
-      "comment": "Thanks for the report. How did you identify claude-fable-5 as the model serving the response—response details, session logs, or the assistant's own statement? Please share the steps or actions immediately before the switch, the session's agent/provider, and a screenshot of the picker alongside response details or relevant redacted request diagnostics. Please also say whether compaction or subagent activity occurred and whether you can reproduce this on the latest build.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-02T05:42:55.469Z",
-      "verifiedAt": "2026-12-02T06:18:13.094Z",
-      "contentHash": "8f642cd6cb0e63a9b76947e2ea24f444ed76c1a93869ce29306615aa6d98be27",
-      "itemCreatedAt": "2026-12-01T16:42:45Z",
-      "itemUpdatedAt": "2026-12-01T16:42:45Z",
-      "assignees": []
-    },
-    {
-      "number": 352229,
-      "comment": "Thanks for the report. Could you share a screenshot of the remaining button and its tooltip, the exact steps after clicking it, and whether VS Code restarts? Please also include the version and commit from About before and after the update, and any update error shown. The supplied Insiders build is dated April 23, 2026; these details will help distinguish an update awaiting completion from a stuck indicator.\n\nIssues labeled `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-06T17:01:25.347Z",
-      "verifiedAt": "2026-12-06T17:26:54.757Z",
-      "contentHash": "02e1ef06e8339a0dc6404bc7c4f7f5c2637832149a410d0a3078fc45f64c19ca",
-      "itemCreatedAt": "2026-12-06T09:15:54Z",
-      "itemUpdatedAt": "2026-12-06T10:23:51Z",
-      "assignees": []
-    },
-    {
-      "number": 352234,
-      "comment": "Thanks for the report. Please share your VS Code and macOS versions, what workspace or activity triggers the drain, and whether it also happens while VS Code is idle. Please also capture Developer: Open Process Explorer while the problem is occurring and check whether it persists after restarting with extensions disabled (`code --disable-extensions`). These details will help identify which process needs investigation.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-06T17:00:50.906Z",
-      "verifiedAt": "2026-12-06T17:26:49.915Z",
-      "contentHash": "23fe42f22cb3c61912474d0980c56b3dd78391e0b43a14ebd05e56d3001914ab",
-      "itemCreatedAt": "2026-12-06T11:15:31Z",
-      "itemUpdatedAt": "2026-12-06T13:56:51Z",
-      "assignees": []
-    },
-    {
-      "number": 352979,
-      "comment": "Thanks for the report. Please paste the exact error notification text or attach a screenshot, and provide a small C# example with the steps that trigger it. Does it also happen with installed extensions disabled? If not, please use Help: Start Extension Bisect and share the result.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-11T01:23:58.195Z",
-      "verifiedAt": "2026-12-11T01:58:42.198Z",
-      "contentHash": "128caa7f3cb1d4defdd9e0ec9eaf598af187d4af52e4c55deaf32da1010859ba",
-      "itemCreatedAt": "2026-12-10T16:59:30Z",
-      "itemUpdatedAt": "2026-12-10T17:00:18Z",
       "assignees": []
     },
     {
