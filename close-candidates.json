@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-17T20:16:15.122Z",
+  "generatedAt": "2026-12-18T11:31:33.024Z",
   "skipped": {
-    "canonical-closed": 3,
+    "canonical-closed": 4,
     "canonical-is-candidate": 5,
     "canonical-kind": 14,
-    "canonical-less-tracked": 16,
+    "canonical-less-tracked": 14,
     "canonical-meta-quiet": 1,
-    "closed": 2718,
+    "closed": 2721,
     "cross-repo-canonical": 1,
     "dismissed": 13,
     "dismissed-pending": 3,
@@ -16,7 +16,7 @@
     "opted-out": 5,
     "out-of-lane": 229,
     "release-too-fresh": 3,
-    "reopened": 12,
+    "reopened": 11,
     "reporter-commented-after-fix": 6,
     "unreleased": 6,
     "updated-since-review": 9,
@@ -572,20 +572,6 @@
       "assignees": [
         "TylerLeonhardt"
       ]
-    },
-    {
-      "number": 349599,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 255717,
-        "kind": "peer"
-      },
-      "comment": "Thanks for explaining your iPad workflow. Native iPadOS support is already tracked in https://github.com/microsoft/vscode/issues/255717, including the limitations of local file access and cloud alternatives. Your need for offline project management and live preview without Codespaces usage limits belongs in that discussion; the request remains open in the backlog.",
-      "reviewedAt": "2026-11-22T16:08:57.730Z",
-      "contentHash": "93ca372c662bc4debdeff5772aa7a50f76f3c0da98942b53895cf0cc6aa0ef97",
-      "verifiedAt": "2026-11-22T16:34:03.421Z",
-      "confidence": 0.95,
-      "assignees": []
     },
     {
       "number": 349504,

@@ -6,7 +6,7 @@ _Generated from `src/index-schema.ts` — index schema 2. Do not edit by hand; r
 
 **Envelope.** `{ schema, target, generatedAt, site: { stateRepo, stateBranch }, rows }` — `schema` is the shape version (refuse a major you don't know), `target` the `owner/repo`, `generatedAt` when the index was built, `rows` the records below.
 
-**Rows are sparse.** A key is omitted when it would hold its default: an open issue has no `currentState`, an unassigned one no `owner`, a non-agent-ready one no `agentReadiness`. Always write `(.x // default)` or `.x == null` checks. `labels`, `areas` and `areaLabels` are comma-joined strings, not arrays.
+**Rows are sparse.** A key is omitted when it would hold its default: an open issue has no `currentState`, an unassigned one no `owner`, a non-agent-ready one no `agentReadiness`. Always write `(.x // default)` or `.x == null` checks. `labels`, `areas`, `suggestedAreas` and `areaLabels` are comma-joined strings, not arrays.
 
 | Field | Type | Present | Meaning |
 |---|---|---|---|
@@ -19,6 +19,7 @@ _Generated from `src/index-schema.ts` — index schema 2. Do not edit by hand; r
 | `reviewedAt` | string | always (ISO 8601) | When the sweeper last reviewed the issue. |
 | `labels` | string | when the issue had labels at review time | The issue's labels, COMMA-JOINED into one string (`"bug, terminal, help wanted"`). Split before matching: `(.labels // "") \| split(", ") \| index("terminal")`. |
 | `areas` | string | when the issue carries area labels, in a repo that publishes an area list (`areas: true` in targets.json) | The issue's own area labels, comma-joined like `labels` (`"agents-window, agent-host"`): its labels that are in the repo's area list (`areas-<name>.json` beside the index), as read live when the index was built (the review-time `labels` only where that read did not answer). Use this, not `areaLabels`, to group or filter issues by area. |
+| `suggestedAreas` | string | on an open row whose issue has no area label, once the area suggestion lane has looked at it and named at least one, in a repo that publishes an area list | Up to three area labels the suggestion lane proposes for the issue, best first, comma-joined like `areas` (`"chat-input, chat"`). Each is in the repo's area list. A suggestion a maintainer may add in vscode-tools; the sweeper never applies it. Made from the issue's title and body only, by a lane separate from the review (not the review's `areaLabels`). Dropped from the row once the issue carries an area label. |
 | `areaLabels` | string | when the review suggested area labels | Area labels the review proposed (or found), comma-joined like `labels`. Informational — nothing applies them. |
 | `itemType` | string | always | What kind of item the review judged this to be. Values: `bug`, `feature-request`, `debt`, `polish`, `upstream`, `question`, `under-discussion`. |
 | `triageAction` | string | when NOT `keep-open` (the absent default; route-to-area is folded into keep-open) | What the sweeper proposes. A proposal is never applied by the sweeper itself. Values: `propose-close`, `needs-info`. |

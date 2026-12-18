@@ -1,16 +1,15 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-17T20:16:16.720Z",
+  "generatedAt": "2026-12-18T11:31:34.917Z",
   "skipped": {
     "already-asked": 276,
-    "assigned": 561,
+    "assigned": 548,
     "closed": 1297,
-    "closed-live": 52,
+    "closed-live": 65,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 5,
-    "too-young": 1,
     "updated-since-review": 15,
     "verdict-refuted": 227,
     "verdict-unverifiable": 68
@@ -54,6 +53,16 @@
       "contentHash": "793fb6f30a3ef2b1fd9df5e81f80ccee7e5eea2f14e700c01157e960c8b9dd5e",
       "itemCreatedAt": "2026-12-12T22:39:37Z",
       "itemUpdatedAt": "2026-12-12T22:39:37Z",
+      "assignees": []
+    },
+    {
+      "number": 353932,
+      "comment": "Thanks for the report. Please share a minimal, sanitized example containing the exact earlier scheduling preference, the later edit request, and the agent's refusal and final response. Please also include your VS Code/Copilot versions, selected model, agent and permission mode, and whether the preference was saved in memory or an instructions file; this will help distinguish an agent response from a tool-permission denial. Please omit credentials and private repository content.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-17T15:15:37.998Z",
+      "verifiedAt": "2026-12-17T16:12:29.992Z",
+      "contentHash": "b6bcf386936e7ddb2b9ac3c0f301700c56b7aa154f8b0fdc4a9b5e81e71d8e59",
+      "itemCreatedAt": "2026-12-16T23:00:04Z",
+      "itemUpdatedAt": "2026-12-16T23:00:04Z",
       "assignees": []
     },
     {
