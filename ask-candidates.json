@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-18T17:02:37.352Z",
+  "generatedAt": "2026-12-19T15:13:26.957Z",
   "skipped": {
-    "already-asked": 235,
-    "assigned": 535,
-    "closed": 1449,
-    "milestone": 40,
+    "already-asked": 238,
+    "assigned": 532,
+    "closed": 1455,
+    "dismissed": 1,
+    "milestone": 41,
     "reopened": 4,
-    "too-young": 3,
+    "too-young": 2,
     "updated-since-review": 56,
-    "verdict-refuted": 207,
-    "verdict-unverifiable": 64
+    "verdict-refuted": 204,
+    "verdict-unverifiable": 65
   },
   "policy": {
     "label": "info-needed",

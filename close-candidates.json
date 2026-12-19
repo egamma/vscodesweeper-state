@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-18T17:02:35.735Z",
+  "generatedAt": "2026-12-19T15:13:25.638Z",
   "skipped": {
-    "canonical-is-candidate": 4,
+    "canonical-is-candidate": 6,
     "canonical-kind": 8,
-    "canonical-less-tracked": 9,
+    "canonical-less-tracked": 10,
     "canonical-meta-quiet": 1,
-    "closed": 2793,
+    "closed": 2798,
     "dismissed": 14,
-    "opted-out": 5,
-    "out-of-lane": 199,
+    "opted-out": 4,
+    "out-of-lane": 198,
     "release-too-fresh": 2,
-    "reopened": 10,
+    "reopened": 9,
     "reporter-commented-after-fix": 5,
     "unreleased": 4,
-    "updated-since-review": 10,
-    "verdict-refuted": 184,
+    "updated-since-review": 8,
+    "verdict-refuted": 183,
     "verdict-unverifiable": 64
   },
   "policy": {
@@ -31,6 +31,38 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 354347,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 351738,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the context. https://github.com/microsoft/vscode/issues/351738 already tracks renaming .code-workspace files while preserving the workspace's session and state. Consolidating there should also retain your specific request for a Rename Workspace action on the Explorer workspace name, without leaving a second workspace file.",
+      "reviewedAt": "2026-12-19T14:09:50.348Z",
+      "contentHash": "848a0439231fd81a514cc7db2f5418f1d5f1d578cbafe40950d65d3005afae4f",
+      "verifiedAt": "2026-12-19T15:02:12.626Z",
+      "confidence": 0.94,
+      "assignees": [
+        "sandy081"
+      ]
+    },
+    {
+      "number": 354340,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 125993,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches the webview ServiceWorker registration failure tracked in https://github.com/microsoft/vscode/issues/125993, which also includes macOS reports after updates or extension installation. This report adds Apple M2 ARM64, VS Code 1.151.1 and Claude Code 2.1.353, with restarting macOS, reinstalling the extension and resetting the ServiceWorker cache unsuccessful; Markdown preview worked in a separate isolated environment.",
+      "reviewedAt": "2026-12-19T14:10:54.324Z",
+      "contentHash": "0f93a1ed45657cbe1ae8ed01c81881ae8bcd9eac5ef7cba9328030b70d3e3da9",
+      "verifiedAt": "2026-12-19T15:02:13.841Z",
+      "confidence": 0.9,
+      "assignees": [
+        "deepak1556"
+      ]
+    },
     {
       "number": 354200,
       "lane": "duplicate",
@@ -93,22 +125,6 @@
       "confidence": 0.96,
       "assignees": [
         "vritant24"
-      ]
-    },
-    {
-      "number": 353983,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 326838,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. This is covered by https://github.com/microsoft/vscode/issues/326838, which requests path-based exclusions from Chat's changed files and review workflow. This report adds useful requirements: matching `/tmp/**` and other non-workspace scratch paths, preserving agent writes, and suppressing inline Keep/Undo highlighting for excluded files.",
-      "reviewedAt": "2026-12-18T15:08:47.931Z",
-      "contentHash": "35d49a4d8c6249d236918936d28d08b9256e3d2af41f3b21e779337223f8e399",
-      "verifiedAt": "2026-12-18T16:01:47.524Z",
-      "confidence": 0.92,
-      "assignees": [
-        "lszomoru"
       ]
     },
     {
@@ -932,6 +948,23 @@
       ]
     },
     {
+      "number": 326786,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "d63e5beed9015e023e09320467f81499c4cd7ec2",
+        "fixedRelease": "1.144.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/d63e5beed9015e023e09320467f81499c4cd7ec2"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/d63e5beed9015e023e09320467f81499c4cd7ec2 changed the issue reporter to request macOS screen-capture access when you click Record, before directing you to System Settings, so you should no longer need to add VS Code manually. This addresses the requested setup improvement. The fix shipped in 1.144.0.",
+      "reviewedAt": "2026-12-19T14:23:26.328Z",
+      "contentHash": "9c657aebae23179b1ddf3dd72443aa3e26dd809c72a975b4440e3db1b21c34c0",
+      "verifiedAt": "2026-12-19T15:01:53.647Z",
+      "confidence": 0.87,
+      "assignees": [
+        "Giuspepe"
+      ]
+    },
+    {
       "number": 326082,
       "lane": "duplicate",
       "evidence": {
@@ -960,6 +993,22 @@
       "contentHash": "08cb93c4e05c3c23588317eadf01ca668467b41ac6a4dfb0fe7b3f6a53a8b9e1",
       "verifiedAt": "2026-12-17T16:11:26.493Z",
       "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 320033,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 43809,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and follow-up. This is covered by https://github.com/microsoft/vscode/issues/43809, which tracks GPG passphrase prompting, including WSL signing failures. This report adds a Windows 11/WSL2 Debian case where curses pinentry fails with “Inappropriate ioctl for device,” plus another user's confirmation.",
+      "reviewedAt": "2026-12-19T14:21:28.074Z",
+      "contentHash": "b0f94ddff88381024837ddfa2212efe461ff4a985b4896d30d061ef7bf02042d",
+      "verifiedAt": "2026-12-19T15:01:39.749Z",
+      "confidence": 0.91,
       "assignees": [
         "lszomoru"
       ]
@@ -1044,6 +1093,22 @@
       "confidence": 0.96,
       "assignees": [
         "Yoyokrazy"
+      ]
+    },
+    {
+      "number": 208482,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 304904,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. The same context-menu icon capability is tracked in https://github.com/microsoft/vscode/issues/304904, with an implementation proposal at https://github.com/microsoft/vscode/pull/304906. This thread adds substantial community support, Git-workflow navigation examples, and an opt-in proposal using existing command icons while retaining labels; those details should inform the discussion there. The feature remains under discussion, not completed.",
+      "reviewedAt": "2026-12-19T14:31:14.885Z",
+      "contentHash": "ca73b62564103e1a9da7e53664f459689a88d3c6849d218c3cd4a159128369d9",
+      "verifiedAt": "2026-12-19T15:01:26.382Z",
+      "confidence": 0.92,
+      "assignees": [
+        "sbatten"
       ]
     },
     {
