@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-19T15:13:26.957Z",
+  "generatedAt": "2026-12-20T15:35:33.156Z",
   "skipped": {
-    "already-asked": 238,
-    "assigned": 532,
-    "closed": 1455,
+    "already-asked": 237,
+    "assigned": 535,
+    "closed": 1458,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 4,
     "too-young": 2,
     "updated-since-review": 56,
-    "verdict-refuted": 204,
+    "verdict-refuted": 203,
     "verdict-unverifiable": 65
   },
   "policy": {
@@ -25,16 +25,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 353355,
-      "comment": "Thanks for raising your concern. Which VS Code feature or published code are you referring to, and what specifically did you observe? Please provide public links or a non-confidential example; do not post private source code or sensitive information. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-12T23:55:37.963Z",
-      "verifiedAt": "2026-12-13T00:19:12.456Z",
-      "contentHash": "4042f3c6753401c48ea3f899cf79c3b67e7713d29520d512ea87f63f161f82ae",
-      "itemCreatedAt": "2026-12-12T18:26:30Z",
-      "itemUpdatedAt": "2026-12-12T18:26:30Z",
-      "assignees": []
-    },
     {
       "number": 291599,
       "comment": "Thanks for the report. Could you provide your VS Code and OS versions, confirm that `git.blame.editorDecoration.enabled` is `true`, and describe the command or view used to open the diff? Please also say which side you clicked, whether it compares working-tree changes, staged changes, or commits, and whether blame appears for the same file in a normal editor. If an extension opens the diff, please name it.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
@@ -115,6 +105,16 @@
       "contentHash": "3a3453fe04c9b167a107f5256617b327e736260882bfdc31cf003fe65c86253c",
       "itemCreatedAt": "2026-11-24T09:45:58Z",
       "itemUpdatedAt": "2026-11-24T10:12:20Z",
+      "assignees": []
+    },
+    {
+      "number": 353355,
+      "comment": "Thanks for raising your concern. Which VS Code feature or published code are you referring to, and what specifically did you observe? Please provide public links or a non-confidential example; do not post private source code or sensitive information. Issues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-12T23:55:37.963Z",
+      "verifiedAt": "2026-12-13T00:19:12.456Z",
+      "contentHash": "4042f3c6753401c48ea3f899cf79c3b67e7713d29520d512ea87f63f161f82ae",
+      "itemCreatedAt": "2026-12-12T18:26:30Z",
+      "itemUpdatedAt": "2026-12-12T18:26:30Z",
       "assignees": []
     },
     {

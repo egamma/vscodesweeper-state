@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-19T15:13:25.638Z",
+  "generatedAt": "2026-12-20T15:35:31.593Z",
   "skipped": {
     "canonical-is-candidate": 6,
-    "canonical-kind": 8,
+    "canonical-kind": 9,
     "canonical-less-tracked": 10,
     "canonical-meta-quiet": 1,
-    "closed": 2798,
+    "closed": 2800,
     "dismissed": 14,
     "opted-out": 4,
-    "out-of-lane": 198,
-    "release-too-fresh": 2,
+    "out-of-lane": 199,
+    "release-too-fresh": 3,
     "reopened": 9,
     "reporter-commented-after-fix": 5,
-    "unreleased": 4,
+    "unreleased": 5,
     "updated-since-review": 8,
     "verdict-refuted": 183,
-    "verdict-unverifiable": 64
+    "verdict-unverifiable": 66
   },
   "policy": {
     "lanes": [
@@ -31,6 +31,20 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 354399,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 345470,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This is the same routing defect tracked in https://github.com/microsoft/vscode/issues/345470, with a pending fix at https://github.com/microsoft/vscode/pull/347873. This report adds confirmation in 1.150.0, unchanged code in the 1.151.1 bundle, and a Windows 11 reproduction where window 16 receives a URI intended for window 1.",
+      "reviewedAt": "2026-12-20T14:31:19.273Z",
+      "contentHash": "dc91931c59e0f203a3e98d46c1c2e15be46da911417243c077ccfc624f2fd940",
+      "verifiedAt": "2026-12-20T15:24:42.441Z",
+      "confidence": 0.97,
+      "assignees": []
+    },
     {
       "number": 354347,
       "lane": "duplicate",
@@ -102,11 +116,11 @@
         "canonical": 316712,
         "kind": "peer"
       },
-      "comment": "Thanks for the report. This is tracked in https://github.com/microsoft/vscode/issues/316712, where your Windows Server 2025 / PowerShell 7 reproduction on VS Code 1.151.0 is already recorded. We'll consolidate the Windows SSH connection issue there; the possible Computer Use connection is not yet confirmed.",
-      "reviewedAt": "2026-12-17T15:09:19.679Z",
-      "contentHash": "561198db1855f4f6246c4f755ca346b54c73f032ff6bbfbd71c010f220d868c7",
-      "verifiedAt": "2026-12-17T16:12:38.803Z",
-      "confidence": 0.99,
+      "comment": "Thanks for the report and confirmation. This is tracked in https://github.com/microsoft/vscode/issues/316712, which already includes your Windows Server 2025 / PowerShell 7 reproduction on VS Code 1.151.0. The additional confirmation here supports the same Windows SSH compatibility issue.",
+      "reviewedAt": "2026-12-20T14:34:02.685Z",
+      "contentHash": "c63e7c8c09c278474c93106433c6ba3b983ff2aa8925a4844084033b94ae7ea1",
+      "verifiedAt": "2026-12-20T15:24:36.313Z",
+      "confidence": 0.98,
       "assignees": [
         "aeschli"
       ]
@@ -881,6 +895,21 @@
       ]
     },
     {
+      "number": 337859,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "50559e744a159b507e211478cf2dc76eb0eb187c",
+        "fixedRelease": "1.143.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/50559e744a159b507e211478cf2dc76eb0eb187c"
+      },
+      "comment": "Thanks for the detailed source analysis. This was addressed in https://github.com/microsoft/vscode/commit/50559e744a159b507e211478cf2dc76eb0eb187c: new default, peer, and subagent chats use opaque identifiers, while ownership and default-chat selection use recorded relationships. Existing addresses and older-client compatibility are preserved, so this can be closed as completed. The fix shipped in 1.143.0.",
+      "reviewedAt": "2026-12-20T14:43:17.690Z",
+      "contentHash": "c2488d7fcaf43384a93b5ca5ee0bce6cb8db1efb9714c957c4c6e6134d6edfd0",
+      "verifiedAt": "2026-12-20T15:24:32.575Z",
+      "confidence": 0.93,
+      "assignees": []
+    },
+    {
       "number": 332780,
       "lane": "duplicate",
       "evidence": {
@@ -1014,6 +1043,21 @@
       ]
     },
     {
+      "number": 314298,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "ec16661093a988ae620228b893a8733900a4248a",
+        "fixedRelease": "1.141.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/ec16661093a988ae620228b893a8733900a4248a"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/commit/ec16661093a988ae620228b893a8733900a4248a added '+' controls to Workspace and User headers in both customization windows, including the Local Skills page shown here. This can be closed as completed. The fix shipped in 1.141.0.",
+      "reviewedAt": "2026-12-20T14:43:27.952Z",
+      "contentHash": "fe91853cf51a211241184d427dcd26f78a2d5dc2c7187c1d553c3da855a2d992",
+      "verifiedAt": "2026-12-20T15:24:30.611Z",
+      "confidence": 0.95,
+      "assignees": []
+    },
+    {
       "number": 313054,
       "lane": "implemented",
       "evidence": {
@@ -1029,6 +1073,37 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 299062,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "defff987fafbff3d3bfece398496196f3baab4d4",
+        "fixedRelease": "1.111.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/defff987fafbff3d3bfece398496196f3baab4d4"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/defff987fafbff3d3bfece398496196f3baab4d4 removed the section badge borders and adopted the smaller, description-colored labels agreed on here, so highlighting no longer removes a badge border. This can be closed as completed. The fix shipped in 1.111.0.",
+      "reviewedAt": "2026-12-20T14:52:50.984Z",
+      "contentHash": "286daacc84c12633c5c760f2269899762cce710d5f6a7fe501410674c1d5dfc8",
+      "verifiedAt": "2026-12-20T15:24:12.043Z",
+      "confidence": 0.95,
+      "assignees": [
+        "mrleemurray"
+      ]
+    },
+    {
+      "number": 295044,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 312764,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the concrete examples. https://github.com/microsoft/vscode/issues/312764 tracks arbitrary settings supplied through JSON in Group Policy, including enforced values that override user and workspace settings. Your requirement to manage extension settings without separate policy registrations, including the three Live Share settings listed here, belongs in that work.",
+      "reviewedAt": "2026-12-20T14:46:37.154Z",
+      "contentHash": "ad4cb903305715c3a360ea6b9575dd4d2d3fe24030d8c8ff0f224274cc696897",
+      "verifiedAt": "2026-12-20T15:23:45.038Z",
+      "confidence": 0.93,
+      "assignees": []
     },
     {
       "number": 293695,
@@ -1063,6 +1138,21 @@
       ]
     },
     {
+      "number": 292425,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "9d7d0363de8a854c19c2df3e520d67d2389db4a3",
+        "fixedRelease": "1.113.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/9d7d0363de8a854c19c2df3e520d67d2389db4a3"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/9d7d0363de8a854c19c2df3e520d67d2389db4a3 fixed this: archiving the currently displayed session now switches the chat view to a new session, so this can be closed as completed. The fix shipped in 1.113.0.",
+      "reviewedAt": "2026-12-20T14:47:04.183Z",
+      "contentHash": "5a30b601a22ab3b606e1cfc4d7b7813da2bf615082b0a8a68f3225e6dc2ba941",
+      "verifiedAt": "2026-12-20T15:23:51.634Z",
+      "confidence": 0.94,
+      "assignees": []
+    },
+    {
       "number": 288259,
       "lane": "implemented",
       "evidence": {
@@ -1075,6 +1165,22 @@
       "contentHash": "878da4311cb21dcf339a763aa06f26bb09f7f5f06d447a1571557495403198d0",
       "verifiedAt": "2026-12-18T16:00:38.093Z",
       "confidence": 0.94,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 288242,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 286259,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the screenshot and suggestions. This is the same active-worktree visibility request tracked in https://github.com/microsoft/vscode/issues/286259. Your screenshot identifying pushs_shed and the three visual concepts provide useful design input for that work.",
+      "reviewedAt": "2026-12-20T14:34:20.899Z",
+      "contentHash": "5553faada7b65327b348497c21ba6fda472a5a817d426b635a7ac17fead902d1",
+      "verifiedAt": "2026-12-20T15:23:36.342Z",
+      "confidence": 0.96,
       "assignees": [
         "lszomoru"
       ]
