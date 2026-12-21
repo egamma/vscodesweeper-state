@@ -1,23 +1,24 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-20T15:35:31.593Z",
+  "generatedAt": "2026-12-21T19:08:49.214Z",
   "skipped": {
-    "canonical-is-candidate": 6,
+    "canonical-is-candidate": 5,
     "canonical-kind": 9,
     "canonical-less-tracked": 10,
     "canonical-meta-quiet": 1,
-    "closed": 2800,
+    "closed": 2802,
     "dismissed": 14,
+    "linked-pr": 1,
     "opted-out": 4,
     "out-of-lane": 199,
-    "release-too-fresh": 3,
+    "release-too-fresh": 4,
     "reopened": 9,
     "reporter-commented-after-fix": 5,
-    "unreleased": 5,
+    "unreleased": 6,
     "updated-since-review": 8,
     "verdict-refuted": 183,
-    "verdict-unverifiable": 66
+    "verdict-unverifiable": 69
   },
   "policy": {
     "lanes": [
@@ -32,18 +33,36 @@
   },
   "candidates": [
     {
-      "number": 354399,
+      "number": 354433,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 345470,
+        "canonical": 354277,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed report. This is the same routing defect tracked in https://github.com/microsoft/vscode/issues/345470, with a pending fix at https://github.com/microsoft/vscode/pull/347873. This report adds confirmation in 1.150.0, unchanged code in the 1.151.1 bundle, and a Windows 11 reproduction where window 16 receives a URI intended for window 1.",
-      "reviewedAt": "2026-12-20T14:31:19.273Z",
-      "contentHash": "dc91931c59e0f203a3e98d46c1c2e15be46da911417243c077ccfc624f2fd940",
-      "verifiedAt": "2026-12-20T15:24:42.441Z",
-      "confidence": 0.97,
-      "assignees": []
+      "comment": "Thanks for the detailed report. This matches https://github.com/microsoft/vscode/issues/354277, which tracks remote worktree sessions disappearing and becoming read-only even with `chat.editorWindow.enableWorktree` enabled. Your Remote SSH reproduction adds an important detail: enabling the setting restores chats briefly, but they disappear again within about a minute while the backend sessions remain available.",
+      "reviewedAt": "2026-12-21T18:09:20.173Z",
+      "contentHash": "cf1e62d429e4cb31af9ff28c6f4ffe3ce47d6922f365b314c991308a03cf3b92",
+      "verifiedAt": "2026-12-21T18:56:33.540Z",
+      "confidence": 0.95,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
+    {
+      "number": 354420,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 348441,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches the mapped-drive session-start failure tracked in https://github.com/microsoft/vscode/issues/348441, including the UNC error through Git HEAD and isolation configuration. Your report adds Windows 10 Remote Desktop, affected versions 1.150.0/1.151.0, and continued failure despite the UNC allowlist settings; those details are useful to retain in the investigation.",
+      "reviewedAt": "2026-12-21T18:09:24.543Z",
+      "contentHash": "9457637dc7a255678e1eb2c26d760a43a94db83de5e9297d6491b6010c1184f4",
+      "verifiedAt": "2026-12-21T18:56:25.227Z",
+      "confidence": 0.96,
+      "assignees": [
+        "roblourens"
+      ]
     },
     {
       "number": 354347,
@@ -331,6 +350,22 @@
       "confidence": 0.95,
       "assignees": [
         "anthonykim1"
+      ]
+    },
+    {
+      "number": 352568,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352388,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed follow-up. This matches the Fedora 45 signature-verifier crash tracked in https://github.com/microsoft/vscode/issues/352388. Your report adds the official RPM environment, failures with Vue and Docker on 1.149.1, and the distinction that manual verification exits 5 rather than reproducing SIGABRT.",
+      "reviewedAt": "2026-12-11T01:32:18.785Z",
+      "contentHash": "d6830ec6465a52b4b0041e1c434bdcc0203e077d7330bbd2ccdfaab40efd2c81",
+      "verifiedAt": "2026-12-11T01:58:14.804Z",
+      "confidence": 0.91,
+      "assignees": [
+        "sandy081"
       ]
     },
     {
@@ -715,23 +750,6 @@
       ]
     },
     {
-      "number": 347583,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "c37c86bfa1cdf13745aef68f67ed272705ac84c2",
-        "fixedRelease": "1.148.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/c37c86bfa1cdf13745aef68f67ed272705ac84c2"
-      },
-      "comment": "Thanks for the request. This was implemented in https://github.com/microsoft/vscode/commit/c37c86bfa1cdf13745aef68f67ed272705ac84c2: the Agents window has a compact application menu, including Help, at the start of its title bar on Windows and Linux. Enable `sessions.showApplicationMenu` with `window.titleBarStyle` set to `custom` to show it. The fix shipped in 1.148.0.",
-      "reviewedAt": "2026-12-18T15:26:00.777Z",
-      "contentHash": "9b0c72fc7df92939a9e9dcf0a7e8862292b2d56a7e073230a8ca84c1de90a9a2",
-      "verifiedAt": "2026-12-18T16:01:37.873Z",
-      "confidence": 0.96,
-      "assignees": [
-        "benibenj"
-      ]
-    },
-    {
       "number": 347581,
       "lane": "duplicate",
       "evidence": {
@@ -923,6 +941,23 @@
       "confidence": 0.97,
       "assignees": [
         "benibenj"
+      ]
+    },
+    {
+      "number": 330946,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "588829b94f4937da3f1740c69987a6e3446a0c42",
+        "fixedRelease": "1.147.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/588829b94f4937da3f1740c69987a6e3446a0c42"
+      },
+      "comment": "Thanks for identifying this coverage gap. https://github.com/microsoft/vscode/commit/588829b94f4937da3f1740c69987a6e3446a0c42 added loading, loaded, warning, and error states to AgentHostPluginsTab, including high-contrast variants; current main also covers a disabled remote row in OrgManagedAgentHostPlugins. The requested remote-plugin screenshot coverage is now present. The fix shipped in 1.147.0.",
+      "reviewedAt": "2026-12-21T19:00:11.492Z",
+      "contentHash": "afd7a0b17f291b6a2cf1602d2dd6eaf6b4962017d7a965c1b53003869cfcc4ca",
+      "verifiedAt": "2026-12-21T19:01:33.859Z",
+      "confidence": 0.91,
+      "assignees": [
+        "houghj16"
       ]
     },
     {
@@ -1183,6 +1218,25 @@
       "confidence": 0.96,
       "assignees": [
         "lszomoru"
+      ]
+    },
+    {
+      "number": 256333,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "f3e4cb8b7e29118bc78ec631d4f5fc6fc51f9e12",
+        "fixedRelease": "1.138.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/f3e4cb8b7e29118bc78ec631d4f5fc6fc51f9e12"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/f3e4cb8b7e29118bc78ec631d4f5fc6fc51f9e12: Chat header actions now move into the overflow menu as the secondary side bar narrows, keeping the close button visible. The fix shipped in 1.138.0.",
+      "reviewedAt": "2026-12-21T18:16:33.672Z",
+      "contentHash": "34116c2e0508ef849cb08c5f22d156eaaa4008dea122c8cefb15b27475a66a79",
+      "verifiedAt": "2026-12-21T18:55:42.073Z",
+      "confidence": 0.94,
+      "assignees": [
+        "chryw",
+        "mrleemurray",
+        "Copilot"
       ]
     },
     {
