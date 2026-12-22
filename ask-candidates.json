@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-21T19:08:50.673Z",
+  "generatedAt": "2026-12-22T17:02:29.132Z",
   "skipped": {
-    "already-asked": 210,
-    "assigned": 536,
-    "closed": 1488,
+    "already-asked": 209,
+    "assigned": 537,
+    "closed": 1493,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 4,
-    "too-young": 6,
+    "too-young": 4,
     "updated-since-review": 56,
-    "verdict-refuted": 202,
+    "verdict-refuted": 203,
     "verdict-unverifiable": 64
   },
   "policy": {
@@ -25,6 +25,16 @@
     ]
   },
   "candidates": [
+    {
+      "number": 354489,
+      "comment": "Thanks for the report. With the file's text editor focused, does Cmd+F fail to open Find, open it without focusing the search box, or open it but fail to find matching text? Please include the file type and editor involved, whether Edit > Find works, and whether this also happens with installed extensions disabled. For a shortcut-only failure, please run “Developer: Toggle Keyboard Shortcuts Troubleshooting,” press Cmd+F, and share the resulting keyboard troubleshooting output.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:07:52.665Z",
+      "verifiedAt": "2026-12-22T16:51:59.784Z",
+      "contentHash": "30f1c862313686670c5dd85787fbbee3b425fe237bd1668000fc90d76ad12c83",
+      "itemCreatedAt": "2026-12-21T15:56:01Z",
+      "itemUpdatedAt": "2026-12-22T10:54:31Z",
+      "assignees": []
+    },
     {
       "number": 291599,
       "comment": "Thanks for the report. Could you provide your VS Code and OS versions, confirm that `git.blame.editorDecoration.enabled` is `true`, and describe the command or view used to open the diff? Please also say which side you clicked, whether it compares working-tree changes, staged changes, or commits, and whether blame appears for the same file in a normal editor. If an extension opens the diff, please name it.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
@@ -368,6 +378,56 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 307235,
+      "comment": "Thanks for the report. Could you share how you opened the new session, which session target and chat mode were selected before sending, and the exact setting you disabled? If this still occurs on the latest VS Code, a short recording showing the picker before and after sending would help distinguish an unexpected target switch from a cloud session being reused. Please redact private repository details from anything you share.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:22:37.457Z",
+      "verifiedAt": "2026-12-22T16:51:18.946Z",
+      "contentHash": "d6718f3cf580ece019e01ce96e5454433692ef048849afbc86b8af3b896b7a74",
+      "itemCreatedAt": "2026-04-01T20:15:52Z",
+      "itemUpdatedAt": "2026-12-18T13:50:26Z",
+      "assignees": []
+    },
+    {
+      "number": 331744,
+      "comment": "Thanks for the report and screenshots. Could you share the sequence from yesterday's edits to today's diff, including whether you clicked Keep, saved or committed those edits, and whether you continued the same chat or started a new one? Please include a small example and whether you switched branches or reloaded VS Code, so we can distinguish an incorrect review baseline from changes still awaiting acceptance. If possible, try that sequence on the latest build as well.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:25:52.038Z",
+      "verifiedAt": "2026-12-22T16:51:41.713Z",
+      "contentHash": "ea089f8973d1354ce1f717a037f83f887465a88a3a5e1e472d742fea8dcf02ea",
+      "itemCreatedAt": "2026-08-20T03:22:37Z",
+      "itemUpdatedAt": "2026-12-18T13:54:18Z",
+      "assignees": []
+    },
+    {
+      "number": 175334,
+      "comment": "Thanks for the report. What happens with your code's output, and what did you expect instead? Please try the latest VS Code and share a minimal code example, the exact command or button used to run it, whether the problem appears in Output, Terminal, or Debug Console, and any error text. Issues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:26:05.900Z",
+      "verifiedAt": "2026-12-22T16:50:43.089Z",
+      "contentHash": "7de1d9714b1816e3781c545f46a5816e5a1d5f45e861e880f99b2e75b3c52817",
+      "itemCreatedAt": "2023-02-24T14:41:25Z",
+      "itemUpdatedAt": "2026-12-18T13:59:15Z",
+      "assignees": []
+    },
+    {
+      "number": 233645,
+      "comment": "Thanks for the report. Does the mouse pointer disappear, or the blinking text caret where you type? Please share a short screen recording and exact steps showing where it happens, including a sample file if it depends on particular code. Please also check whether it still happens in the latest VS Code with extensions disabled.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:26:19.337Z",
+      "verifiedAt": "2026-12-22T16:50:43.275Z",
+      "contentHash": "340dc697c59f4462d9794c02e039d6e9a94558795ca4424bd438d22f21776d7b",
+      "itemCreatedAt": "2024-11-12T06:21:31Z",
+      "itemUpdatedAt": "2026-12-18T13:59:24Z",
+      "assignees": []
+    },
+    {
+      "number": 239361,
+      "comment": "Thanks for the report. Could you share a minimal HTML/CSS example, the steps to reproduce, and the expected and actual results? Please clarify whether the problem is an editor warning or suggestion, or the website's layout in a browser or preview, and name that browser or preview extension. Please also include your current VS Code version. Issues marked info-needed auto-close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:26:20.310Z",
+      "verifiedAt": "2026-12-22T16:50:47.459Z",
+      "contentHash": "f3b590b6eab4a249ac7ccdaffd86a1e649bb2ee78deb06f37a15760dda8b93bf",
+      "itemCreatedAt": "2025-01-31T18:47:16Z",
+      "itemUpdatedAt": "2026-12-18T13:59:28Z",
+      "assignees": []
     }
   ]
 }
