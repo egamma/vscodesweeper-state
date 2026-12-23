@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-22T17:02:29.132Z",
+  "generatedAt": "2026-12-23T17:29:03.227Z",
   "skipped": {
-    "already-asked": 209,
-    "assigned": 537,
-    "closed": 1493,
+    "already-asked": 153,
+    "assigned": 539,
+    "closed": 1551,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 4,
-    "too-young": 4,
-    "updated-since-review": 56,
-    "verdict-refuted": 203,
+    "too-young": 1,
+    "updated-since-review": 53,
+    "verdict-refuted": 201,
     "verdict-unverifiable": 64
   },
   "policy": {
@@ -26,6 +26,16 @@
   },
   "candidates": [
     {
+      "number": 354510,
+      "comment": "Thanks for the request. By “tag file,” do you mean the automatically suggested active file, a file attached with Add Context or #, or something else? Please share an example with two chats: what you change in the first, what changes in the second, and what you expected to remain independent. A screenshot or short recording would help identify the control. Issues labeled info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:06:02.506Z",
+      "verifiedAt": "2026-12-22T16:52:08.090Z",
+      "contentHash": "d2933ba5ed30c7d63549b4737e37b7ece7b4f71fd64adc74ca0cfb42a87b1c6b",
+      "itemCreatedAt": "2026-12-21T22:00:19Z",
+      "itemUpdatedAt": "2026-12-21T22:00:19Z",
+      "assignees": []
+    },
+    {
       "number": 354489,
       "comment": "Thanks for the report. With the file's text editor focused, does Cmd+F fail to open Find, open it without focusing the search box, or open it but fail to find matching text? Please include the file type and editor involved, whether Edit > Find works, and whether this also happens with installed extensions disabled. For a shortcut-only failure, please run “Developer: Toggle Keyboard Shortcuts Troubleshooting,” press Cmd+F, and share the resulting keyboard troubleshooting output.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
       "reviewedAt": "2026-12-22T16:07:52.665Z",
@@ -33,6 +43,16 @@
       "contentHash": "30f1c862313686670c5dd85787fbbee3b425fe237bd1668000fc90d76ad12c83",
       "itemCreatedAt": "2026-12-21T15:56:01Z",
       "itemUpdatedAt": "2026-12-22T10:54:31Z",
+      "assignees": []
+    },
+    {
+      "number": 353932,
+      "comment": "Thanks for the report. Please share the VS Code and Copilot versions, selected model and agent mode, plus a sanitized example containing the original scheduling preference, the later request to remove tests, and the agent's refusal/completion response. Please also explain how the preference was saved or carried between conversations, and whether the same sequence occurs on the latest build. No private repository files or credentials are needed.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-23T16:11:42.150Z",
+      "verifiedAt": "2026-12-23T17:15:00.128Z",
+      "contentHash": "4e177da69c9febb69f2f5d28896e815b026d4db6c49cdf2941b2fbfe5f917482",
+      "itemCreatedAt": "2026-12-16T23:00:04Z",
+      "itemUpdatedAt": "2026-12-23T14:51:22Z",
       "assignees": []
     },
     {
@@ -427,6 +447,26 @@
       "contentHash": "f3b590b6eab4a249ac7ccdaffd86a1e649bb2ee78deb06f37a15760dda8b93bf",
       "itemCreatedAt": "2025-01-31T18:47:16Z",
       "itemUpdatedAt": "2026-12-18T13:59:28Z",
+      "assignees": []
+    },
+    {
+      "number": 353361,
+      "comment": "Thanks for the report. Please provide the description in English, including steps to reproduce, which agent and model you used, where `MandatoryBPS: false` appears, and an example of the expected versus actual dashboard changes. Please remove credentials and personal information from any examples.",
+      "reviewedAt": "2026-12-23T16:11:35.389Z",
+      "verifiedAt": "2026-12-23T17:14:54.190Z",
+      "contentHash": "5bccddaa225194fae3e6e0bc5dbe765047801baae3cb47b558c233762482c763",
+      "itemCreatedAt": "2026-12-12T22:39:37Z",
+      "itemUpdatedAt": "2026-12-23T14:51:49Z",
+      "assignees": []
+    },
+    {
+      "number": 349883,
+      "comment": "Thanks for the report. Could you share a prompt or sequence of actions that triggers this, whether it happens in a fresh Gemini Carbon session, and whether auto-approve or Autopilot is enabled? Please also include the Copilot Chat log around one occurrence, especially the underlying error and request ID, with secrets and private content removed, and confirm whether it still happens on the latest VS Code version.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-23T16:14:27.241Z",
+      "verifiedAt": "2026-12-23T17:14:50.921Z",
+      "contentHash": "19ffa63704182e56cee6baa1aae6e2ac297f5f75b6b06e3c2bd9e6e3738be3d7",
+      "itemCreatedAt": "2026-11-23T15:57:22Z",
+      "itemUpdatedAt": "2026-12-23T14:52:53Z",
       "assignees": []
     }
   ]

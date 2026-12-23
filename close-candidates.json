@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-22T17:02:27.889Z",
+  "generatedAt": "2026-12-23T17:29:01.846Z",
   "skipped": {
     "canonical-is-candidate": 6,
-    "canonical-kind": 9,
+    "canonical-kind": 10,
     "canonical-less-tracked": 8,
     "canonical-meta-quiet": 1,
-    "closed": 2803,
+    "closed": 2804,
     "dismissed": 14,
-    "linked-pr": 2,
+    "linked-pr": 3,
     "opted-out": 4,
-    "out-of-lane": 198,
+    "out-of-lane": 200,
     "release-too-fresh": 4,
     "reopened": 9,
     "reporter-commented-after-fix": 5,
-    "unreleased": 7,
-    "updated-since-review": 10,
-    "verdict-refuted": 181,
+    "unreleased": 6,
+    "updated-since-review": 8,
+    "verdict-refuted": 186,
     "verdict-unverifiable": 71
   },
   "policy": {
@@ -33,19 +33,67 @@
   },
   "candidates": [
     {
-      "number": 354508,
+      "number": 354656,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 345686,
+        "canonical": 253130,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. Unexpected content-filter blocks on ordinary Copilot questions are tracked in https://github.com/microsoft/vscode/issues/253130. This report adds the question “Visual Studio Code took a very long time to open this document. Why is that? Is it a regression?”, followed by approximately three minutes of work before the filtering error on Windows with VS Code 1.151.1.",
+      "reviewedAt": "2026-12-23T16:03:58.634Z",
+      "contentHash": "ac63833f8ae2693aa1353e13cb38a5ed6b6ad9b816e2897e686a817f2fd40871",
+      "verifiedAt": "2026-12-23T17:15:22.391Z",
+      "confidence": 0.9,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 354621,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 332085,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed timings. https://github.com/microsoft/vscode/issues/345686 tracks the same delayed `/btw` side-chat creation and remains open specifically to collect these per-stage diagnostics. Consolidating this report there preserves the local Windows reproduction, 102–120 source turns, 20–22-minute waits with over 99% in `sdkFork`, and the request for visible pending state and cancellation without interrupting the main chat. The runtime-initialization deferral does not address this SDK-stage wait.",
-      "reviewedAt": "2026-12-22T16:06:28.142Z",
-      "contentHash": "44cdc1e4b222a0904fc612ae95df0017ef5f689da0b49b85a37e5de326865a42",
-      "verifiedAt": "2026-12-22T16:52:08.325Z",
-      "confidence": 0.93,
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/332085, which tracks Custom Endpoint models missing from remote Agents sessions, including SSH. Your Windows reproduction on Insiders 1.152.0-insider with Remote-SSH 0.128.0 and seven locally selectable custom models adds a newer affected configuration to that thread.",
+      "reviewedAt": "2026-12-23T16:06:15.447Z",
+      "contentHash": "5f488c2dcc9cb5b6b9a3154c23eb96da74bb0cc65323bbadb9a97dfbc0298d40",
+      "verifiedAt": "2026-12-23T17:15:32.959Z",
+      "confidence": 0.96,
       "assignees": [
-        "connor4312"
+        "vritant24"
+      ]
+    },
+    {
+      "number": 354598,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 350449,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the clear report. This matches https://github.com/microsoft/vscode/issues/350449, which tracks missing folder suggestions when typing # in the Copilot harness. Your report confirms it on 1.151.1 with Interactive mode and Assisted permissions; Ctrl+/ → Files & Folders remains a working keyboard alternative.",
+      "reviewedAt": "2026-12-23T16:07:28.778Z",
+      "contentHash": "98de4745d16c4eb28d64b156b69474bb60ceac6b092d4c01fab20abb9e82710d",
+      "verifiedAt": "2026-12-23T17:15:13.013Z",
+      "confidence": 0.97,
+      "assignees": [
+        "justschen"
+      ]
+    },
+    {
+      "number": 354547,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 248638,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed proposal. Workspace-specific taskbar icons and separate window presentation are already tracked in https://github.com/microsoft/vscode/issues/248638. This report adds useful color/badge alternatives and a per-window AppUserModelID suggestion to that request.",
+      "reviewedAt": "2026-12-23T16:10:54.331Z",
+      "contentHash": "273ab5d72676326b6537ab08d5fca0182237b87b2caf275267995cbb5098e890",
+      "verifiedAt": "2026-12-23T17:15:10.278Z",
+      "confidence": 0.92,
+      "assignees": [
+        "benibenj"
       ]
     },
     {
@@ -55,11 +103,11 @@
         "canonical": 348441,
         "kind": "peer"
       },
-      "comment": "Thanks for the report. This matches the mapped-drive startup failure tracked in https://github.com/microsoft/vscode/issues/348441, including ERR_UNC_HOST_NOT_ALLOWED through getHEAD and resolveIsolationConfig. Additional details here are Windows 10 over Remote Desktop, VS Code 1.150.0/1.151.0, and neither allowlist change helping, while the Local harness works; those details should remain part of the investigation.",
-      "reviewedAt": "2026-12-22T16:08:06.750Z",
-      "contentHash": "19275b9600032574efc2d81d98daa06726eebcf540231a90ac0fb256bf293b88",
-      "verifiedAt": "2026-12-22T16:51:53.918Z",
-      "confidence": 0.94,
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/348441 tracks the same mapped-drive startup failure, including `ERR_UNC_HOST_NOT_ALLOWED` through `getHEAD` and `resolveIsolationConfig`. Your report adds Windows 10 Remote Desktop, affected versions 1.150.0/1.151.0, and unsuccessful attempts with both UNC allowlists—useful details to retain in that investigation.",
+      "reviewedAt": "2026-12-23T16:10:47.554Z",
+      "contentHash": "9457637dc7a255678e1eb2c26d760a43a94db83de5e9297d6491b6010c1184f4",
+      "verifiedAt": "2026-12-23T17:15:06.819Z",
+      "confidence": 0.96,
       "assignees": [
         "roblourens"
       ]
@@ -597,11 +645,11 @@
         "canonical": 347811,
         "kind": "peer"
       },
-      "comment": "Thanks for the detailed examples. Shared, persistent integrated-terminal access for both Copilot and the developer is already tracked in https://github.com/microsoft/vscode/issues/347811, including typing into the same session and letting the agent continue from its state—not merely viewing execution logs. This report adds useful Windows/WSL/Docker embedded-build examples and macOS SSH/sudo authentication cases to carry into that work; background-shell output alone does not address them.",
-      "reviewedAt": "2026-12-22T16:09:28.753Z",
-      "contentHash": "65f1a3aef86bb73a1ea1227bdf0152111fb41a87f6ef54bdb37465a418c78c32",
-      "verifiedAt": "2026-12-22T16:52:05.029Z",
-      "confidence": 0.94,
+      "comment": "Thanks for the detailed examples. The optional shared, persistent terminal workflow is already tracked in https://github.com/microsoft/vscode/issues/347811, including typing into the same session and letting Copilot continue. This report adds useful WSL/Docker ARM GCC/Make and macOS SSH authentication scenarios; those remain relevant to that work, which requires more than displaying command output.",
+      "reviewedAt": "2026-12-23T16:15:05.303Z",
+      "contentHash": "3886f6dbb3b319012db6b6701bff41a8ae57ff5afea310344084a0376685420c",
+      "verifiedAt": "2026-12-23T17:15:06.410Z",
+      "confidence": 0.93,
       "assignees": [
         "anthonykim1"
       ]
@@ -816,23 +864,6 @@
       ]
     },
     {
-      "number": 345826,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "ad2fe8671cf752f3cbb0e10ce01765b8b48cf6b7",
-        "fixedRelease": "1.147.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/ad2fe8671cf752f3cbb0e10ce01765b8b48cf6b7"
-      },
-      "comment": "Thanks for the report. This was addressed in https://github.com/microsoft/vscode/commit/ad2fe8671cf752f3cbb0e10ce01765b8b48cf6b7, merged through https://github.com/microsoft/vscode/pull/347882: repeated streaming renders and scrolling now coalesce sticky-progress placement before paint instead of measuring layout synchronously on every update. The fix shipped in 1.147.0.",
-      "reviewedAt": "2026-11-13T16:42:12.310Z",
-      "contentHash": "bb2c76544ab9d15f17b884e92fdc46a9336564936741e031657ebc09a32a1043",
-      "verifiedAt": "2026-11-13T16:43:44.108Z",
-      "confidence": 0.94,
-      "assignees": [
-        "bryanchen-d"
-      ]
-    },
-    {
       "number": 344931,
       "lane": "duplicate",
       "evidence": {
@@ -863,6 +894,21 @@
       "assignees": [
         "vijayupadya"
       ]
+    },
+    {
+      "number": 343572,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "03a2e4c81bd8e88fb1175eaa688f522f35c26bd8",
+        "fixedRelease": "1.146.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/03a2e4c81bd8e88fb1175eaa688f522f35c26bd8"
+      },
+      "comment": "Thanks for the report and fixture steps. SDK-backed hook and MCP inventory publication landed in https://github.com/microsoft/vscode/commit/e790751bf2feb3d854ff7b7a4ca6cc8b7755f8f1, followed by structured ownership support in https://github.com/microsoft/vscode/commit/4605d4f6bd481309a845c2c3b72e66bfe2d6ac24 and individual hook-action presentation in https://github.com/microsoft/vscode/commit/03a2e4c81bd8e88fb1175eaa688f522f35c26bd8. SDK-discovered contributions now populate customization inventory while preserving enablement and available source navigation, so this discovery/publication work can be closed as completed. The fix shipped in 1.146.0.",
+      "reviewedAt": "2026-12-23T16:17:24.301Z",
+      "contentHash": "70e4a6c9a96887c32ec20d83bed8a0640de8548aaaa364e0087bd0dca0e987fc",
+      "verifiedAt": "2026-12-23T17:14:43.325Z",
+      "confidence": 0.93,
+      "assignees": []
     },
     {
       "number": 343412,
@@ -897,6 +943,22 @@
       ]
     },
     {
+      "number": 339750,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 335037,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report and confirmations. This is covered by https://github.com/microsoft/vscode/issues/335037, which tracks Agent Host file tools failing to read or edit extension-backed resources that VS Code can access.\n\nThe ABAP-specific details are useful: Windows patch operations still fail with EINVAL in 1.151 after the earlier virtual-filesystem fix, and the ADT MCP edit-file workaround bypasses standard diff review. Those requirements remain part of the filesystem-support work.",
+      "reviewedAt": "2026-12-23T16:33:33.130Z",
+      "contentHash": "28da898b3033e7ffc2303d60affc78ac869b819a30fa8d243ed7f1b606d641f8",
+      "verifiedAt": "2026-12-23T17:14:27.830Z",
+      "confidence": 0.9,
+      "assignees": [
+        "roblourens"
+      ]
+    },
+    {
       "number": 337859,
       "lane": "implemented",
       "evidence": {
@@ -910,6 +972,22 @@
       "verifiedAt": "2026-12-20T15:24:32.575Z",
       "confidence": 0.93,
       "assignees": []
+    },
+    {
+      "number": 336521,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 340041,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed diagnosis. Tool referencing in the Copilot harness is also tracked in https://github.com/microsoft/vscode/issues/340041, including the missing tool-name suggestions. This report adds useful detail: #file works while #tool does not in agent-host-copilotcli sessions, identifies the completion-provider boundary, and includes your extension workaround.",
+      "reviewedAt": "2026-12-23T16:32:58.613Z",
+      "contentHash": "cec3b69526bd4e6e248b861a830d1582fc6d7e983a4ce3fc2b880db70d629044",
+      "verifiedAt": "2026-12-23T17:14:08.805Z",
+      "confidence": 0.93,
+      "assignees": [
+        "roblourens"
+      ]
     },
     {
       "number": 332780,
@@ -1047,6 +1125,21 @@
       ]
     },
     {
+      "number": 325394,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "6e42b93b60dcce460878a5e79bd400a2bf56af4a",
+        "fixedRelease": "1.133.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/6e42b93b60dcce460878a5e79bd400a2bf56af4a"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/6e42b93b60dcce460878a5e79bd400a2bf56af4a: the agent-handoff Learn More action now uses https://aka.ms/vscode-agent-handoff instead of the broken overview-page link. The fix shipped in 1.133.0.",
+      "reviewedAt": "2026-12-23T16:14:56.236Z",
+      "contentHash": "af66815c20c8f72f024a0aa77db944aefca0a629f124875dfcfb9201c3931e45",
+      "verifiedAt": "2026-12-23T17:14:19.069Z",
+      "confidence": 0.97,
+      "assignees": []
+    },
+    {
       "number": 324529,
       "lane": "implemented",
       "evidence": {
@@ -1062,6 +1155,20 @@
       "assignees": [
         "lszomoru"
       ]
+    },
+    {
+      "number": 323545,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 323450,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/323450 tracks the same difficulty finding a session after marking it done. This report adds that searching the exact title did not recover it and that the two actions' consequences were unclear; those details belong in the same investigation.",
+      "reviewedAt": "2026-12-23T16:14:26.188Z",
+      "contentHash": "8a6dcb64c95b5280101fcfd1cb6b8959da678b644872ce06509aa9e8490f52fd",
+      "verifiedAt": "2026-12-23T17:13:57.456Z",
+      "confidence": 0.91,
+      "assignees": []
     },
     {
       "number": 322981,

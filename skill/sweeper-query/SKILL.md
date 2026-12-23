@@ -286,7 +286,7 @@ _Generated from `src/index-schema.ts` — index schema 2. Do not edit by hand; r
 | `title` | string | always | The issue title at review time. |
 | `url` | string | only when the issue URL is not the canonical `https://github.com/<repo>/issues/<number>` | Safety valve; derive the link from `number` otherwise. |
 | `reviewUrl` | string | only when the record lives off the canonical path | The review record's URL. Canonical: `https://github.com/<stateRepo>/blob/state/records/<repo>/items/<number>.md`. |
-| `owner` | string | when the issue had an assignee at review time | The assignee's GitHub login (a review-time snapshot, not the live assignee). Say "assignee" to users. |
+| `owner` | string | when the review or the index build read the issue's assignees | The assignees' GitHub logins, comma-joined, as read when the index was built (the review-time snapshot where that read gave no answer), or `unassigned`. On an open row, the logins the index does not count as an owner (`inactiveAssignees` in targets.json) are left out, so an issue assigned only to them reads `unassigned`. Say "assignee" to users. |
 | `createdAt` | string | always (ISO 8601) | When the issue was opened — the issue's age. |
 | `reviewedAt` | string | always (ISO 8601) | When the sweeper last reviewed the issue. |
 | `labels` | string | when the issue had labels at review time | The issue's labels, COMMA-JOINED into one string (`"bug, terminal, help wanted"`). Split before matching: `(.labels // "") \| split(", ") \| index("terminal")`. |
