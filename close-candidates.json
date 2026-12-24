@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-24T11:08:59.409Z",
+  "generatedAt": "2026-12-24T16:27:01.181Z",
   "skipped": {
     "canonical-is-candidate": 6,
     "canonical-kind": 10,
     "canonical-less-tracked": 8,
     "canonical-meta-quiet": 1,
-    "closed": 2808,
+    "closed": 2823,
     "dismissed": 14,
     "linked-pr": 3,
     "opted-out": 4,
-    "out-of-lane": 196,
-    "release-too-fresh": 4,
-    "reopened": 9,
+    "out-of-lane": 195,
+    "release-too-fresh": 3,
+    "reopened": 7,
     "reporter-commented-after-fix": 5,
     "unreleased": 6,
-    "updated-since-review": 9,
-    "verdict-refuted": 186,
-    "verdict-unverifiable": 71
+    "updated-since-review": 8,
+    "verdict-refuted": 184,
+    "verdict-unverifiable": 70
   },
   "policy": {
     "lanes": [
@@ -33,6 +33,22 @@
   },
   "candidates": [
     {
+      "number": 354723,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 328555,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the initial webview contrast problem tracked in https://github.com/microsoft/vscode/issues/328555. This report adds a Fedora reproduction in Markdown preview on 1.151.1 with extensions disabled: Reload Window does not help, but switching themes away and back restores readable text.",
+      "reviewedAt": "2026-12-24T15:47:26.514Z",
+      "contentHash": "98159ada6821d1a7f88c9db97c737c0a74a18fb42ad215a759f8c1cc5027a80f",
+      "verifiedAt": "2026-12-24T16:16:30.140Z",
+      "confidence": 0.89,
+      "assignees": [
+        "hediet"
+      ]
+    },
+    {
       "number": 354656,
       "lane": "duplicate",
       "evidence": {
@@ -46,22 +62,6 @@
       "confidence": 0.9,
       "assignees": [
         "bryanchen-d"
-      ]
-    },
-    {
-      "number": 354621,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 332085,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/332085, which tracks Custom Endpoint models missing from remote Agents sessions, including SSH. Your Windows reproduction on Insiders 1.152.0-insider with Remote-SSH 0.128.0 and seven locally selectable custom models adds a newer affected configuration to that thread.",
-      "reviewedAt": "2026-12-23T16:06:15.447Z",
-      "contentHash": "5f488c2dcc9cb5b6b9a3154c23eb96da74bb0cc65323bbadb9a97dfbc0298d40",
-      "verifiedAt": "2026-12-23T17:15:32.959Z",
-      "confidence": 0.96,
-      "assignees": [
-        "vritant24"
       ]
     },
     {
@@ -161,22 +161,6 @@
       ]
     },
     {
-      "number": 354029,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 341514,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the additional reproduction results. This matches https://github.com/microsoft/vscode/issues/341514, which already tracks the same Azure Foundry Claude Messages API thinking-signature failure in Agent Mode. This report adds confirmation on Windows with VS Code 1.151.0 for both Opus 5.5 and Sonnet 5.5, including failure after five retries.",
-      "reviewedAt": "2026-12-17T15:10:02.692Z",
-      "contentHash": "84927eb1b51078f3f9b54b7c013f54344d2e901876dca7404627305c459476d8",
-      "verifiedAt": "2026-12-17T16:12:40.524Z",
-      "confidence": 0.96,
-      "assignees": [
-        "vritant24"
-      ]
-    },
-    {
       "number": 354015,
       "lane": "duplicate",
       "evidence": {
@@ -190,22 +174,6 @@
       "confidence": 0.98,
       "assignees": [
         "aeschli"
-      ]
-    },
-    {
-      "number": 354014,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 329089,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the request. This is already tracked in https://github.com/microsoft/vscode/issues/329089, which covers default-profile inheritance or sharing chatLanguageModels.json across profiles. This report adds useful context about endpoint configuration drifting between profiles and secret references being separate from that configuration.",
-      "reviewedAt": "2026-12-17T15:09:32.332Z",
-      "contentHash": "70cfb2e68a005bb7880a40acbb59d3355d646acfbb161dc8e1ce44dea7fb62b4",
-      "verifiedAt": "2026-12-17T16:12:35.925Z",
-      "confidence": 0.96,
-      "assignees": [
-        "vritant24"
       ]
     },
     {
@@ -273,22 +241,6 @@
       ]
     },
     {
-      "number": 353375,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 345203,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed reproduction and source analysis. This is the same duplicate `settings` insertion tracked in https://github.com/microsoft/vscode/issues/345203. This report adds a two-model `customendpoint` reproduction on Windows with VS Code 1.150.0 and demonstrates that last-wins parsing drops the first model's effective overrides; those details should inform the fix there.",
-      "reviewedAt": "2026-12-13T23:40:58.877Z",
-      "contentHash": "fc4d776c5e63345df32ea3a8e436a3d193f0b8266c90ece411f4db5cd9b09d26",
-      "verifiedAt": "2026-12-14T00:04:13.263Z",
-      "confidence": 0.96,
-      "assignees": [
-        "vritant24"
-      ]
-    },
-    {
       "number": 353288,
       "lane": "duplicate",
       "evidence": {
@@ -318,22 +270,6 @@
       "confidence": 0.96,
       "assignees": [
         "TylerLeonhardt"
-      ]
-    },
-    {
-      "number": 353181,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 329089,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the context. Default-profile inheritance for chatLanguageModels.json is already tracked in https://github.com/microsoft/vscode/issues/329089. This report adds useful context about repeated provider maintenance and unexpected model costs when switching profiles.",
-      "reviewedAt": "2026-12-12T01:31:51.611Z",
-      "contentHash": "116cd8b6c73fae9b64f705428aa411cb899a6a4b20e73053b3b750429abfab79",
-      "verifiedAt": "2026-12-12T02:01:16.030Z",
-      "confidence": 0.97,
-      "assignees": [
-        "vritant24"
       ]
     },
     {
@@ -414,22 +350,6 @@
       "confidence": 0.96,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 352302,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 320433,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This matches the signed-in offline BYOK failure tracked in https://github.com/microsoft/vscode/issues/320433. Your ERR_CONNECTION_RESET trigger, attached logs, and session-resume error add useful evidence: signing out restores the models, while a failed token request prevents their registration.",
-      "reviewedAt": "2026-12-07T21:47:07.725Z",
-      "contentHash": "5416d2c00b3f720c492b6af44d9ee638d0f3f4495973fac2511e782e697d323a",
-      "verifiedAt": "2026-12-07T22:20:35.373Z",
-      "confidence": 0.94,
-      "assignees": [
-        "vritant24"
       ]
     },
     {
@@ -556,22 +476,6 @@
       "confidence": 0.96,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 351289,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 343638,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. This is the same error-classification loss tracked in https://github.com/microsoft/vscode/issues/343638, including context-window errors being converted to 502 and retried five times. Your VS Code 1.148.0 macOS arm64 case, where a third-party LanguageModelChatProvider throws a plain Error, adds a useful acceptance case: preserve the overflow classification without suppressing retries for genuinely transient failures.",
-      "reviewedAt": "2026-11-30T21:02:00.583Z",
-      "contentHash": "e10d6fb1856e3864e428e8f4e26f9117242f4dfcbe231cf91de6158a73a3ed5d",
-      "verifiedAt": "2026-11-30T21:48:25.489Z",
-      "confidence": 0.97,
-      "assignees": [
-        "vritant24"
       ]
     },
     {
@@ -796,55 +700,6 @@
       "confidence": 0.9,
       "assignees": [
         "lszomoru"
-      ]
-    },
-    {
-      "number": 346688,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "b7ed3b9711af6c81b3c6c6dbf8b538382fb3fbca",
-        "fixedRelease": "1.148.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/b7ed3b9711af6c81b3c6c6dbf8b538382fb3fbca"
-      },
-      "comment": "Thanks for the report. This was addressed in https://github.com/microsoft/vscode/commit/b7ed3b9711af6c81b3c6c6dbf8b538382fb3fbca: MCP installation now uses a review form showing the command without empty environment or internal configuration fields, and installed servers use their catalog names instead of registry IDs. The fix shipped in 1.148.0.",
-      "reviewedAt": "2026-11-22T19:29:55.974Z",
-      "contentHash": "28086ca7c33a7171eb95ea1e76f8f89081bd54aff449037a6f612b25c264ccca",
-      "verifiedAt": "2026-11-22T20:20:22.765Z",
-      "confidence": 0.95,
-      "assignees": [
-        "vritant24"
-      ]
-    },
-    {
-      "number": 346502,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 330633,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. Kimi K3 getting stuck in repeated tool calls, including the resulting usage consumption, is already tracked in https://github.com/microsoft/vscode/issues/330633. Consolidating this report there, including the 100+ identical calls on VS Code 1.145.0 with Windows/WSL and the exhausted quota and additional budget.",
-      "reviewedAt": "2026-12-16T10:58:46.202Z",
-      "contentHash": "0f7f9401e8b3359c041b9993c0514fc8bb49f6dd4947ae84e7ada24a20a8dfad",
-      "verifiedAt": "2026-12-16T11:05:24.840Z",
-      "confidence": 0.93,
-      "assignees": [
-        "vritant24"
-      ]
-    },
-    {
-      "number": 346464,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 322408,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed reproduction. https://github.com/microsoft/vscode/issues/322408 already tracks this same wrong-group write, including the collision when two endpoints expose the same model ID. This report adds a concrete customendpoint example: Provider A's existing shared-model setting captures changes intended for Provider B, while an initial write can succeed when neither group has an entry. That remaining case is not covered by the different-model-ID fix discussed here.",
-      "reviewedAt": "2026-11-22T19:29:18.995Z",
-      "contentHash": "4a23eed12d58f8cb35a361379e5bd888cf97d3d9dee9a4aaf675018b7f44cd3f",
-      "verifiedAt": "2026-11-22T20:20:14.164Z",
-      "confidence": 0.95,
-      "assignees": [
-        "vritant24"
       ]
     },
     {
