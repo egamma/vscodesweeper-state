@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-23T17:29:01.846Z",
+  "generatedAt": "2026-12-24T11:08:59.409Z",
   "skipped": {
     "canonical-is-candidate": 6,
     "canonical-kind": 10,
     "canonical-less-tracked": 8,
     "canonical-meta-quiet": 1,
-    "closed": 2804,
+    "closed": 2808,
     "dismissed": 14,
     "linked-pr": 3,
     "opted-out": 4,
-    "out-of-lane": 200,
+    "out-of-lane": 196,
     "release-too-fresh": 4,
     "reopened": 9,
     "reporter-commented-after-fix": 5,
     "unreleased": 6,
-    "updated-since-review": 8,
+    "updated-since-review": 9,
     "verdict-refuted": 186,
     "verdict-unverifiable": 71
   },
@@ -652,22 +652,6 @@
       "confidence": 0.93,
       "assignees": [
         "anthonykim1"
-      ]
-    },
-    {
-      "number": 350538,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 341326,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report. The same account-detection failure is tracked in Problem 2 of https://github.com/microsoft/vscode/issues/341326: a valid claude.ai subscription login is rejected when the SDK omits tokenSource and apiKeySource. This report adds Debian 13 confirmation, voice-dictation disruption from the token workaround, and an organization where token authentication is not supported; those constraints belong with the fix discussion there.",
-      "reviewedAt": "2026-12-17T15:21:23.882Z",
-      "contentHash": "2f9cda43c71c4aff753c97bddc26246bec799ed84c6c0cc74f58906088c4b44c",
-      "verifiedAt": "2026-12-17T16:12:13.760Z",
-      "confidence": 0.97,
-      "assignees": [
-        "TylerLeonhardt"
       ]
     },
     {
