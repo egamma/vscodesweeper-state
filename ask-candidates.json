@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-24T16:27:02.439Z",
+  "generatedAt": "2026-12-25T16:17:19.402Z",
   "skipped": {
-    "already-asked": 105,
-    "assigned": 540,
-    "closed": 1600,
+    "already-asked": 84,
+    "assigned": 539,
+    "closed": 1622,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 4,
     "too-young": 1,
     "updated-since-review": 53,
-    "verdict-refuted": 201,
+    "verdict-refuted": 202,
     "verdict-unverifiable": 64
   },
   "policy": {

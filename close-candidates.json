@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-24T16:27:01.181Z",
+  "generatedAt": "2026-12-25T16:17:18.156Z",
   "skipped": {
-    "canonical-is-candidate": 6,
+    "canonical-is-candidate": 7,
     "canonical-kind": 10,
     "canonical-less-tracked": 8,
     "canonical-meta-quiet": 1,
-    "closed": 2823,
+    "closed": 2825,
     "dismissed": 14,
     "linked-pr": 3,
     "opted-out": 4,
-    "out-of-lane": 195,
+    "out-of-lane": 193,
     "release-too-fresh": 3,
     "reopened": 7,
     "reporter-commented-after-fix": 5,
     "unreleased": 6,
     "updated-since-review": 8,
-    "verdict-refuted": 184,
-    "verdict-unverifiable": 70
+    "verdict-refuted": 182,
+    "verdict-unverifiable": 71
   },
   "policy": {
     "lanes": [
@@ -33,6 +33,22 @@
   },
   "candidates": [
     {
+      "number": 354811,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 339391,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. This is another consequence of the storage-ordering bug tracked in https://github.com/microsoft/vscode/issues/339391, with a proposed fix in https://github.com/microsoft/vscode/pull/344746. The macOS comparison case adds useful evidence: saves 120–200 ms apart can temporarily remove the Judge, and the observed duplicate Judge leaves the first session unrecognized by `#readAttemptComparison`; that scenario should be retained when reviewing the fix.",
+      "reviewedAt": "2026-12-25T15:42:16.082Z",
+      "contentHash": "b302f9bc279c2009fa3f89a1c31511540398746aef769605d000b44034009e49",
+      "verifiedAt": "2026-12-25T16:09:44.507Z",
+      "confidence": 0.91,
+      "assignees": [
+        "meganrogge"
+      ]
+    },
+    {
       "number": 354723,
       "lane": "duplicate",
       "evidence": {
@@ -46,6 +62,22 @@
       "confidence": 0.89,
       "assignees": [
         "hediet"
+      ]
+    },
+    {
+      "number": 354659,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 210027,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/issues/210027 already tracks independently configurable secondary Activity Bar placement, including a vertical bar. Your use case—keeping more extension icons visible in an optional right-side bar rather than horizontal tabs—fits that request.",
+      "reviewedAt": "2026-12-25T15:44:31.974Z",
+      "contentHash": "605fb5c0e412e0a06a22c60764be43f2a012fbb995e2360376285d3a5e848bc1",
+      "verifiedAt": "2026-12-25T16:09:40.292Z",
+      "confidence": 0.91,
+      "assignees": [
+        "benibenj"
       ]
     },
     {
