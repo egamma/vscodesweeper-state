@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-25T16:17:18.156Z",
+  "generatedAt": "2026-12-26T15:26:05.279Z",
   "skipped": {
     "canonical-is-candidate": 7,
     "canonical-kind": 10,
@@ -11,11 +11,11 @@
     "dismissed": 14,
     "linked-pr": 3,
     "opted-out": 4,
-    "out-of-lane": 193,
+    "out-of-lane": 195,
     "release-too-fresh": 3,
     "reopened": 7,
     "reporter-commented-after-fix": 5,
-    "unreleased": 6,
+    "unreleased": 7,
     "updated-since-review": 8,
     "verdict-refuted": 182,
     "verdict-unverifiable": 71
@@ -32,6 +32,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 354878,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 352978,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the Chat editing-command targeting problem tracked in https://github.com/microsoft/vscode/issues/352978. Your Windows 11 / VS Code 1.151.1 report adds useful reproduction details: docked Chat works, but moving it into either the editor area or a new window consistently breaks Backspace and Left Arrow on the affected machine.",
+      "reviewedAt": "2026-12-26T14:54:55.924Z",
+      "contentHash": "d8945ab11ce09dc423fcda72c840cbae7fc5028aaca5030dd4a50b47c71d84dd",
+      "verifiedAt": "2026-12-26T15:16:51.191Z",
+      "confidence": 0.87,
+      "assignees": [
+        "connor4312"
+      ]
+    },
     {
       "number": 354811,
       "lane": "duplicate",
@@ -891,6 +907,22 @@
       "confidence": 0.91,
       "assignees": [
         "houghj16"
+      ]
+    },
+    {
+      "number": 330608,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 319946,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and the additional troubleshooting. The cloud-indexed sessions missing from another device's Chat History match https://github.com/microsoft/vscode/issues/319946. This report adds Windows and multi-root details, plus an SSH-alias recovery workaround; importantly, the local-repository confirmation shows that workaround does not explain every case.",
+      "reviewedAt": "2026-12-26T14:57:29.915Z",
+      "contentHash": "1211b33336adfa832b5c140e6ddaf17ce3e4a4507aa4f32d1bdcc126f6f312a5",
+      "verifiedAt": "2026-12-26T15:16:53.798Z",
+      "confidence": 0.91,
+      "assignees": [
+        "vijayupadya"
       ]
     },
     {
