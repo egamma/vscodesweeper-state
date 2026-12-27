@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-26T15:26:05.279Z",
+  "generatedAt": "2026-12-27T14:04:21.286Z",
   "skipped": {
     "canonical-is-candidate": 7,
     "canonical-kind": 10,
@@ -13,10 +13,10 @@
     "opted-out": 4,
     "out-of-lane": 195,
     "release-too-fresh": 3,
-    "reopened": 7,
+    "reopened": 8,
     "reporter-commented-after-fix": 5,
-    "unreleased": 7,
-    "updated-since-review": 8,
+    "unreleased": 6,
+    "updated-since-review": 9,
     "verdict-refuted": 182,
     "verdict-unverifiable": 71
   },
@@ -415,20 +415,6 @@
       "assignees": [
         "lramos15"
       ]
-    },
-    {
-      "number": 352239,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 350518,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the custom-title-bar dragging failure tracked in https://github.com/microsoft/vscode/issues/350518, including the native-title-bar workaround. This thread adds confirmations across M5, M3 Pro, and M1 machines, plus one report that updating to macOS 27.3 restored dragging; those details are useful for the investigation there.",
-      "reviewedAt": "2026-12-17T15:19:31.283Z",
-      "contentHash": "e9784137c41a168b12c6462d9b42d8326cc4b5df1211764ed67f3e0e88a8fb53",
-      "verifiedAt": "2026-12-17T16:12:20.715Z",
-      "confidence": 0.96,
-      "assignees": []
     },
     {
       "number": 351927,
