@@ -1,24 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-27T15:49:24.780Z",
+  "generatedAt": "2026-12-28T20:06:33.915Z",
   "skipped": {
     "canonical-is-candidate": 7,
     "canonical-kind": 10,
     "canonical-less-tracked": 8,
     "canonical-meta-quiet": 1,
-    "closed": 2825,
+    "closed": 2835,
     "dismissed": 14,
-    "linked-pr": 3,
+    "fix-predates-issue": 1,
+    "linked-pr": 2,
     "opted-out": 4,
     "out-of-lane": 194,
     "release-too-fresh": 3,
     "reopened": 7,
-    "reporter-commented-after-fix": 5,
+    "reporter-commented-after-fix": 3,
     "unreleased": 6,
     "updated-since-review": 8,
-    "verdict-refuted": 183,
-    "verdict-unverifiable": 71
+    "verdict-refuted": 182,
+    "verdict-unverifiable": 70
   },
   "policy": {
     "lanes": [
@@ -32,6 +33,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 355013,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 301793,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same disappearance after saving an untitled workspace is tracked in https://github.com/microsoft/vscode/issues/301793. This report adds reproduction on Windows with VS Code 1.151.1 and the useful detail that the conversation remains accessible through a link in another session.",
+      "reviewedAt": "2026-12-28T19:00:12.182Z",
+      "contentHash": "9eccae4e40b0f8fdf4972c90a07a2a126a1391a44301e168e88da03b18ddf3f3",
+      "verifiedAt": "2026-12-28T19:55:36.064Z",
+      "confidence": 0.88,
+      "assignees": [
+        "lszomoru"
+      ]
+    },
     {
       "number": 354878,
       "lane": "duplicate",
@@ -142,22 +159,6 @@
       "confidence": 0.92,
       "assignees": [
         "benibenj"
-      ]
-    },
-    {
-      "number": 354420,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 348441,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/348441 tracks the same mapped-drive startup failure, including `ERR_UNC_HOST_NOT_ALLOWED` through `getHEAD` and `resolveIsolationConfig`. Your report adds Windows 10 Remote Desktop, affected versions 1.150.0/1.151.0, and unsuccessful attempts with both UNC allowlists—useful details to retain in that investigation.",
-      "reviewedAt": "2026-12-23T16:10:47.554Z",
-      "contentHash": "9457637dc7a255678e1eb2c26d760a43a94db83de5e9297d6491b6010c1184f4",
-      "verifiedAt": "2026-12-23T17:15:06.819Z",
-      "confidence": 0.96,
-      "assignees": [
-        "roblourens"
       ]
     },
     {
@@ -830,22 +831,6 @@
       ]
     },
     {
-      "number": 339750,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 335037,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed report and confirmations. This is covered by https://github.com/microsoft/vscode/issues/335037, which tracks Agent Host file tools failing to read or edit extension-backed resources that VS Code can access.\n\nThe ABAP-specific details are useful: Windows patch operations still fail with EINVAL in 1.151 after the earlier virtual-filesystem fix, and the ADT MCP edit-file workaround bypasses standard diff review. Those requirements remain part of the filesystem-support work.",
-      "reviewedAt": "2026-12-23T16:33:33.130Z",
-      "contentHash": "28da898b3033e7ffc2303d60affc78ac869b819a30fa8d243ed7f1b606d641f8",
-      "verifiedAt": "2026-12-23T17:14:27.830Z",
-      "confidence": 0.9,
-      "assignees": [
-        "roblourens"
-      ]
-    },
-    {
       "number": 337859,
       "lane": "implemented",
       "evidence": {
@@ -859,22 +844,6 @@
       "verifiedAt": "2026-12-20T15:24:32.575Z",
       "confidence": 0.93,
       "assignees": []
-    },
-    {
-      "number": 336521,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 340041,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the detailed diagnosis. Tool referencing in the Copilot harness is also tracked in https://github.com/microsoft/vscode/issues/340041, including the missing tool-name suggestions. This report adds useful detail: #file works while #tool does not in agent-host-copilotcli sessions, identifies the completion-provider boundary, and includes your extension workaround.",
-      "reviewedAt": "2026-12-23T16:32:58.613Z",
-      "contentHash": "cec3b69526bd4e6e248b861a830d1582fc6d7e983a4ce3fc2b880db70d629044",
-      "verifiedAt": "2026-12-23T17:14:08.805Z",
-      "confidence": 0.93,
-      "assignees": [
-        "roblourens"
-      ]
     },
     {
       "number": 332780,
