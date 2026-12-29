@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-28T20:06:33.915Z",
+  "generatedAt": "2026-12-29T17:44:10.285Z",
   "skipped": {
     "canonical-is-candidate": 7,
     "canonical-kind": 10,
@@ -9,16 +9,16 @@
     "canonical-meta-quiet": 1,
     "closed": 2835,
     "dismissed": 14,
-    "fix-predates-issue": 1,
+    "fix-predates-issue": 2,
     "linked-pr": 2,
     "opted-out": 4,
-    "out-of-lane": 194,
+    "out-of-lane": 197,
     "release-too-fresh": 3,
     "reopened": 7,
     "reporter-commented-after-fix": 3,
     "unreleased": 6,
     "updated-since-review": 8,
-    "verdict-refuted": 182,
+    "verdict-refuted": 184,
     "verdict-unverifiable": 70
   },
   "policy": {
@@ -34,19 +34,35 @@
   },
   "candidates": [
     {
-      "number": 355013,
+      "number": 355080,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 301793,
+        "canonical": 354435,
         "kind": "peer"
       },
-      "comment": "Thanks for the report. The same disappearance after saving an untitled workspace is tracked in https://github.com/microsoft/vscode/issues/301793. This report adds reproduction on Windows with VS Code 1.151.1 and the useful detail that the conversation remains accessible through a link in another session.",
-      "reviewedAt": "2026-12-28T19:00:12.182Z",
-      "contentHash": "9eccae4e40b0f8fdf4972c90a07a2a126a1391a44301e168e88da03b18ddf3f3",
-      "verifiedAt": "2026-12-28T19:55:36.064Z",
-      "confidence": 0.88,
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/issues/354435 already tracks fork PR checkout failing with no supported git/gh fallback. This adds confirmation with the built-in Agent Host Codex integration on Windows in VS Code 1.151.1, including the blocked request to continue in an isolated worktree.",
+      "reviewedAt": "2026-12-29T16:32:23.782Z",
+      "contentHash": "4fbe9c4385c7b32a47b46a1b90678ac0d39292cce38f4346c35f4ec89d22dbc7",
+      "verifiedAt": "2026-12-29T17:33:02.544Z",
+      "confidence": 0.98,
       "assignees": [
-        "lszomoru"
+        "alexr00"
+      ]
+    },
+    {
+      "number": 355072,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 292211,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This is already tracked in https://github.com/microsoft/vscode/issues/292211, including your observation that opening the old session can overwrite newer changes before accepting them. Keeping that detail and the investigation together there.",
+      "reviewedAt": "2026-12-29T16:32:37.764Z",
+      "contentHash": "82119860359a052a37aab941a188730ce4bc35b6a28ef46a1484f29da99274da",
+      "verifiedAt": "2026-12-29T17:33:01.959Z",
+      "confidence": 0.98,
+      "assignees": [
+        "connor4312"
       ]
     },
     {
@@ -846,6 +862,22 @@
       "assignees": []
     },
     {
+      "number": 336521,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 340041,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and source diagnosis. https://github.com/microsoft/vscode/issues/340041 tracks the same missing tool-reference workflow in the Copilot harness, alongside tool selection. This report adds the macOS reproduction, completion-provider trace, and CaffeineCat.copilot-mentions-completions workaround as supporting context.",
+      "reviewedAt": "2026-12-29T16:46:16.327Z",
+      "contentHash": "93d6f8602e17b5fdacf032debbfe0f78186bcc1d63e8694eafd9de6e9c067a1b",
+      "verifiedAt": "2026-12-29T17:32:47.754Z",
+      "confidence": 0.94,
+      "assignees": [
+        "vritant24"
+      ]
+    },
+    {
       "number": 332780,
       "lane": "duplicate",
       "evidence": {
@@ -1337,6 +1369,22 @@
       "verifiedAt": "2026-12-22T16:50:56.610Z",
       "confidence": 0.96,
       "assignees": []
+    },
+    {
+      "number": 257888,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 318101,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and the workaround. https://github.com/microsoft/vscode/issues/318101 now tracks this same Azure Gov base-URL rejection, with an implementation proposed in https://github.com/microsoft/vscode/pull/318102. Consolidating the URL work there, including this report's `.azure.us` case and explicit `/chat/completions` workaround; sovereign-account authentication remains separately tracked in https://github.com/microsoft/vscode/issues/318110.",
+      "reviewedAt": "2026-12-29T16:57:10.986Z",
+      "contentHash": "e86605f7f861aa51379d732bda81b6bd05c24da721cf11e831d2377f90c3296b",
+      "verifiedAt": "2026-12-29T17:32:43.559Z",
+      "confidence": 0.94,
+      "assignees": [
+        "TylerLeonhardt"
+      ]
     },
     {
       "number": 256333,

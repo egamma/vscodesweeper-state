@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-28T20:06:35.813Z",
+  "generatedAt": "2026-12-29T17:44:11.634Z",
   "skipped": {
-    "already-asked": 116,
-    "assigned": 525,
-    "closed": 1632,
+    "already-asked": 122,
+    "assigned": 523,
+    "closed": 1634,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 4,
     "too-young": 2,
     "updated-since-review": 49,
     "verdict-refuted": 195,
-    "verdict-unverifiable": 60
+    "verdict-unverifiable": 61
   },
   "policy": {
     "label": "info-needed",
@@ -25,16 +25,6 @@
     ]
   },
   "candidates": [
-    {
-      "number": 354510,
-      "comment": "Thanks for the request. By “tag file,” do you mean the automatically suggested active file, a file attached with Add Context or #, or something else? Please share an example with two chats: what you change in the first, what changes in the second, and what you expected to remain independent. A screenshot or short recording would help identify the control. Issues labeled info-needed automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-12-22T16:06:02.506Z",
-      "verifiedAt": "2026-12-22T16:52:08.090Z",
-      "contentHash": "d2933ba5ed30c7d63549b4737e37b7ece7b4f71fd64adc74ca0cfb42a87b1c6b",
-      "itemCreatedAt": "2026-12-21T22:00:19Z",
-      "itemUpdatedAt": "2026-12-21T22:00:19Z",
-      "assignees": []
-    },
     {
       "number": 291599,
       "comment": "Thanks for the report. Could you provide your VS Code and OS versions, confirm that `git.blame.editorDecoration.enabled` is `true`, and describe the command or view used to open the diff? Please also say which side you clicked, whether it compares working-tree changes, staged changes, or commits, and whether blame appears for the same file in a normal editor. If an extension opens the diff, please name it.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
@@ -417,6 +407,16 @@
       "contentHash": "f3b590b6eab4a249ac7ccdaffd86a1e649bb2ee78deb06f37a15760dda8b93bf",
       "itemCreatedAt": "2025-01-31T18:47:16Z",
       "itemUpdatedAt": "2026-12-18T13:59:28Z",
+      "assignees": []
+    },
+    {
+      "number": 354510,
+      "comment": "Thanks for the request. By “tag file,” do you mean the automatically suggested active file, a file attached with Add Context or #, or something else? Please share an example with two chats: what you change in the first, what changes in the second, and what you expected to remain independent. A screenshot or short recording would help identify the control. Issues labeled info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-22T16:06:02.506Z",
+      "verifiedAt": "2026-12-22T16:52:08.090Z",
+      "contentHash": "d2933ba5ed30c7d63549b4737e37b7ece7b4f71fd64adc74ca0cfb42a87b1c6b",
+      "itemCreatedAt": "2026-12-21T22:00:19Z",
+      "itemUpdatedAt": "2026-12-21T22:00:19Z",
       "assignees": []
     },
     {
