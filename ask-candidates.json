@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-29T17:44:11.634Z",
+  "generatedAt": "2026-12-30T17:58:51.075Z",
   "skipped": {
-    "already-asked": 122,
-    "assigned": 523,
-    "closed": 1634,
+    "already-asked": 123,
+    "assigned": 570,
+    "closed": 1635,
     "dismissed": 1,
     "milestone": 41,
     "reopened": 4,
-    "too-young": 2,
-    "updated-since-review": 49,
-    "verdict-refuted": 195,
+    "updated-since-review": 48,
+    "verdict-refuted": 206,
     "verdict-unverifiable": 61
   },
   "policy": {
@@ -75,16 +74,6 @@
       "contentHash": "6a293626820ecd1356bc03b9db206d41a734e299c18cba57505aa07c73f08828",
       "itemCreatedAt": "2026-11-21T12:13:19Z",
       "itemUpdatedAt": "2026-11-21T12:13:19Z",
-      "assignees": []
-    },
-    {
-      "number": 350036,
-      "comment": "Thanks for testing. Which scenario and step in https://github.com/microsoft/vscode/issues/349740 failed? Please include the reproduction steps, expected and actual results, VS Code version, and local/remote operating systems and connection type. Issues marked `info-needed` automatically close after 7 days without a reply.",
-      "reviewedAt": "2026-11-24T19:37:29.758Z",
-      "verifiedAt": "2026-11-24T20:18:19.591Z",
-      "contentHash": "87b4d0cd6aeb366b5c2a596a97f21a1b4cbce49e0447b0dfae3df3ebbe140deb",
-      "itemCreatedAt": "2026-11-24T00:51:52Z",
-      "itemUpdatedAt": "2026-11-24T00:51:52Z",
       "assignees": []
     },
     {
@@ -437,6 +426,16 @@
       "contentHash": "5bccddaa225194fae3e6e0bc5dbe765047801baae3cb47b558c233762482c763",
       "itemCreatedAt": "2026-12-12T22:39:37Z",
       "itemUpdatedAt": "2026-12-23T14:51:49Z",
+      "assignees": []
+    },
+    {
+      "number": 316406,
+      "comment": "Thanks for the report. When this next happens, could you share the session type/provider and where it was opened, the actions immediately before it stopped responding, and whether it disappears before restarting or only afterward? Please also note whether the same workspace and profile remain open, whether clearing history filters reveals it, and any relevant errors from the Output logs, with private content removed. Please include the current VS Code version.\n\nIssues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2026-12-30T17:10:28.478Z",
+      "verifiedAt": "2026-12-30T17:44:29.601Z",
+      "contentHash": "b4d77bc1065eae80daecc58744968159a1ad203978816450f725eba71a86935d",
+      "itemCreatedAt": "2026-05-14T12:56:09Z",
+      "itemUpdatedAt": "2026-12-29T18:41:35Z",
       "assignees": []
     }
   ]

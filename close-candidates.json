@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2026-12-29T17:44:10.285Z",
+  "generatedAt": "2026-12-30T17:58:49.641Z",
   "skipped": {
-    "canonical-is-candidate": 7,
-    "canonical-kind": 10,
-    "canonical-less-tracked": 8,
+    "canonical-is-candidate": 8,
+    "canonical-kind": 14,
+    "canonical-less-tracked": 9,
     "canonical-meta-quiet": 1,
-    "closed": 2835,
+    "closed": 2836,
     "dismissed": 14,
     "fix-predates-issue": 2,
     "linked-pr": 2,
     "opted-out": 4,
-    "out-of-lane": 197,
-    "release-too-fresh": 3,
+    "out-of-lane": 210,
+    "release-too-fresh": 5,
     "reopened": 7,
     "reporter-commented-after-fix": 3,
-    "unreleased": 6,
-    "updated-since-review": 8,
-    "verdict-refuted": 184,
-    "verdict-unverifiable": 70
+    "unreleased": 9,
+    "updated-since-review": 7,
+    "verdict-refuted": 192,
+    "verdict-unverifiable": 72
   },
   "policy": {
     "lanes": [
@@ -33,6 +33,38 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 355172,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 334093,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. This matches the embeddings HTTP 422 tool-discovery failure tracked in https://github.com/microsoft/vscode/issues/334093, including Agent Host sessions. Your Windows reproduction with Atlassian alone, recurring December failures, and accompanying cache 404 are useful additional evidence; the rejected input in your case is not yet identified.",
+      "reviewedAt": "2026-12-30T16:53:04.290Z",
+      "contentHash": "3882b3afad222615ab85ce53843a25a80526c13d1356f6e0caf9fd9f381fbdd0",
+      "verifiedAt": "2026-12-30T17:46:09.324Z",
+      "confidence": 0.94,
+      "assignees": [
+        "bhavyaus"
+      ]
+    },
+    {
+      "number": 355125,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 349036,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/349036, which tracks the same unexpected session-in-use warning after restarting, without intentionally starting another CLI. Your devcontainer reproduction on macOS, Fusion selection, and remote-agent-host error add useful context; using the standalone CLI is not required to encounter this.",
+      "reviewedAt": "2026-12-30T16:55:46.273Z",
+      "contentHash": "03bd568831593ed83b9e522c69406f4e1a36ca668bc8ca88d7c4c14088200348",
+      "verifiedAt": "2026-12-30T17:45:43.689Z",
+      "confidence": 0.88,
+      "assignees": [
+        "connor4312"
+      ]
+    },
     {
       "number": 355080,
       "lane": "duplicate",
@@ -63,6 +95,22 @@
       "confidence": 0.98,
       "assignees": [
         "connor4312"
+      ]
+    },
+    {
+      "number": 355013,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 301793,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/301793, which tracks Copilot conversations disappearing from history after saving an untitled workspace. This report adds a repeatable Windows case on VS Code 1.151.1, with the conversation still accessible through a link in another session.",
+      "reviewedAt": "2026-12-30T16:57:37.952Z",
+      "contentHash": "432137feaa39573d72bbbc8ecb235986a715c0cad0a6c3c596e2e03c816d27e5",
+      "verifiedAt": "2026-12-30T17:45:39.400Z",
+      "confidence": 0.96,
+      "assignees": [
+        "lszomoru"
       ]
     },
     {
@@ -878,6 +926,22 @@
       ]
     },
     {
+      "number": 335156,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 312850,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report and detailed reproduction. This is the same unwanted tool-output read approval tracked in https://github.com/microsoft/vscode/issues/312850. The important additional detail here is that `<timestamp>-copilot-tool-output-<32 hex digits>.txt` still prompts on Windows, while the six-character and process-ID/UUID controls do not; the reproduction and filename diagnosis should be retained with that work.",
+      "reviewedAt": "2026-12-30T17:03:29.095Z",
+      "contentHash": "45b5b074393d4042e02000e7a3558af2790ba610ee88f9ca27405ba7303a351c",
+      "verifiedAt": "2026-12-30T17:45:32.706Z",
+      "confidence": 0.92,
+      "assignees": [
+        "connor4312"
+      ]
+    },
+    {
       "number": 332780,
       "lane": "duplicate",
       "evidence": {
@@ -1104,6 +1168,58 @@
       "assignees": []
     },
     {
+      "number": 320622,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "d7df1d8dfd60a6f6b702a27ceff68b706a720c84",
+        "fixedRelease": "1.140.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/d7df1d8dfd60a6f6b702a27ceff68b706a720c84"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/d7df1d8dfd60a6f6b702a27ceff68b706a720c84 removed the legacy Copilot CLI multi-chat path that threw this error for `unknown:/`. Local Copilot sessions now use Agent Host providers, so this specific failure path is resolved. The fix shipped in 1.140.0.",
+      "reviewedAt": "2026-12-30T10:23:15.681Z",
+      "contentHash": "8ff7d2a00fbeeecc2b5cdb2ce9c51be173c405bbd5c0f4407ba7cff32c751d5b",
+      "verifiedAt": "2026-12-30T17:45:15.680Z",
+      "confidence": 0.96,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 320616,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "9f475b05d08013b0a4d54f58dc0ce1e14c5afd14",
+        "fixedRelease": "1.123.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/9f475b05d08013b0a4d54f58dc0ce1e14c5afd14"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/9f475b05d08013b0a4d54f58dc0ce1e14c5afd14 moved quota notifications into the workbench and removed the extension code calling the unavailable API, resolving this quota-warning error. The fix shipped in 1.123.0.",
+      "reviewedAt": "2026-12-30T10:22:02.607Z",
+      "contentHash": "7411d87afcc68453eeccaa7670646f5a4f38ac507e7bcc824314edfab099fd9d",
+      "verifiedAt": "2026-12-30T17:45:09.061Z",
+      "confidence": 0.94,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 320096,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "dbc6b5bdcda69debf99cb7ac2a255d398422ca5e",
+        "fixedRelease": "1.147.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/dbc6b5bdcda69debf99cb7ac2a255d398422ca5e"
+      },
+      "comment": "Thanks for the report. This was addressed in https://github.com/microsoft/vscode/commit/dbc6b5bdcda69debf99cb7ac2a255d398422ca5e: BYOK Responses requests now omit `truncation` when `github.copilot.chat.useResponsesApiTruncation` is false, its default. Enabling the setting still sends `\"truncation\": \"auto\"`. The fix shipped in 1.147.0.",
+      "reviewedAt": "2026-12-30T10:20:45.270Z",
+      "contentHash": "5b72cc77c133db1568bcb92b36aa779f9b58e2011438b8c2a49f543eadc52812",
+      "verifiedAt": "2026-12-30T17:45:10.107Z",
+      "confidence": 0.97,
+      "assignees": [
+        "dileepyavan",
+        "Copilot"
+      ]
+    },
+    {
       "number": 320033,
       "lane": "duplicate",
       "evidence": {
@@ -1117,6 +1233,40 @@
       "confidence": 0.91,
       "assignees": [
         "lszomoru"
+      ]
+    },
+    {
+      "number": 317573,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "dff2ee20e43a7412c3126cea28fc5431f4844a1e",
+        "fixedRelease": "1.122.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/dff2ee20e43a7412c3126cea28fc5431f4844a1e"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/dff2ee20e43a7412c3126cea28fc5431f4844a1e: terminal disposal now stops resize callbacks before disposing the process manager, and subsequent resize requests safely return. The reported build lacks this fix, so this can be closed as completed. The fix shipped in 1.122.0.",
+      "reviewedAt": "2026-12-30T10:18:47.693Z",
+      "contentHash": "31bdb6b8cef4224bb924f9c56c04c15aa27b457581e3959da58c41db4a1f83cf",
+      "verifiedAt": "2026-12-30T17:44:58.506Z",
+      "confidence": 0.97,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 316259,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "d503bd0e26a9fc35bf7fcd0be07dea0e02c8f94c",
+        "fixedRelease": "1.121.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/d503bd0e26a9fc35bf7fcd0be07dea0e02c8f94c"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/d503bd0e26a9fc35bf7fcd0be07dea0e02c8f94c: image tool-result rendering now handles an unavailable endpoint without throwing the supportsVision error. The fix shipped in 1.121.0.",
+      "reviewedAt": "2026-12-30T10:16:23.712Z",
+      "contentHash": "be9d2a1dff776d84007b8fb1bceb9c5741589c5132b107db8f02d3af13ea38f3",
+      "verifiedAt": "2026-12-30T17:44:44.265Z",
+      "confidence": 0.96,
+      "assignees": [
+        "bryanchen-d"
       ]
     },
     {
@@ -1135,6 +1285,38 @@
       "assignees": []
     },
     {
+      "number": 314513,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 314452,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same discrepancy is tracked in https://github.com/microsoft/vscode/issues/314452, including screenshots and discussion about making both pickers consistent.",
+      "reviewedAt": "2026-12-30T10:13:40.715Z",
+      "contentHash": "5b9de4c4d41d33436532ead214a5705c069884648f1e197fe9bd2fe1d7d69017",
+      "verifiedAt": "2026-12-30T17:44:14.933Z",
+      "confidence": 0.99,
+      "assignees": [
+        "eli-w-king"
+      ]
+    },
+    {
+      "number": 314393,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 27972,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. System-wide configuration defaults are already tracked in https://github.com/microsoft/vscode/issues/27972, including shared Linux teaching environments. Your use case adds the need to default built-in AI features off for students without editing each user's settings; existing mandatory policies are distinct from those defaults.",
+      "reviewedAt": "2026-12-30T10:10:58.475Z",
+      "contentHash": "23e4a793477fae5fdada7d0375b7f25a631cb393e28f2dfec10cad6199a43e40",
+      "verifiedAt": "2026-12-30T17:44:21.280Z",
+      "confidence": 0.96,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
       "number": 314298,
       "lane": "implemented",
       "evidence": {
@@ -1148,6 +1330,23 @@
       "verifiedAt": "2026-12-20T15:24:30.611Z",
       "confidence": 0.95,
       "assignees": []
+    },
+    {
+      "number": 313519,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "48784ebe96ab1bea5edad042fcdcc19b63d44905",
+        "fixedRelease": "1.119.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/48784ebe96ab1bea5edad042fcdcc19b63d44905"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/48784ebe96ab1bea5edad042fcdcc19b63d44905: tool-selection updates now safely return when the chat agent has already been unregistered, preventing this teardown error. The fix shipped in 1.119.0.",
+      "reviewedAt": "2026-12-30T10:10:48.798Z",
+      "contentHash": "f7cb2ab679a32fdb776521dd17ce23efe98eef143b9af7427ee2f9e6c29b9dd6",
+      "verifiedAt": "2026-12-30T17:44:24.537Z",
+      "confidence": 0.97,
+      "assignees": [
+        "bryanchen-d"
+      ]
     },
     {
       "number": 313054,
@@ -1167,6 +1366,152 @@
       ]
     },
     {
+      "number": 311980,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 301876,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed logs and investigation. https://github.com/microsoft/vscode/issues/301876 already tracks GPT agent sessions becoming unusable after HTTP 413, including retries and compaction failing to recover them. Consolidating there; this report adds the macOS GPT-5.4 panel/editAgent failure, request growth to 259048 input tokens, and investigation of attached instructions and inline tool schemas as possible payload contributors.",
+      "reviewedAt": "2026-12-30T10:09:54.501Z",
+      "contentHash": "4262c5267bff9a4a9684ba15bb0262a0838d6fe1a181e168cc64aed350b7f41f",
+      "verifiedAt": "2026-12-30T17:44:20.693Z",
+      "confidence": 0.95,
+      "assignees": [
+        "dileepyavan"
+      ]
+    },
+    {
+      "number": 310125,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 274370,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the unwanted angle-bracket removal tracked in https://github.com/microsoft/vscode/issues/274370. This report adds a Windows C example: an automatic cached suggestion removes `>` from both `_config->ledPort` and `_config->ledPin` with extension 0.43.0.",
+      "reviewedAt": "2026-12-30T10:07:44.365Z",
+      "contentHash": "2c9e411009a665025029d2c6f18c477f2fe914ad63aa37f04773e50e1cf242db",
+      "verifiedAt": "2026-12-30T17:44:07.104Z",
+      "confidence": 0.92,
+      "assignees": [
+        "minsa110"
+      ]
+    },
+    {
+      "number": 308830,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "e45ed3dfd50ccf55be97d4768728136cd5f79966",
+        "fixedRelease": "1.128.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/e45ed3dfd50ccf55be97d4768728136cd5f79966"
+      },
+      "comment": "Thanks for the report. https://github.com/microsoft/vscode/commit/e45ed3dfd50ccf55be97d4768728136cd5f79966 adds a fallback for chat-title generation when gpt-4o-mini is unavailable, using the server-designated utility model instead. The fix shipped in 1.128.0.",
+      "reviewedAt": "2026-12-30T10:07:32.482Z",
+      "contentHash": "36028b6e8166edc49ccb4a711772176a5ec8c7c94ff3e85716b6ed7f6642611e",
+      "verifiedAt": "2026-12-30T17:44:04.170Z",
+      "confidence": 0.91,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 307850,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 4490,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Built-in macro recording and playback is tracked in https://github.com/microsoft/vscode/issues/4490. This report also requests mouse-click recording, shortcut-controlled playback without naming the recording, and optional named saving; those requirements belong in the same discussion.",
+      "reviewedAt": "2026-12-30T10:04:33.770Z",
+      "contentHash": "b296147e030d27cb906fecfc3a412bfd9eaaeb5c037d3e78b3386c7c556b4297",
+      "verifiedAt": "2026-12-30T17:43:43.218Z",
+      "confidence": 0.93,
+      "assignees": [
+        "dileepyavan"
+      ]
+    },
+    {
+      "number": 307540,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "4c5aa925b2a8bc4bdce13d52de188e8ce34ca01f",
+        "fixedRelease": "1.125.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/4c5aa925b2a8bc4bdce13d52de188e8ce34ca01f"
+      },
+      "comment": "Thanks for the report. This routing path was changed in https://github.com/microsoft/vscode/commit/4c5aa925b2a8bc4bdce13d52de188e8ce34ca01f: with `github.copilot.chat.searchSubagent.useAgenticProxy` enabled, searchSubagent now selects an advertised search-agent model and falls back to the main agent endpoint if none is available, rather than requesting the old hard-coded proxy model. The fix shipped in 1.125.0.",
+      "reviewedAt": "2026-12-30T10:05:20.191Z",
+      "contentHash": "7cb5ff6b970cc8aa29758d8629b4a26b38767c776301928d60295602be07848a",
+      "verifiedAt": "2026-12-30T17:43:51.320Z",
+      "confidence": 0.94,
+      "assignees": [
+        "24anisha"
+      ]
+    },
+    {
+      "number": 306728,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 306727,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This repeats https://github.com/microsoft/vscode/issues/306727 with identical logs and details, so we can track the incorrect SQL table-name suggestion there.",
+      "reviewedAt": "2026-12-30T10:04:20.863Z",
+      "contentHash": "396f43b656216d786609a6f91f2c0930ccd6583493da91a0a4612b9206b86f57",
+      "verifiedAt": "2026-12-30T17:43:36.263Z",
+      "confidence": 0.99,
+      "assignees": [
+        "minsa110"
+      ]
+    },
+    {
+      "number": 305157,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 307385,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. The automatic 'Start implementation' request and transition out of Plan mode are tracked in https://github.com/microsoft/vscode/issues/307385. Your Windows UNC workspace context, recurrence in 1.118.1, and repeated task_complete prompts are useful additional evidence for that discussion.",
+      "reviewedAt": "2026-12-30T10:01:40.154Z",
+      "contentHash": "ab8cec7f0f02318c04f47990b25a0c90f3f4ae1e292a2562f332f76523d69531",
+      "verifiedAt": "2026-12-30T17:43:29.722Z",
+      "confidence": 0.9,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 303415,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 193789,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches the debug-control pressed-state problem tracked in https://github.com/microsoft/vscode/issues/193789. Although an earlier comment there reported a correction, this provides a later recurrence: March 20 Insiders, start debugging, then hold the mouse down on the workspace name; the recording documents the unrelated button highlights.",
+      "reviewedAt": "2026-12-30T09:59:36.222Z",
+      "contentHash": "05682aaf30ca78480b860f78b396194664d0a53a164d3ce0b49b13eaa18d97c9",
+      "verifiedAt": "2026-12-30T17:43:23.403Z",
+      "confidence": 0.88,
+      "assignees": [
+        "eli-w-king"
+      ]
+    },
+    {
+      "number": 300433,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 274370,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/274370, which tracks next edit suggestions removing angle brackets from valid code. Your Windows example with extension 0.39.0, changing `=>` to `=`, adds another concrete case to that report.",
+      "reviewedAt": "2026-12-30T09:55:17.561Z",
+      "contentHash": "8bf4af3619120f3959744222f827e0526cb807fc2dbfb5c6b4e51ccfdcb3d80c",
+      "verifiedAt": "2026-12-30T17:43:20.900Z",
+      "confidence": 0.96,
+      "assignees": [
+        "minsa110"
+      ]
+    },
+    {
       "number": 299062,
       "lane": "implemented",
       "evidence": {
@@ -1181,6 +1526,22 @@
       "confidence": 0.95,
       "assignees": [
         "mrleemurray"
+      ]
+    },
+    {
+      "number": 298641,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253136,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. We’re tracking Copilot request failures in https://github.com/microsoft/vscode/issues/253136. The useful distinguishing detail here is that GPT-5.1 Codex returns HTTP 400 “No valid deployments to route to” on Windows, while GPT-5.2 Codex works; the request IDs are included above.",
+      "reviewedAt": "2026-12-30T09:52:05.242Z",
+      "contentHash": "ab92f5f4b5980160dba2a9333b84b234f4b9b818dd0cc07384f41ef4ba385d8d",
+      "verifiedAt": "2026-12-30T17:43:02.028Z",
+      "confidence": 0.87,
+      "assignees": [
+        "dileepyavan"
       ]
     },
     {
@@ -1212,6 +1573,38 @@
       "verifiedAt": "2026-12-22T16:51:12.309Z",
       "confidence": 0.88,
       "assignees": []
+    },
+    {
+      "number": 296554,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 293801,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the additional report. This continues the Opus 4.6 connection failures you reported in https://github.com/microsoft/vscode/issues/293801, where troubleshooting is already underway. This report adds request ID `f2a6bcbc-eae6-4775-95e9-10096f9c3d53` from Copilot Chat 0.37.7 on VS Code 1.109.5, with the same error across your Linux SSH workspaces; let's keep the investigation together there.",
+      "reviewedAt": "2026-12-30T09:50:04.792Z",
+      "contentHash": "a2e200cafb95e7764eadfab55332761aa8fd4efa7b6bde144e9e4fd65c0d35b1",
+      "verifiedAt": "2026-12-30T17:42:38.904Z",
+      "confidence": 0.95,
+      "assignees": [
+        "samvantran"
+      ]
+    },
+    {
+      "number": 295418,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 295417,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This repeats your report at https://github.com/microsoft/vscode/issues/295417, including the same completion and diagnostics. Let's keep the investigation together there.",
+      "reviewedAt": "2026-12-30T09:48:02.150Z",
+      "contentHash": "0bbb26a6e5153248ca8098dc9d92d09c3e4c2dc3b65b5423df3f247e23e6b8d1",
+      "verifiedAt": "2026-12-30T17:42:29.708Z",
+      "confidence": 0.99,
+      "assignees": [
+        "minsa110"
+      ]
     },
     {
       "number": 295044,
@@ -1258,6 +1651,39 @@
       "confidence": 0.87,
       "assignees": [
         "dmitrivMS"
+      ]
+    },
+    {
+      "number": 293562,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 287667,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/287667: Plan → Open in Editor creates a file outside the workspace that cannot be saved. This report also confirms the failure on macOS in Stable 1.109.4 and Insiders 1.110.0.",
+      "reviewedAt": "2026-12-30T09:45:34.059Z",
+      "contentHash": "7484b13da3c7d9c4013a3301e2dfc240e5478233478a75983e047cc9f15f6555",
+      "verifiedAt": "2026-12-30T17:42:19.486Z",
+      "confidence": 0.96,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 293309,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "a32f113891ac1aff5f04e8cd32a8be49fd0d01d2",
+        "fixedRelease": "1.122.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/a32f113891ac1aff5f04e8cd32a8be49fd0d01d2"
+      },
+      "comment": "Thanks for the request. Larger context windows are now supported through the model picker's Context Size option (`contextSize`), implemented in https://github.com/microsoft/vscode/commit/a32f113891ac1aff5f04e8cd32a8be49fd0d01d2. For models offering multiple sizes, you can select the larger window; availability depends on the selected model and your account's supported capabilities. The fix shipped in 1.122.0.",
+      "reviewedAt": "2026-12-30T09:46:22.299Z",
+      "contentHash": "55738458c30fc03fb6c7ace3892413b5c59287ba8387b326da8cc4edc487398b",
+      "verifiedAt": "2026-12-30T17:42:38.394Z",
+      "confidence": 0.88,
+      "assignees": [
+        "samvantran"
       ]
     },
     {
@@ -1308,6 +1734,74 @@
       "assignees": []
     },
     {
+      "number": 292066,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "64e5e9cdcd526d180b85d9de4d91f314d67e5296",
+        "fixedRelease": "1.110.1",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/64e5e9cdcd526d180b85d9de4d91f314d67e5296"
+      },
+      "comment": "Thanks for the report. Stopped question forms are now invalidated by https://github.com/microsoft/vscode/commit/64e5e9cdcd526d180b85d9de4d91f314d67e5296. The current cancellation path also marks unanswered questions as skipped without submitting their default selections, addressing the abandoned form appearing alongside your follow-up prompt. The fix shipped in 1.110.1.",
+      "reviewedAt": "2026-12-30T09:44:40.932Z",
+      "contentHash": "2dfd9b48dfb319dad7f752603b8b07639c714d1e4b6cc6ca818a66020f9a874a",
+      "verifiedAt": "2026-12-30T17:42:15.245Z",
+      "confidence": 0.88,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 291880,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "8470b2cbd7b6ea42d3a20e44e08882ec65bf4fba",
+        "fixedRelease": "1.110.1",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/8470b2cbd7b6ea42d3a20e44e08882ec65bf4fba"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/8470b2cbd7b6ea42d3a20e44e08882ec65bf4fba: the question carousel no longer combines a native “Submit” tooltip with a stale custom “Next” tooltip. The fix shipped in 1.110.1.",
+      "reviewedAt": "2026-12-30T09:44:13.723Z",
+      "contentHash": "8fa947b439b8bdb0554950fe7f7b44663508ed398cfb497adca58c0215f6b97b",
+      "verifiedAt": "2026-12-30T17:42:12.876Z",
+      "confidence": 0.94,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 291878,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "fd9aeb781cfb30c420802b253681228dd9c40733",
+        "fixedRelease": "1.110.1",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/fd9aeb781cfb30c420802b253681228dd9c40733"
+      },
+      "comment": "Thanks for the report. Keyboard-first question answering was added in https://github.com/microsoft/vscode/commit/fd9aeb781cfb30c420802b253681228dd9c40733: use arrows or number keys to choose an answer, the number beside the custom-answer field to focus it, and Enter to advance or submit. `workbench.action.chat.focusQuestionCarousel` (Ctrl/Cmd+Shift+A) reaches the questions, while `workbench.action.chat.previousQuestion` and `workbench.action.chat.nextQuestion` (Alt+P / Alt+N) navigate between them. This covers the pictured workflow, so this can be closed as completed. The fix shipped in 1.110.1.",
+      "reviewedAt": "2026-12-30T09:44:50.531Z",
+      "contentHash": "f6377c4ebe9fe71b3cacfe00e67a25e303dc72830e48734e9c0b82484af4c1a5",
+      "verifiedAt": "2026-12-30T17:42:06.122Z",
+      "confidence": 0.9,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 291458,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "52c040f24c19b99773549919923307ee86a92827",
+        "fixedRelease": "1.109.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/52c040f24c19b99773549919923307ee86a92827"
+      },
+      "comment": "Thanks for the feedback. Custom-answer inputs were added in https://github.com/microsoft/vscode/commit/52c040f24c19b99773549919923307ee86a92827. Questions now offer an “Enter custom answer” field by default, so you can type “esbuild” directly rather than compose a separate numbered response. The fix shipped in 1.109.0.",
+      "reviewedAt": "2026-12-30T09:44:15.101Z",
+      "contentHash": "a22590a87a978a6fbdeac41434793868a2e7ecd388d84aa190eef0a39db364cb",
+      "verifiedAt": "2026-12-30T17:41:59.699Z",
+      "confidence": 0.91,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
       "number": 288259,
       "lane": "implemented",
       "evidence": {
@@ -1341,6 +1835,136 @@
       ]
     },
     {
+      "number": 287898,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253126,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. This empty-response error is tracked in https://github.com/microsoft/vscode/issues/253126. Carrying over your details: agent prompting on Windows 10 with VS Code 1.108.0 and Copilot Chat 0.36.1; request ID e67c6d64-9dcb-46bc-b6d6-b465e474fdf0.",
+      "reviewedAt": "2026-12-30T09:38:15.576Z",
+      "contentHash": "30c89506ab843d17cbce0368c39b6aafc14ecc96a6634166df04c0c83518de6f",
+      "verifiedAt": "2026-12-30T17:41:27.268Z",
+      "confidence": 0.91,
+      "assignees": [
+        "samvantran"
+      ]
+    },
+    {
+      "number": 285483,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 255613,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same suggestions returning after dismissal is tracked in https://github.com/microsoft/vscode/issues/255613. This report adds a Windows HTML/CSS example served from cache, recurrence after Backspace as well as Escape, and the need to snooze suggestions to continue typing.",
+      "reviewedAt": "2026-12-30T09:34:52.399Z",
+      "contentHash": "08da011cc1e4885330249ce1ef71b1d244027661034b8ad1d3dc1640fee3ce6d",
+      "verifiedAt": "2026-12-30T17:41:19.683Z",
+      "confidence": 0.93,
+      "assignees": [
+        "minsa110"
+      ]
+    },
+    {
+      "number": 285425,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 285370,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This repeats your earlier report at https://github.com/microsoft/vscode/issues/285370. Please continue there, including the additional detail that multiple models are affected and the request IDs already requested for investigation.",
+      "reviewedAt": "2026-12-30T09:34:12.394Z",
+      "contentHash": "2b012e033d3bf4df29add3584eef9a0c263ed1d01bfc25196e214451f2e78cae",
+      "verifiedAt": "2026-12-30T17:41:00.517Z",
+      "confidence": 0.99,
+      "assignees": [
+        "samvantran"
+      ]
+    },
+    {
+      "number": 285321,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "92e2edc708e9e07c0e0fb165e3acdda329cc5537",
+        "fixedRelease": "1.110.1",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/92e2edc708e9e07c0e0fb165e3acdda329cc5537"
+      },
+      "comment": "Thanks for the request. Copilot Chat now includes `vscode_askQuestions`, which presents structured questions with single-select, multi-select, and freeform answers directly in chat. This capability was implemented in https://github.com/microsoft/vscode/commit/92e2edc708e9e07c0e0fb165e3acdda329cc5537, covering the requested AskUserQuestion equivalent. The fix shipped in 1.110.1.",
+      "reviewedAt": "2026-12-30T09:34:36.507Z",
+      "contentHash": "ecce7f139bae2e14e8c6c2aa44d5bcbdb6c72f6bd1f421d3d95968f24a89cfa3",
+      "verifiedAt": "2026-12-30T17:41:11.585Z",
+      "confidence": 0.96,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 284952,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 283075,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the feedback. We're tracking intrusive suggestions and faster controls in https://github.com/microsoft/vscode/issues/283075, including suggestions returning after Escape. This report adds the request for a reversible gesture such as double Escape while keeping ordinary variable-name completion available, and notes that the repeated suggestions were unrelated to the intended code.\n\nYou can already assign a keyboard shortcut to `github.copilot.chat.completions.toggle` to toggle Copilot inline suggestions without disabling ordinary language completions.",
+      "reviewedAt": "2026-12-30T09:33:01.471Z",
+      "contentHash": "cc9d0404e909dcd497b47a5aaf664d85de56a16e47779690272258ab4e335478",
+      "verifiedAt": "2026-12-30T17:40:53.193Z",
+      "confidence": 0.95,
+      "assignees": [
+        "minsa110"
+      ]
+    },
+    {
+      "number": 284338,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253136,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. We're tracking this request failure in https://github.com/microsoft/vscode/issues/253136, which already includes the same HTTP 400 `invalid_tool_call_format` error. This report adds Windows-to-Linux SSH details, request identifiers, and confirmations of repeated failures.",
+      "reviewedAt": "2026-12-30T09:30:35.815Z",
+      "contentHash": "8f0a92db67ee59e8417553bebf9a8f4633585af8f720f6be941adddbdb3378ed",
+      "verifiedAt": "2026-12-30T17:40:33.303Z",
+      "confidence": 0.9,
+      "assignees": [
+        "samvantran"
+      ]
+    },
+    {
+      "number": 284028,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "994207d78e7578f23ca73d156be30e1f136a7b8b",
+        "fixedRelease": "1.108.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/994207d78e7578f23ca73d156be30e1f136a7b8b"
+      },
+      "comment": "Thanks for the report. The suggestion-text click regression was fixed in https://github.com/microsoft/vscode/commit/0ba75140af5d7cdcd2cfd26075286520b9eaab63, and the gutter checkmark in https://github.com/microsoft/vscode/commit/994207d78e7578f23ca73d156be30e1f136a7b8b. Both fixes shipped in 1.107.1, restoring mouse acceptance of suggestions. The fix shipped in 1.108.0.",
+      "reviewedAt": "2026-12-30T09:31:29.265Z",
+      "contentHash": "c0801afd51e708b490c6f9604ca25386831c901bec62e070bb8962cae3a38762",
+      "verifiedAt": "2026-12-30T17:40:47.256Z",
+      "confidence": 0.94,
+      "assignees": [
+        "minsa110"
+      ]
+    },
+    {
+      "number": 283706,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 281832,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the additional context. Your earlier report at https://github.com/microsoft/vscode/issues/281832 tracks the same response-length failures and consumed requests without useful output. This report adds reproduction on Insiders 1.108.0 with extension 0.36.2025121501 and your comparison with direct Claude Opus 4.5 and ChatGPT 5.2 access; those details belong with the existing investigation.",
+      "reviewedAt": "2026-12-30T09:29:53.183Z",
+      "contentHash": "b33ba75c160140f89564808156d5edee21867e936557a4541d402a8759d99f54",
+      "verifiedAt": "2026-12-30T17:40:25.536Z",
+      "confidence": 0.96,
+      "assignees": [
+        "samvantran"
+      ]
+    },
+    {
       "number": 281128,
       "lane": "implemented",
       "evidence": {
@@ -1371,6 +1995,55 @@
       "assignees": []
     },
     {
+      "number": 277914,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "878df8b75520013cd844b32285fa19e6d0b2286f",
+        "fixedRelease": "1.110.1",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/878df8b75520013cd844b32285fa19e6d0b2286f"
+      },
+      "comment": "Thanks for the request. https://github.com/microsoft/vscode/commit/878df8b75520013cd844b32285fa19e6d0b2286f separates selfhosting into Core - Transpile and Core - Typecheck. `pnpm run watch-client-transpile` provides esbuild watch mode, while `pnpm run watch-client` performs no-emit type checking, covering both requested capabilities. The fix shipped in 1.110.1.",
+      "reviewedAt": "2026-12-30T09:23:40.681Z",
+      "contentHash": "cf65eb0e67531580c3f20375de24243192709033377786f4e82f95b755b65538",
+      "verifiedAt": "2026-12-30T17:40:01.761Z",
+      "confidence": 0.94,
+      "assignees": [
+        "bryanchen-d"
+      ]
+    },
+    {
+      "number": 277729,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 260720,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. This Kiro-style workflow is already tracked in https://github.com/microsoft/vscode/issues/260720, including the requirements.md, design.md, and tasks.md structure detailed in https://github.com/microsoft/vscode/issues/261159. Your emphasis on architecture, product specifications, and task tracking fits that existing request.",
+      "reviewedAt": "2026-12-30T09:23:10.426Z",
+      "contentHash": "cb8b794ecce7a91bb05dfa940ee1d4e2e7ae16399ef5c7c1c546137fd555eb9c",
+      "verifiedAt": "2026-12-30T17:39:48.552Z",
+      "confidence": 0.96,
+      "assignees": [
+        "digitarald"
+      ]
+    },
+    {
+      "number": 266125,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 263535,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the request. Support for custom providers in Copilot code completions is tracked in https://github.com/microsoft/vscode/issues/263535. CAPIClientImpl is an internal implementation, not a public provider-configuration API.",
+      "reviewedAt": "2026-12-30T09:15:29.805Z",
+      "contentHash": "4378bfc3faa0d05ca612e14a1008c8795c863a90f61884f087403b8cbe58f369",
+      "verifiedAt": "2026-12-30T17:39:02.797Z",
+      "confidence": 0.88,
+      "assignees": [
+        "bamurtaugh"
+      ]
+    },
+    {
       "number": 257888,
       "lane": "duplicate",
       "evidence": {
@@ -1384,6 +2057,22 @@
       "confidence": 0.94,
       "assignees": [
         "TylerLeonhardt"
+      ]
+    },
+    {
+      "number": 256994,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253130,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. Incorrect Responsible AI blocking is tracked in https://github.com/microsoft/vscode/issues/253130. This report adds a text-only example: pasting frontend filenames while troubleshooting Flask's missing build output triggered filtering without an attached screenshot.",
+      "reviewedAt": "2026-12-30T09:13:25.843Z",
+      "contentHash": "7c5a797b023c5b5e9e71521989014361f9c7d405bc78bcfb8d831cb43bb9dc31",
+      "verifiedAt": "2026-12-30T17:38:46.244Z",
+      "confidence": 0.94,
+      "assignees": [
+        "digitarald"
       ]
     },
     {
@@ -1403,6 +2092,23 @@
         "chryw",
         "mrleemurray",
         "Copilot"
+      ]
+    },
+    {
+      "number": 253880,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 253126,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the report. We're consolidating these empty-response failures in https://github.com/microsoft/vscode/issues/253126. Relevant details here are the macOS report on VS Code 1.101.2/Copilot Chat 0.28.5, the Gemini 2.5 Pro confirmation, and the possible truncation explanation at https://github.com/microsoft/vscode/issues/301448#issuecomment-5822970010; that explanation has not been confirmed for this report.",
+      "reviewedAt": "2026-12-30T09:12:01.812Z",
+      "contentHash": "76e96572a4f4982c251f907aebce93424e55f1e0ff508595309e66f12e2a98f9",
+      "verifiedAt": "2026-12-30T17:38:39.543Z",
+      "confidence": 0.92,
+      "assignees": [
+        "samvantran",
+        "thispaul"
       ]
     },
     {
@@ -1469,6 +2175,23 @@
       "confidence": 0.94,
       "assignees": [
         "deepak1556"
+      ]
+    },
+    {
+      "number": 172090,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "77cec55e495ea7b9dceee6f589c781799e325d20",
+        "fixedRelease": "1.97.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/77cec55e495ea7b9dceee6f589c781799e325d20"
+      },
+      "comment": "Thanks for the report. This was fixed in https://github.com/microsoft/vscode/commit/77cec55e495ea7b9dceee6f589c781799e325d20: remote sessions now show generic Git installation guidance instead of the local platform's download button, so a tunnel to Linux no longer offers Git for Windows. The fix shipped in 1.97.0.",
+      "reviewedAt": "2026-12-30T09:09:18.578Z",
+      "contentHash": "160a9204df6c40fd7383622e4a1f2ba1d12b8a7346723fba26ded199c43a3e67",
+      "verifiedAt": "2026-12-30T17:38:39.209Z",
+      "confidence": 0.97,
+      "assignees": [
+        "digitarald"
       ]
     },
     {
