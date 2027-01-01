@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2027-01-01T10:23:50.784Z",
+  "generatedAt": "2027-01-01T17:45:37.400Z",
   "skipped": {
     "canonical-is-candidate": 8,
     "canonical-kind": 13,
     "canonical-less-tracked": 8,
     "canonical-meta-quiet": 1,
-    "closed": 2850,
+    "closed": 2851,
     "dismissed": 13,
     "fix-predates-issue": 2,
     "linked-pr": 2,
     "opted-out": 4,
-    "out-of-lane": 208,
+    "out-of-lane": 210,
     "release-too-fresh": 5,
     "reopened": 7,
     "reporter-commented-after-fix": 3,
-    "unreleased": 7,
-    "updated-since-review": 8,
+    "unreleased": 8,
+    "updated-since-review": 6,
     "verdict-refuted": 190,
-    "verdict-unverifiable": 70
+    "verdict-unverifiable": 71
   },
   "policy": {
     "lanes": [
@@ -33,6 +33,54 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 355268,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 296608,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed reproduction. This reaches the same fragment-sensitive search failure tracked in https://github.com/microsoft/vscode/issues/296608. The Markdown-preview trigger, arbitrary heading anchors, and reproduction with extensions disabled are useful additional evidence; the terminal-only change in https://github.com/microsoft/vscode/pull/343538 does not cover this case.",
+      "reviewedAt": "2027-01-01T16:45:24.662Z",
+      "contentHash": "8a5e2bddd471269d7548c8cdb93970ff218cfcf784430a10e292e018cbfe23a7",
+      "verifiedAt": "2027-01-01T17:34:37.888Z",
+      "confidence": 0.92,
+      "assignees": [
+        "osortega"
+      ]
+    },
+    {
+      "number": 355172,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 334093,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. The same embeddings HTTP 422 failure blocking deferred MCP tool discovery, including Agent Host sessions, is tracked in https://github.com/microsoft/vscode/issues/334093. Your Windows report reproduces with Atlassian alone and includes a cache 404 warning; those details are useful additional evidence, although the oversized-description cause identified there is not yet confirmed for your setup.",
+      "reviewedAt": "2027-01-01T16:50:03.445Z",
+      "contentHash": "9c75eaa5f343f38d09a8a9a7a191c774c3560e9cbfa257e8c2699566089ebaf3",
+      "verifiedAt": "2027-01-01T17:34:24.387Z",
+      "confidence": 0.9,
+      "assignees": [
+        "bhavyaus"
+      ]
+    },
+    {
+      "number": 355133,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 332085,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the detailed report. The same local-versus-remote BYOK model-picker failure is tracked in https://github.com/microsoft/vscode/issues/332085, including Remote-SSH and missing explanatory feedback. Your Windows 1.151.1-to-Linux setup, affected Anthropic/OpenAI/custom-endpoint providers, and concern about the Local harness workaround are useful additional context for that issue.",
+      "reviewedAt": "2027-01-01T16:50:39.604Z",
+      "contentHash": "170bd2f7cb155fe454b2ace5162a618b2573216d943de95dfb3680bdec49c3c3",
+      "verifiedAt": "2027-01-01T17:34:32.078Z",
+      "confidence": 0.92,
+      "assignees": [
+        "vritant24"
+      ]
+    },
     {
       "number": 355125,
       "lane": "duplicate",
@@ -464,22 +512,6 @@
       ]
     },
     {
-      "number": 351907,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 346896,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the Fedora 45 x64 verifier crash documented in https://github.com/microsoft/vscode/issues/346896#issuecomment-7402433252: both show SIGABRT with matching native stack offsets on VS Code 1.149.0. This report adds reproduction while installing or updating indent-rainbow 8.4.0; the failure is in VS Code's bundled verifier, not evidence of an indent-rainbow defect.",
-      "reviewedAt": "2026-12-04T16:52:25.319Z",
-      "contentHash": "9d0a5347b8283e42d0db8620e925acd0e91ffff32aebef054346df1a3cf04eb8",
-      "verifiedAt": "2026-12-04T17:30:26.260Z",
-      "confidence": 0.94,
-      "assignees": [
-        "sandy081"
-      ]
-    },
-    {
       "number": 351732,
       "lane": "duplicate",
       "evidence": {
@@ -828,6 +860,23 @@
       "confidence": 0.94,
       "assignees": [
         "lszomoru"
+      ]
+    },
+    {
+      "number": 342793,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "f9eda2440cbde3d0ee64e1a7c7e238991b2301f5",
+        "fixedRelease": "1.143.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/f9eda2440cbde3d0ee64e1a7c7e238991b2301f5"
+      },
+      "comment": "Thanks for the detailed reproduction and diagnostic controls. This case is addressed by https://github.com/microsoft/vscode/commit/f9eda2440cbde3d0ee64e1a7c7e238991b2301f5: canonical sessions remain listed even when existing row or payload markers incorrectly identify them as backing sessions, while native backings stay hidden. Database edits are not needed for that visibility recovery. I could not verify the shipping release or a stable backport. The fix shipped in 1.143.0.",
+      "reviewedAt": "2027-01-01T16:53:58.038Z",
+      "contentHash": "ee4e28850774d5d18ac242ea14a35a74747439b9d1613a66d241dcde1d10129a",
+      "verifiedAt": "2027-01-01T17:34:21.592Z",
+      "confidence": 0.94,
+      "assignees": [
+        "sandy081"
       ]
     },
     {
@@ -1738,6 +1787,22 @@
       ]
     },
     {
+      "number": 288297,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 288269,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. The same cloud session appearing twice is already tracked in https://github.com/microsoft/vscode/issues/288269. This report adds the macOS ARM64 observation on Insiders 1.109; the later local-plus-cloud delegation example is distinct from two entries for one cloud session.",
+      "reviewedAt": "2027-01-01T17:00:37.070Z",
+      "contentHash": "e902c95efc0ed9fb22afecbaae62bfc8ee3b2e287094ad2b3d6ccd78921f1cb2",
+      "verifiedAt": "2027-01-01T17:34:03.858Z",
+      "confidence": 0.87,
+      "assignees": [
+        "osortega"
+      ]
+    },
+    {
       "number": 288259,
       "lane": "implemented",
       "evidence": {
@@ -2077,6 +2142,23 @@
       "confidence": 0.92,
       "assignees": [
         "sbatten"
+      ]
+    },
+    {
+      "number": 183560,
+      "lane": "implemented",
+      "evidence": {
+        "fixedSha": "e741ef491b3b5312a0482c777c2c472193fa3b93",
+        "fixedRelease": "1.102.0",
+        "fixUrl": "https://github.com/microsoft/vscode/commit/e741ef491b3b5312a0482c777c2c472193fa3b93"
+      },
+      "comment": "Thanks for the request. Timestamp-based filenames are now supported by `markdown.copyFiles.destination`: `${isoTime}` was added in https://github.com/microsoft/vscode/commit/e741ef491b3b5312a0482c777c2c472193fa3b93 and supports regex formatting, as shown in the latest comment. For a simple Windows-safe filename, use `\"markdown.copyFiles.destination\": { \"**/*\": \"images/${unixTime}.${fileExtName}\" }`. This covers the original date/time naming request; GUID generation and a paste-time naming prompt are not included. The fix shipped in 1.102.0.",
+      "reviewedAt": "2027-01-01T17:06:14.565Z",
+      "contentHash": "6df61398a772b70c638cda9bdf92fc90dfbddd66f16aae577c8968b9a5a6fd65",
+      "verifiedAt": "2027-01-01T17:33:50.525Z",
+      "confidence": 0.94,
+      "assignees": [
+        "dmitrivMS"
       ]
     },
     {

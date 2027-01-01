@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2027-01-01T10:23:52.082Z",
+  "generatedAt": "2027-01-01T17:45:38.834Z",
   "skipped": {
     "already-asked": 124,
-    "assigned": 564,
-    "closed": 1643,
+    "assigned": 566,
+    "closed": 1644,
     "dismissed": 1,
     "milestone": 40,
     "reopened": 4,
@@ -24,6 +24,18 @@
     ]
   },
   "candidates": [
+    {
+      "number": 355233,
+      "comment": "Thanks for the report and attached diagnostics. Please provide the exact Git operation and error message, the steps leading to a stall, and whether the affected chat is VS Code Chat, the Agents window, or the Codex extension. During a slowdown, please capture a performance profile using Developer: Show Running Extensions and include the Git output log and relevant chat or agent logs, with sensitive content removed. Please also note whether the same sequence occurs on the latest VS Code build. Issues marked info-needed automatically close after 7 days without a reply.",
+      "reviewedAt": "2027-01-01T16:46:17.284Z",
+      "verifiedAt": "2027-01-01T17:34:33.245Z",
+      "contentHash": "3574ddb853883f10eb48b7378694f55032ffe9674a00fd2697be1c6967429e2a",
+      "itemCreatedAt": "2026-12-31T14:38:31Z",
+      "itemUpdatedAt": "2026-12-31T14:48:12Z",
+      "assignees": [
+        "lszomoru"
+      ]
+    },
     {
       "number": 291599,
       "comment": "Thanks for the report. Could you provide your VS Code and OS versions, confirm that `git.blame.editorDecoration.enabled` is `true`, and describe the command or view used to open the diff? Please also say which side you clicked, whether it compares working-tree changes, staged changes, or commits, and whether blame appears for the same file in a normal editor. If an extension opens the diff, please name it.\n\nIssues marked `info-needed` automatically close after 7 days without a reply.",
