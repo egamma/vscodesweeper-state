@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "target": "microsoft/vscode",
-  "generatedAt": "2027-01-01T17:45:37.400Z",
+  "generatedAt": "2027-01-02T16:25:53.607Z",
   "skipped": {
-    "canonical-is-candidate": 8,
-    "canonical-kind": 13,
-    "canonical-less-tracked": 8,
+    "canonical-is-candidate": 7,
+    "canonical-kind": 12,
+    "canonical-less-tracked": 5,
     "canonical-meta-quiet": 1,
-    "closed": 2851,
+    "closed": 2870,
     "dismissed": 13,
     "fix-predates-issue": 2,
     "linked-pr": 2,
     "opted-out": 4,
-    "out-of-lane": 210,
+    "out-of-lane": 211,
     "release-too-fresh": 5,
-    "reopened": 7,
+    "reopened": 8,
     "reporter-commented-after-fix": 3,
     "unreleased": 8,
     "updated-since-review": 6,
-    "verdict-refuted": 190,
-    "verdict-unverifiable": 71
+    "verdict-refuted": 189,
+    "verdict-unverifiable": 72
   },
   "policy": {
     "lanes": [
@@ -33,6 +33,22 @@
     "includeAssignees": []
   },
   "candidates": [
+    {
+      "number": 355405,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 355408,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the contribution. This is identical to https://github.com/microsoft/vscode/issues/355408, which is already linked to your implementation PR at https://github.com/microsoft/vscode/pull/355409. Let's consolidate tracking there.",
+      "reviewedAt": "2027-01-02T15:29:52.052Z",
+      "contentHash": "ff0d32f6ca336945e8765c1ec433850806774c09f71353e123f6e35dff7d8b71",
+      "verifiedAt": "2027-01-02T16:17:58.018Z",
+      "confidence": 0.99,
+      "assignees": [
+        "hediet"
+      ]
+    },
     {
       "number": 355268,
       "lane": "duplicate",
@@ -1367,22 +1383,6 @@
       ]
     },
     {
-      "number": 310125,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 274370,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches the unwanted angle-bracket removal tracked in https://github.com/microsoft/vscode/issues/274370. This report adds a Windows C example: an automatic cached suggestion removes `>` from both `_config->ledPort` and `_config->ledPin` with extension 0.43.0.",
-      "reviewedAt": "2026-12-30T10:07:44.365Z",
-      "contentHash": "2c9e411009a665025029d2c6f18c477f2fe914ad63aa37f04773e50e1cf242db",
-      "verifiedAt": "2026-12-30T17:44:07.104Z",
-      "confidence": 0.92,
-      "assignees": [
-        "minsa110"
-      ]
-    },
-    {
       "number": 308830,
       "lane": "implemented",
       "evidence": {
@@ -1433,22 +1433,6 @@
       ]
     },
     {
-      "number": 306728,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 306727,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This repeats https://github.com/microsoft/vscode/issues/306727 with identical logs and details, so we can track the incorrect SQL table-name suggestion there.",
-      "reviewedAt": "2026-12-30T10:04:20.863Z",
-      "contentHash": "396f43b656216d786609a6f91f2c0930ccd6583493da91a0a4612b9206b86f57",
-      "verifiedAt": "2026-12-30T17:43:36.263Z",
-      "confidence": 0.99,
-      "assignees": [
-        "minsa110"
-      ]
-    },
-    {
       "number": 305157,
       "lane": "duplicate",
       "evidence": {
@@ -1478,22 +1462,6 @@
       "confidence": 0.88,
       "assignees": [
         "eli-w-king"
-      ]
-    },
-    {
-      "number": 300433,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 274370,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This matches https://github.com/microsoft/vscode/issues/274370, which tracks next edit suggestions removing angle brackets from valid code. Your Windows example with extension 0.39.0, changing `=>` to `=`, adds another concrete case to that report.",
-      "reviewedAt": "2026-12-30T09:55:17.561Z",
-      "contentHash": "8bf4af3619120f3959744222f827e0526cb807fc2dbfb5c6b4e51ccfdcb3d80c",
-      "verifiedAt": "2026-12-30T17:43:20.900Z",
-      "confidence": 0.96,
-      "assignees": [
-        "minsa110"
       ]
     },
     {
@@ -1560,38 +1528,6 @@
       "assignees": []
     },
     {
-      "number": 296554,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 293801,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the additional report. This continues the Opus 4.6 connection failures you reported in https://github.com/microsoft/vscode/issues/293801, where troubleshooting is already underway. This report adds request ID `f2a6bcbc-eae6-4775-95e9-10096f9c3d53` from Copilot Chat 0.37.7 on VS Code 1.109.5, with the same error across your Linux SSH workspaces; let's keep the investigation together there.",
-      "reviewedAt": "2026-12-30T09:50:04.792Z",
-      "contentHash": "a2e200cafb95e7764eadfab55332761aa8fd4efa7b6bde144e9e4fd65c0d35b1",
-      "verifiedAt": "2026-12-30T17:42:38.904Z",
-      "confidence": 0.95,
-      "assignees": [
-        "samvantran"
-      ]
-    },
-    {
-      "number": 295418,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 295417,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This repeats your report at https://github.com/microsoft/vscode/issues/295417, including the same completion and diagnostics. Let's keep the investigation together there.",
-      "reviewedAt": "2026-12-30T09:48:02.150Z",
-      "contentHash": "0bbb26a6e5153248ca8098dc9d92d09c3e4c2dc3b65b5423df3f247e23e6b8d1",
-      "verifiedAt": "2026-12-30T17:42:29.708Z",
-      "confidence": 0.99,
-      "assignees": [
-        "minsa110"
-      ]
-    },
-    {
       "number": 295044,
       "lane": "duplicate",
       "evidence": {
@@ -1652,23 +1588,6 @@
       "confidence": 0.96,
       "assignees": [
         "digitarald"
-      ]
-    },
-    {
-      "number": 293309,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "a32f113891ac1aff5f04e8cd32a8be49fd0d01d2",
-        "fixedRelease": "1.122.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/a32f113891ac1aff5f04e8cd32a8be49fd0d01d2"
-      },
-      "comment": "Thanks for the request. Larger context windows are now supported through the model picker's Context Size option (`contextSize`), implemented in https://github.com/microsoft/vscode/commit/a32f113891ac1aff5f04e8cd32a8be49fd0d01d2. For models offering multiple sizes, you can select the larger window; availability depends on the selected model and your account's supported capabilities. The fix shipped in 1.122.0.",
-      "reviewedAt": "2026-12-30T09:46:22.299Z",
-      "contentHash": "55738458c30fc03fb6c7ace3892413b5c59287ba8387b326da8cc4edc487398b",
-      "verifiedAt": "2026-12-30T17:42:38.394Z",
-      "confidence": 0.88,
-      "assignees": [
-        "samvantran"
       ]
     },
     {
@@ -1836,54 +1755,6 @@
       ]
     },
     {
-      "number": 287898,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 253126,
-        "kind": "meta"
-      },
-      "comment": "Thanks for the report. This empty-response error is tracked in https://github.com/microsoft/vscode/issues/253126. Carrying over your details: agent prompting on Windows 10 with VS Code 1.108.0 and Copilot Chat 0.36.1; request ID e67c6d64-9dcb-46bc-b6d6-b465e474fdf0.",
-      "reviewedAt": "2026-12-30T09:38:15.576Z",
-      "contentHash": "30c89506ab843d17cbce0368c39b6aafc14ecc96a6634166df04c0c83518de6f",
-      "verifiedAt": "2026-12-30T17:41:27.268Z",
-      "confidence": 0.91,
-      "assignees": [
-        "samvantran"
-      ]
-    },
-    {
-      "number": 285483,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 255613,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. The same suggestions returning after dismissal is tracked in https://github.com/microsoft/vscode/issues/255613. This report adds a Windows HTML/CSS example served from cache, recurrence after Backspace as well as Escape, and the need to snooze suggestions to continue typing.",
-      "reviewedAt": "2026-12-30T09:34:52.399Z",
-      "contentHash": "08da011cc1e4885330249ce1ef71b1d244027661034b8ad1d3dc1640fee3ce6d",
-      "verifiedAt": "2026-12-30T17:41:19.683Z",
-      "confidence": 0.93,
-      "assignees": [
-        "minsa110"
-      ]
-    },
-    {
-      "number": 285425,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 285370,
-        "kind": "peer"
-      },
-      "comment": "Thanks for the report. This repeats your earlier report at https://github.com/microsoft/vscode/issues/285370. Please continue there, including the additional detail that multiple models are affected and the request IDs already requested for investigation.",
-      "reviewedAt": "2026-12-30T09:34:12.394Z",
-      "contentHash": "2b012e033d3bf4df29add3584eef9a0c263ed1d01bfc25196e214451f2e78cae",
-      "verifiedAt": "2026-12-30T17:41:00.517Z",
-      "confidence": 0.99,
-      "assignees": [
-        "samvantran"
-      ]
-    },
-    {
       "number": 285321,
       "lane": "implemented",
       "evidence": {
@@ -1901,68 +1772,19 @@
       ]
     },
     {
-      "number": 284952,
+      "number": 285304,
       "lane": "duplicate",
       "evidence": {
-        "canonical": 283075,
-        "kind": "meta"
-      },
-      "comment": "Thanks for the feedback. We're tracking intrusive suggestions and faster controls in https://github.com/microsoft/vscode/issues/283075, including suggestions returning after Escape. This report adds the request for a reversible gesture such as double Escape while keeping ordinary variable-name completion available, and notes that the repeated suggestions were unrelated to the intended code.\n\nYou can already assign a keyboard shortcut to `github.copilot.chat.completions.toggle` to toggle Copilot inline suggestions without disabling ordinary language completions.",
-      "reviewedAt": "2026-12-30T09:33:01.471Z",
-      "contentHash": "cc9d0404e909dcd497b47a5aaf664d85de56a16e47779690272258ab4e335478",
-      "verifiedAt": "2026-12-30T17:40:53.193Z",
-      "confidence": 0.95,
-      "assignees": [
-        "minsa110"
-      ]
-    },
-    {
-      "number": 284338,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 253136,
-        "kind": "meta"
-      },
-      "comment": "Thanks for the report. We're tracking this request failure in https://github.com/microsoft/vscode/issues/253136, which already includes the same HTTP 400 `invalid_tool_call_format` error. This report adds Windows-to-Linux SSH details, request identifiers, and confirmations of repeated failures.",
-      "reviewedAt": "2026-12-30T09:30:35.815Z",
-      "contentHash": "8f0a92db67ee59e8417553bebf9a8f4633585af8f720f6be941adddbdb3378ed",
-      "verifiedAt": "2026-12-30T17:40:33.303Z",
-      "confidence": 0.9,
-      "assignees": [
-        "samvantran"
-      ]
-    },
-    {
-      "number": 284028,
-      "lane": "implemented",
-      "evidence": {
-        "fixedSha": "994207d78e7578f23ca73d156be30e1f136a7b8b",
-        "fixedRelease": "1.108.0",
-        "fixUrl": "https://github.com/microsoft/vscode/commit/994207d78e7578f23ca73d156be30e1f136a7b8b"
-      },
-      "comment": "Thanks for the report. The suggestion-text click regression was fixed in https://github.com/microsoft/vscode/commit/0ba75140af5d7cdcd2cfd26075286520b9eaab63, and the gutter checkmark in https://github.com/microsoft/vscode/commit/994207d78e7578f23ca73d156be30e1f136a7b8b. Both fixes shipped in 1.107.1, restoring mouse acceptance of suggestions. The fix shipped in 1.108.0.",
-      "reviewedAt": "2026-12-30T09:31:29.265Z",
-      "contentHash": "c0801afd51e708b490c6f9604ca25386831c901bec62e070bb8962cae3a38762",
-      "verifiedAt": "2026-12-30T17:40:47.256Z",
-      "confidence": 0.94,
-      "assignees": [
-        "minsa110"
-      ]
-    },
-    {
-      "number": 283706,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 281832,
+        "canonical": 237495,
         "kind": "peer"
       },
-      "comment": "Thanks for the additional context. Your earlier report at https://github.com/microsoft/vscode/issues/281832 tracks the same response-length failures and consumed requests without useful output. This report adds reproduction on Insiders 1.108.0 with extension 0.36.2025121501 and your comparison with direct Claude Opus 4.5 and ChatGPT 5.2 access; those details belong with the existing investigation.",
-      "reviewedAt": "2026-12-30T09:29:53.183Z",
-      "contentHash": "b33ba75c160140f89564808156d5edee21867e936557a4541d402a8759d99f54",
-      "verifiedAt": "2026-12-30T17:40:25.536Z",
-      "confidence": 0.96,
+      "comment": "Thanks for the request. The existing `outline.icons: false` setting should cover this; its failure to hide the notebook Outline's M-and-arrow icons is already tracked in https://github.com/microsoft/vscode/issues/237495. Your report adds that this still occurs in VS Code 1.107.1 with that setting disabled.",
+      "reviewedAt": "2026-10-16T23:31:30.232Z",
+      "contentHash": "4ccf2b514b534b744952c8045d88b722939647c4c1e3d8d22501d9b81e1e7ec7",
+      "verifiedAt": "2026-10-16T23:58:39.018Z",
+      "confidence": 0.95,
       "assignees": [
-        "samvantran"
+        "Yoyokrazy"
       ]
     },
     {
@@ -2029,6 +1851,22 @@
       ]
     },
     {
+      "number": 272812,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 283075,
+        "kind": "meta"
+      },
+      "comment": "Thanks for the thoughtful feedback. We're collecting completion-triggering and single-line suggestion requests in https://github.com/microsoft/vscode/issues/283075. This report adds useful specifics: suppress suggestions while backspacing or selecting text, avoid off-cursor suggestions interfering with indentation, support line-only acceptance, and prevent last-moment suggestion changes that introduce unrelated code.",
+      "reviewedAt": "2026-12-30T09:18:36.311Z",
+      "contentHash": "b8885e24c3a8a18996236f532482b5207ccf020c3e4d5f6b44e690ffac968326",
+      "verifiedAt": "2026-12-30T17:39:35.560Z",
+      "confidence": 0.91,
+      "assignees": [
+        "bamurtaugh"
+      ]
+    },
+    {
       "number": 266125,
       "lane": "duplicate",
       "evidence": {
@@ -2042,6 +1880,22 @@
       "confidence": 0.88,
       "assignees": [
         "bamurtaugh"
+      ]
+    },
+    {
+      "number": 260382,
+      "lane": "duplicate",
+      "evidence": {
+        "canonical": 72976,
+        "kind": "peer"
+      },
+      "comment": "Thanks for the report. This incoming-deletion case is tracked in https://github.com/microsoft/vscode/issues/72976: Accept All Incoming leaves the conflict unresolved, and clicking + then asks again. For now, choose Delete File in the Stage Changes dialog to accept the incoming deletion.",
+      "reviewedAt": "2026-12-16T09:57:11.175Z",
+      "contentHash": "6a5bc866c473d0be2808418e1da5a2664f6af87dd85d6a849e99cd6627d21411",
+      "verifiedAt": "2026-12-16T10:17:09.088Z",
+      "confidence": 0.98,
+      "assignees": [
+        "lszomoru"
       ]
     },
     {
@@ -2093,23 +1947,6 @@
         "chryw",
         "mrleemurray",
         "Copilot"
-      ]
-    },
-    {
-      "number": 253880,
-      "lane": "duplicate",
-      "evidence": {
-        "canonical": 253126,
-        "kind": "meta"
-      },
-      "comment": "Thanks for the report. We're consolidating these empty-response failures in https://github.com/microsoft/vscode/issues/253126. Relevant details here are the macOS report on VS Code 1.101.2/Copilot Chat 0.28.5, the Gemini 2.5 Pro confirmation, and the possible truncation explanation at https://github.com/microsoft/vscode/issues/301448#issuecomment-5822970010; that explanation has not been confirmed for this report.",
-      "reviewedAt": "2026-12-30T09:12:01.812Z",
-      "contentHash": "76e96572a4f4982c251f907aebce93424e55f1e0ff508595309e66f12e2a98f9",
-      "verifiedAt": "2026-12-30T17:38:39.543Z",
-      "confidence": 0.92,
-      "assignees": [
-        "samvantran",
-        "thispaul"
       ]
     },
     {
